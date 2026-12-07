@@ -1,0 +1,4 @@
+lambda,mass_in_support,entries_found,true_found,false_found,true_missed
+0.0,0.5409631729125977,16,8,8,0
+0.1,0.7831310033798218,12,6,6,2
+0.3,0.8162800073623657,9,7,2,1

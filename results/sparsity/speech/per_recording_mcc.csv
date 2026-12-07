@@ -1,0 +1,501 @@
+method,metric,file,mcc
+Sparse GIN (NLL rule),pearson,mixture_0000.npz,0.681423452776055
+Sparse GIN (NLL rule),pearson,mixture_0001.npz,0.6877615902384128
+Sparse GIN (NLL rule),pearson,mixture_0002.npz,0.6667620836351711
+Sparse GIN (NLL rule),pearson,mixture_0003.npz,0.661388944622989
+Sparse GIN (NLL rule),pearson,mixture_0004.npz,0.6766629751929062
+Sparse GIN (NLL rule),pearson,mixture_0005.npz,0.6856937301757438
+Sparse GIN (NLL rule),pearson,mixture_0006.npz,0.6849728540968291
+Sparse GIN (NLL rule),pearson,mixture_0007.npz,0.6671973011668111
+Sparse GIN (NLL rule),pearson,mixture_0008.npz,0.6597077110291337
+Sparse GIN (NLL rule),pearson,mixture_0009.npz,0.6714637776629423
+Sparse GIN (NLL rule),pearson,mixture_0010.npz,0.6729826462932673
+Sparse GIN (NLL rule),pearson,mixture_0011.npz,0.6838580851878185
+Sparse GIN (NLL rule),pearson,mixture_0012.npz,0.695042450537148
+Sparse GIN (NLL rule),pearson,mixture_0013.npz,0.6783770148579082
+Sparse GIN (NLL rule),pearson,mixture_0014.npz,0.6919722977400719
+Sparse GIN (NLL rule),pearson,mixture_0015.npz,0.679933535012184
+Sparse GIN (NLL rule),pearson,mixture_0016.npz,0.6748653470606474
+Sparse GIN (NLL rule),pearson,mixture_0017.npz,0.6794968218868886
+Sparse GIN (NLL rule),pearson,mixture_0018.npz,0.6857507723776061
+Sparse GIN (NLL rule),pearson,mixture_0019.npz,0.6864736974795637
+Sparse GIN (NLL rule),pearson,mixture_0020.npz,0.6706136783960006
+Sparse GIN (NLL rule),pearson,mixture_0021.npz,0.689288734544614
+Sparse GIN (NLL rule),pearson,mixture_0022.npz,0.6780498851637429
+Sparse GIN (NLL rule),pearson,mixture_0023.npz,0.6677719048660986
+Sparse GIN (NLL rule),pearson,mixture_0024.npz,0.6767167734749736
+Sparse GIN (NLL rule),pearson,mixture_0025.npz,0.6725019512719216
+Sparse GIN (NLL rule),pearson,mixture_0026.npz,0.6789524188226671
+Sparse GIN (NLL rule),pearson,mixture_0027.npz,0.6975583649098402
+Sparse GIN (NLL rule),pearson,mixture_0028.npz,0.6734937220457793
+Sparse GIN (NLL rule),pearson,mixture_0029.npz,0.6803573294824938
+Sparse GIN (NLL rule),pearson,mixture_0030.npz,0.6888596129575106
+Sparse GIN (NLL rule),pearson,mixture_0031.npz,0.6836899218953988
+Sparse GIN (NLL rule),pearson,mixture_0032.npz,0.6818528116262892
+Sparse GIN (NLL rule),pearson,mixture_0033.npz,0.6714060621651728
+Sparse GIN (NLL rule),pearson,mixture_0034.npz,0.6688170763601118
+Sparse GIN (NLL rule),pearson,mixture_0035.npz,0.6610673071641919
+Sparse GIN (NLL rule),pearson,mixture_0036.npz,0.6768436170538018
+Sparse GIN (NLL rule),pearson,mixture_0037.npz,0.675685993689441
+Sparse GIN (NLL rule),pearson,mixture_0038.npz,0.6818228522269637
+Sparse GIN (NLL rule),pearson,mixture_0039.npz,0.6928201610578493
+Sparse GIN (NLL rule),pearson,mixture_0040.npz,0.6686755765738956
+Sparse GIN (NLL rule),pearson,mixture_0041.npz,0.6563074383033602
+Sparse GIN (NLL rule),pearson,mixture_0042.npz,0.6733191309853788
+Sparse GIN (NLL rule),pearson,mixture_0043.npz,0.6592141947781682
+Sparse GIN (NLL rule),pearson,mixture_0044.npz,0.6833748862328067
+Sparse GIN (NLL rule),pearson,mixture_0045.npz,0.6747086751499124
+Sparse GIN (NLL rule),pearson,mixture_0046.npz,0.6596006241362532
+Sparse GIN (NLL rule),pearson,mixture_0047.npz,0.6663063658484933
+Sparse GIN (NLL rule),pearson,mixture_0048.npz,0.691615204177431
+Sparse GIN (NLL rule),pearson,mixture_0049.npz,0.6818162663064431
+Sparse GIN (NLL rule),spearman,mixture_0000.npz,0.6541021618536547
+Sparse GIN (NLL rule),spearman,mixture_0001.npz,0.67101826835184
+Sparse GIN (NLL rule),spearman,mixture_0002.npz,0.6355364292726012
+Sparse GIN (NLL rule),spearman,mixture_0003.npz,0.6023726584965443
+Sparse GIN (NLL rule),spearman,mixture_0004.npz,0.6276164934157151
+Sparse GIN (NLL rule),spearman,mixture_0005.npz,0.6595706097781686
+Sparse GIN (NLL rule),spearman,mixture_0006.npz,0.6291284290147111
+Sparse GIN (NLL rule),spearman,mixture_0007.npz,0.5765267864557208
+Sparse GIN (NLL rule),spearman,mixture_0008.npz,0.6170552704976594
+Sparse GIN (NLL rule),spearman,mixture_0009.npz,0.641040312878464
+Sparse GIN (NLL rule),spearman,mixture_0010.npz,0.6491253585568246
+Sparse GIN (NLL rule),spearman,mixture_0011.npz,0.664391887888214
+Sparse GIN (NLL rule),spearman,mixture_0012.npz,0.6642017078804741
+Sparse GIN (NLL rule),spearman,mixture_0013.npz,0.6673275868777495
+Sparse GIN (NLL rule),spearman,mixture_0014.npz,0.6615942523326335
+Sparse GIN (NLL rule),spearman,mixture_0015.npz,0.6213659898673477
+Sparse GIN (NLL rule),spearman,mixture_0016.npz,0.6356670625580753
+Sparse GIN (NLL rule),spearman,mixture_0017.npz,0.6420116414985799
+Sparse GIN (NLL rule),spearman,mixture_0018.npz,0.6804291963700573
+Sparse GIN (NLL rule),spearman,mixture_0019.npz,0.6945179059017023
+Sparse GIN (NLL rule),spearman,mixture_0020.npz,0.6463210269409803
+Sparse GIN (NLL rule),spearman,mixture_0021.npz,0.681806787772969
+Sparse GIN (NLL rule),spearman,mixture_0022.npz,0.6377130383944869
+Sparse GIN (NLL rule),spearman,mixture_0023.npz,0.6287784500307068
+Sparse GIN (NLL rule),spearman,mixture_0024.npz,0.632319012402584
+Sparse GIN (NLL rule),spearman,mixture_0025.npz,0.6437147573525666
+Sparse GIN (NLL rule),spearman,mixture_0026.npz,0.6681322901391606
+Sparse GIN (NLL rule),spearman,mixture_0027.npz,0.6702542111787211
+Sparse GIN (NLL rule),spearman,mixture_0028.npz,0.6107421411389449
+Sparse GIN (NLL rule),spearman,mixture_0029.npz,0.6609712684676683
+Sparse GIN (NLL rule),spearman,mixture_0030.npz,0.6518101753405193
+Sparse GIN (NLL rule),spearman,mixture_0031.npz,0.6288861283430993
+Sparse GIN (NLL rule),spearman,mixture_0032.npz,0.6316197691762884
+Sparse GIN (NLL rule),spearman,mixture_0033.npz,0.6261042690250371
+Sparse GIN (NLL rule),spearman,mixture_0034.npz,0.6342820197452391
+Sparse GIN (NLL rule),spearman,mixture_0035.npz,0.6330564276975571
+Sparse GIN (NLL rule),spearman,mixture_0036.npz,0.6475353401081774
+Sparse GIN (NLL rule),spearman,mixture_0037.npz,0.6386579318743255
+Sparse GIN (NLL rule),spearman,mixture_0038.npz,0.6637954392361036
+Sparse GIN (NLL rule),spearman,mixture_0039.npz,0.6635004198698973
+Sparse GIN (NLL rule),spearman,mixture_0040.npz,0.6410164130088976
+Sparse GIN (NLL rule),spearman,mixture_0041.npz,0.6602777706415475
+Sparse GIN (NLL rule),spearman,mixture_0042.npz,0.6528456343180536
+Sparse GIN (NLL rule),spearman,mixture_0043.npz,0.6375095813962153
+Sparse GIN (NLL rule),spearman,mixture_0044.npz,0.6653869939168073
+Sparse GIN (NLL rule),spearman,mixture_0045.npz,0.6627142511752999
+Sparse GIN (NLL rule),spearman,mixture_0046.npz,0.6069501750871013
+Sparse GIN (NLL rule),spearman,mixture_0047.npz,0.6369514705508263
+Sparse GIN (NLL rule),spearman,mixture_0048.npz,0.687704559459097
+Sparse GIN (NLL rule),spearman,mixture_0049.npz,0.6589606014056786
+Sparse GIN (support rule),pearson,mixture_0000.npz,0.8140129146705275
+Sparse GIN (support rule),pearson,mixture_0001.npz,0.8275551494702194
+Sparse GIN (support rule),pearson,mixture_0002.npz,0.8123799641585
+Sparse GIN (support rule),pearson,mixture_0003.npz,0.82165839430887
+Sparse GIN (support rule),pearson,mixture_0004.npz,0.8250417933001278
+Sparse GIN (support rule),pearson,mixture_0005.npz,0.8106991840802618
+Sparse GIN (support rule),pearson,mixture_0006.npz,0.8185101235722925
+Sparse GIN (support rule),pearson,mixture_0007.npz,0.8302799049581218
+Sparse GIN (support rule),pearson,mixture_0008.npz,0.8198428481337949
+Sparse GIN (support rule),pearson,mixture_0009.npz,0.837097135393571
+Sparse GIN (support rule),pearson,mixture_0010.npz,0.8172306237147939
+Sparse GIN (support rule),pearson,mixture_0011.npz,0.8119188188463657
+Sparse GIN (support rule),pearson,mixture_0012.npz,0.8301001907646678
+Sparse GIN (support rule),pearson,mixture_0013.npz,0.81047785670539
+Sparse GIN (support rule),pearson,mixture_0014.npz,0.83259219027409
+Sparse GIN (support rule),pearson,mixture_0015.npz,0.8318954380614492
+Sparse GIN (support rule),pearson,mixture_0016.npz,0.8245423063843358
+Sparse GIN (support rule),pearson,mixture_0017.npz,0.8308357793645695
+Sparse GIN (support rule),pearson,mixture_0018.npz,0.8139504526294666
+Sparse GIN (support rule),pearson,mixture_0019.npz,0.8171113683597809
+Sparse GIN (support rule),pearson,mixture_0020.npz,0.8227603783339655
+Sparse GIN (support rule),pearson,mixture_0021.npz,0.8304158869458492
+Sparse GIN (support rule),pearson,mixture_0022.npz,0.8243894847027167
+Sparse GIN (support rule),pearson,mixture_0023.npz,0.8159552139841936
+Sparse GIN (support rule),pearson,mixture_0024.npz,0.8397810659281996
+Sparse GIN (support rule),pearson,mixture_0025.npz,0.8319185515370067
+Sparse GIN (support rule),pearson,mixture_0026.npz,0.8358513740257727
+Sparse GIN (support rule),pearson,mixture_0027.npz,0.8218116150860415
+Sparse GIN (support rule),pearson,mixture_0028.npz,0.8289039683627459
+Sparse GIN (support rule),pearson,mixture_0029.npz,0.8144040559823855
+Sparse GIN (support rule),pearson,mixture_0030.npz,0.8257704816958868
+Sparse GIN (support rule),pearson,mixture_0031.npz,0.8397514670615976
+Sparse GIN (support rule),pearson,mixture_0032.npz,0.8254536129563586
+Sparse GIN (support rule),pearson,mixture_0033.npz,0.8240962063643242
+Sparse GIN (support rule),pearson,mixture_0034.npz,0.8185427069598611
+Sparse GIN (support rule),pearson,mixture_0035.npz,0.8234794362755101
+Sparse GIN (support rule),pearson,mixture_0036.npz,0.8248239285072674
+Sparse GIN (support rule),pearson,mixture_0037.npz,0.8273995844091038
+Sparse GIN (support rule),pearson,mixture_0038.npz,0.8312280747868318
+Sparse GIN (support rule),pearson,mixture_0039.npz,0.8373355175872561
+Sparse GIN (support rule),pearson,mixture_0040.npz,0.8350701196807414
+Sparse GIN (support rule),pearson,mixture_0041.npz,0.8014099766711644
+Sparse GIN (support rule),pearson,mixture_0042.npz,0.8220359288641936
+Sparse GIN (support rule),pearson,mixture_0043.npz,0.8170814340246201
+Sparse GIN (support rule),pearson,mixture_0044.npz,0.8334934162803406
+Sparse GIN (support rule),pearson,mixture_0045.npz,0.819929075216587
+Sparse GIN (support rule),pearson,mixture_0046.npz,0.822272717249912
+Sparse GIN (support rule),pearson,mixture_0047.npz,0.8194576669095595
+Sparse GIN (support rule),pearson,mixture_0048.npz,0.8203537360736539
+Sparse GIN (support rule),pearson,mixture_0049.npz,0.8309184942731858
+Sparse GIN (support rule),spearman,mixture_0000.npz,0.7931948398167252
+Sparse GIN (support rule),spearman,mixture_0001.npz,0.7798584162200514
+Sparse GIN (support rule),spearman,mixture_0002.npz,0.7594489491108591
+Sparse GIN (support rule),spearman,mixture_0003.npz,0.76852476115343
+Sparse GIN (support rule),spearman,mixture_0004.npz,0.7755166252181602
+Sparse GIN (support rule),spearman,mixture_0005.npz,0.7396804710877042
+Sparse GIN (support rule),spearman,mixture_0006.npz,0.7445036313784361
+Sparse GIN (support rule),spearman,mixture_0007.npz,0.7410728688183981
+Sparse GIN (support rule),spearman,mixture_0008.npz,0.7587141002057669
+Sparse GIN (support rule),spearman,mixture_0009.npz,0.7849377437621229
+Sparse GIN (support rule),spearman,mixture_0010.npz,0.7530864034286284
+Sparse GIN (support rule),spearman,mixture_0011.npz,0.7783753161958964
+Sparse GIN (support rule),spearman,mixture_0012.npz,0.805328948610583
+Sparse GIN (support rule),spearman,mixture_0013.npz,0.7711739478234936
+Sparse GIN (support rule),spearman,mixture_0014.npz,0.7793440683124789
+Sparse GIN (support rule),spearman,mixture_0015.npz,0.774879754361762
+Sparse GIN (support rule),spearman,mixture_0016.npz,0.778935150848563
+Sparse GIN (support rule),spearman,mixture_0017.npz,0.7929606287600579
+Sparse GIN (support rule),spearman,mixture_0018.npz,0.7471799050568553
+Sparse GIN (support rule),spearman,mixture_0019.npz,0.7970075542734496
+Sparse GIN (support rule),spearman,mixture_0020.npz,0.7857427989244794
+Sparse GIN (support rule),spearman,mixture_0021.npz,0.8076604038004764
+Sparse GIN (support rule),spearman,mixture_0022.npz,0.7771871780718762
+Sparse GIN (support rule),spearman,mixture_0023.npz,0.7425239594736079
+Sparse GIN (support rule),spearman,mixture_0024.npz,0.783450877012795
+Sparse GIN (support rule),spearman,mixture_0025.npz,0.7982911668532509
+Sparse GIN (support rule),spearman,mixture_0026.npz,0.7969934657846335
+Sparse GIN (support rule),spearman,mixture_0027.npz,0.7581785645170547
+Sparse GIN (support rule),spearman,mixture_0028.npz,0.76989682531305
+Sparse GIN (support rule),spearman,mixture_0029.npz,0.7704707232743573
+Sparse GIN (support rule),spearman,mixture_0030.npz,0.7527808501335737
+Sparse GIN (support rule),spearman,mixture_0031.npz,0.79920535310792
+Sparse GIN (support rule),spearman,mixture_0032.npz,0.7807894873007898
+Sparse GIN (support rule),spearman,mixture_0033.npz,0.7847205760349667
+Sparse GIN (support rule),spearman,mixture_0034.npz,0.7726846060215935
+Sparse GIN (support rule),spearman,mixture_0035.npz,0.7986025747939827
+Sparse GIN (support rule),spearman,mixture_0036.npz,0.8072302378748903
+Sparse GIN (support rule),spearman,mixture_0037.npz,0.7558801821704292
+Sparse GIN (support rule),spearman,mixture_0038.npz,0.7834936648616935
+Sparse GIN (support rule),spearman,mixture_0039.npz,0.7877035489338333
+Sparse GIN (support rule),spearman,mixture_0040.npz,0.798206426049929
+Sparse GIN (support rule),spearman,mixture_0041.npz,0.7546468482745339
+Sparse GIN (support rule),spearman,mixture_0042.npz,0.772747934758779
+Sparse GIN (support rule),spearman,mixture_0043.npz,0.7862639719135762
+Sparse GIN (support rule),spearman,mixture_0044.npz,0.7846290910703958
+Sparse GIN (support rule),spearman,mixture_0045.npz,0.7610063885703493
+Sparse GIN (support rule),spearman,mixture_0046.npz,0.7953916208176586
+Sparse GIN (support rule),spearman,mixture_0047.npz,0.7748247358552174
+Sparse GIN (support rule),spearman,mixture_0048.npz,0.7788830986473196
+Sparse GIN (support rule),spearman,mixture_0049.npz,0.7819499422360348
+"GIN, λ = 0",pearson,mixture_0000.npz,0.6592125550484169
+"GIN, λ = 0",pearson,mixture_0001.npz,0.6509871473109622
+"GIN, λ = 0",pearson,mixture_0002.npz,0.64460850740954
+"GIN, λ = 0",pearson,mixture_0003.npz,0.6409978102350385
+"GIN, λ = 0",pearson,mixture_0004.npz,0.6552725738362426
+"GIN, λ = 0",pearson,mixture_0005.npz,0.6194535396471519
+"GIN, λ = 0",pearson,mixture_0006.npz,0.6453041950007754
+"GIN, λ = 0",pearson,mixture_0007.npz,0.6337955420391261
+"GIN, λ = 0",pearson,mixture_0008.npz,0.6266369419876892
+"GIN, λ = 0",pearson,mixture_0009.npz,0.6551173186693827
+"GIN, λ = 0",pearson,mixture_0010.npz,0.6482660348668811
+"GIN, λ = 0",pearson,mixture_0011.npz,0.6642630535817793
+"GIN, λ = 0",pearson,mixture_0012.npz,0.6740142249668992
+"GIN, λ = 0",pearson,mixture_0013.npz,0.6427878227568435
+"GIN, λ = 0",pearson,mixture_0014.npz,0.6734352792170502
+"GIN, λ = 0",pearson,mixture_0015.npz,0.6516461207353293
+"GIN, λ = 0",pearson,mixture_0016.npz,0.6544144287704936
+"GIN, λ = 0",pearson,mixture_0017.npz,0.6632505033382466
+"GIN, λ = 0",pearson,mixture_0018.npz,0.6684955720640702
+"GIN, λ = 0",pearson,mixture_0019.npz,0.6647528139421561
+"GIN, λ = 0",pearson,mixture_0020.npz,0.6444759335970878
+"GIN, λ = 0",pearson,mixture_0021.npz,0.6487317846296283
+"GIN, λ = 0",pearson,mixture_0022.npz,0.6467031242207171
+"GIN, λ = 0",pearson,mixture_0023.npz,0.6160863914211079
+"GIN, λ = 0",pearson,mixture_0024.npz,0.6543582085004759
+"GIN, λ = 0",pearson,mixture_0025.npz,0.6411674288683458
+"GIN, λ = 0",pearson,mixture_0026.npz,0.6587913227664535
+"GIN, λ = 0",pearson,mixture_0027.npz,0.6506847596268637
+"GIN, λ = 0",pearson,mixture_0028.npz,0.6413825740209058
+"GIN, λ = 0",pearson,mixture_0029.npz,0.6702000173408493
+"GIN, λ = 0",pearson,mixture_0030.npz,0.6451074346025769
+"GIN, λ = 0",pearson,mixture_0031.npz,0.6573723206187001
+"GIN, λ = 0",pearson,mixture_0032.npz,0.6492907224735689
+"GIN, λ = 0",pearson,mixture_0033.npz,0.6316671183479307
+"GIN, λ = 0",pearson,mixture_0034.npz,0.6132804394515761
+"GIN, λ = 0",pearson,mixture_0035.npz,0.6392392584361181
+"GIN, λ = 0",pearson,mixture_0036.npz,0.6541590889279844
+"GIN, λ = 0",pearson,mixture_0037.npz,0.6303700246998952
+"GIN, λ = 0",pearson,mixture_0038.npz,0.6691241359310659
+"GIN, λ = 0",pearson,mixture_0039.npz,0.6861246104195626
+"GIN, λ = 0",pearson,mixture_0040.npz,0.646289730682085
+"GIN, λ = 0",pearson,mixture_0041.npz,0.653754962276736
+"GIN, λ = 0",pearson,mixture_0042.npz,0.6763126516311578
+"GIN, λ = 0",pearson,mixture_0043.npz,0.6197737460180474
+"GIN, λ = 0",pearson,mixture_0044.npz,0.6655172063139628
+"GIN, λ = 0",pearson,mixture_0045.npz,0.643518900176978
+"GIN, λ = 0",pearson,mixture_0046.npz,0.6506729012878795
+"GIN, λ = 0",pearson,mixture_0047.npz,0.6380438143129964
+"GIN, λ = 0",pearson,mixture_0048.npz,0.6754747958049439
+"GIN, λ = 0",pearson,mixture_0049.npz,0.6614939198877998
+"GIN, λ = 0",spearman,mixture_0000.npz,0.6716980085287345
+"GIN, λ = 0",spearman,mixture_0001.npz,0.6724326384807242
+"GIN, λ = 0",spearman,mixture_0002.npz,0.6590499767743901
+"GIN, λ = 0",spearman,mixture_0003.npz,0.6624385974615259
+"GIN, λ = 0",spearman,mixture_0004.npz,0.6723956944038935
+"GIN, λ = 0",spearman,mixture_0005.npz,0.6542688083389548
+"GIN, λ = 0",spearman,mixture_0006.npz,0.6688573868759808
+"GIN, λ = 0",spearman,mixture_0007.npz,0.646217831563625
+"GIN, λ = 0",spearman,mixture_0008.npz,0.6430128958887442
+"GIN, λ = 0",spearman,mixture_0009.npz,0.677787128153398
+"GIN, λ = 0",spearman,mixture_0010.npz,0.6462156009184913
+"GIN, λ = 0",spearman,mixture_0011.npz,0.6718769172046584
+"GIN, λ = 0",spearman,mixture_0012.npz,0.6944643723483115
+"GIN, λ = 0",spearman,mixture_0013.npz,0.668813081329086
+"GIN, λ = 0",spearman,mixture_0014.npz,0.6733197739227881
+"GIN, λ = 0",spearman,mixture_0015.npz,0.6412247671733292
+"GIN, λ = 0",spearman,mixture_0016.npz,0.6605423854521115
+"GIN, λ = 0",spearman,mixture_0017.npz,0.6749415768045324
+"GIN, λ = 0",spearman,mixture_0018.npz,0.6814362377866068
+"GIN, λ = 0",spearman,mixture_0019.npz,0.7012932934744134
+"GIN, λ = 0",spearman,mixture_0020.npz,0.6803519145387554
+"GIN, λ = 0",spearman,mixture_0021.npz,0.7161840633507965
+"GIN, λ = 0",spearman,mixture_0022.npz,0.6868685864783124
+"GIN, λ = 0",spearman,mixture_0023.npz,0.638185485413042
+"GIN, λ = 0",spearman,mixture_0024.npz,0.6839718250190793
+"GIN, λ = 0",spearman,mixture_0025.npz,0.6808001763057016
+"GIN, λ = 0",spearman,mixture_0026.npz,0.6650068520798856
+"GIN, λ = 0",spearman,mixture_0027.npz,0.6536811104043794
+"GIN, λ = 0",spearman,mixture_0028.npz,0.6707286938510473
+"GIN, λ = 0",spearman,mixture_0029.npz,0.666069866871456
+"GIN, λ = 0",spearman,mixture_0030.npz,0.656768490909993
+"GIN, λ = 0",spearman,mixture_0031.npz,0.6873406827137856
+"GIN, λ = 0",spearman,mixture_0032.npz,0.6544993437269301
+"GIN, λ = 0",spearman,mixture_0033.npz,0.6864927352411168
+"GIN, λ = 0",spearman,mixture_0034.npz,0.6663186122904925
+"GIN, λ = 0",spearman,mixture_0035.npz,0.6896624380639167
+"GIN, λ = 0",spearman,mixture_0036.npz,0.683690538501097
+"GIN, λ = 0",spearman,mixture_0037.npz,0.6622095551583584
+"GIN, λ = 0",spearman,mixture_0038.npz,0.6599702213859485
+"GIN, λ = 0",spearman,mixture_0039.npz,0.6665840830546886
+"GIN, λ = 0",spearman,mixture_0040.npz,0.6943476150241032
+"GIN, λ = 0",spearman,mixture_0041.npz,0.6467805089169861
+"GIN, λ = 0",spearman,mixture_0042.npz,0.6380497652848923
+"GIN, λ = 0",spearman,mixture_0043.npz,0.6902840338516101
+"GIN, λ = 0",spearman,mixture_0044.npz,0.6616902118449662
+"GIN, λ = 0",spearman,mixture_0045.npz,0.6612910967496572
+"GIN, λ = 0",spearman,mixture_0046.npz,0.6703768955096123
+"GIN, λ = 0",spearman,mixture_0047.npz,0.666221568626234
+"GIN, λ = 0",spearman,mixture_0048.npz,0.6552750177232363
+"GIN, λ = 0",spearman,mixture_0049.npz,0.6823859691768646
+FastICA on X,pearson,mixture_0000.npz,0.8130557873972222
+FastICA on X,pearson,mixture_0001.npz,0.807479490649134
+FastICA on X,pearson,mixture_0002.npz,0.8059776593471708
+FastICA on X,pearson,mixture_0003.npz,0.8146450399295568
+FastICA on X,pearson,mixture_0004.npz,0.7974108918749798
+FastICA on X,pearson,mixture_0005.npz,0.8291468782207414
+FastICA on X,pearson,mixture_0006.npz,0.8098659333431466
+FastICA on X,pearson,mixture_0007.npz,0.8133569825353284
+FastICA on X,pearson,mixture_0008.npz,0.8106064549006302
+FastICA on X,pearson,mixture_0009.npz,0.8208373773318454
+FastICA on X,pearson,mixture_0010.npz,0.8158119684297059
+FastICA on X,pearson,mixture_0011.npz,0.8064601675257523
+FastICA on X,pearson,mixture_0012.npz,0.8136302467283185
+FastICA on X,pearson,mixture_0013.npz,0.8128642989410992
+FastICA on X,pearson,mixture_0014.npz,0.8155616227878999
+FastICA on X,pearson,mixture_0015.npz,0.8095509407867291
+FastICA on X,pearson,mixture_0016.npz,0.8116657679333745
+FastICA on X,pearson,mixture_0017.npz,0.811079889398767
+FastICA on X,pearson,mixture_0018.npz,0.8176881208130471
+FastICA on X,pearson,mixture_0019.npz,0.8140315352110997
+FastICA on X,pearson,mixture_0020.npz,0.8187712660147851
+FastICA on X,pearson,mixture_0021.npz,0.8203149350310572
+FastICA on X,pearson,mixture_0022.npz,0.8130811087971374
+FastICA on X,pearson,mixture_0023.npz,0.8197041220267494
+FastICA on X,pearson,mixture_0024.npz,0.8145615681643426
+FastICA on X,pearson,mixture_0025.npz,0.8175701018555694
+FastICA on X,pearson,mixture_0026.npz,0.8131871124145422
+FastICA on X,pearson,mixture_0027.npz,0.8139630255073903
+FastICA on X,pearson,mixture_0028.npz,0.8149822550312931
+FastICA on X,pearson,mixture_0029.npz,0.8057980553046771
+FastICA on X,pearson,mixture_0030.npz,0.8118767314963857
+FastICA on X,pearson,mixture_0031.npz,0.8107549221796755
+FastICA on X,pearson,mixture_0032.npz,0.8095388900071294
+FastICA on X,pearson,mixture_0033.npz,0.8157251496525608
+FastICA on X,pearson,mixture_0034.npz,0.8068475310142289
+FastICA on X,pearson,mixture_0035.npz,0.8122004990125936
+FastICA on X,pearson,mixture_0036.npz,0.8122801376389065
+FastICA on X,pearson,mixture_0037.npz,0.8185048217124167
+FastICA on X,pearson,mixture_0038.npz,0.8134374291916215
+FastICA on X,pearson,mixture_0039.npz,0.8156512618489336
+FastICA on X,pearson,mixture_0040.npz,0.8115596661297295
+FastICA on X,pearson,mixture_0041.npz,0.8125355032233121
+FastICA on X,pearson,mixture_0042.npz,0.8036647883633955
+FastICA on X,pearson,mixture_0043.npz,0.8179076189361492
+FastICA on X,pearson,mixture_0044.npz,0.8095008945511803
+FastICA on X,pearson,mixture_0045.npz,0.8249979024606521
+FastICA on X,pearson,mixture_0046.npz,0.8006450179394962
+FastICA on X,pearson,mixture_0047.npz,0.8178308046950142
+FastICA on X,pearson,mixture_0048.npz,0.811017617569237
+FastICA on X,pearson,mixture_0049.npz,0.8126461182971758
+FastICA on X,spearman,mixture_0000.npz,0.7654515677560534
+FastICA on X,spearman,mixture_0001.npz,0.7464487769640393
+FastICA on X,spearman,mixture_0002.npz,0.7395160150860995
+FastICA on X,spearman,mixture_0003.npz,0.7331126979194837
+FastICA on X,spearman,mixture_0004.npz,0.7415329502615311
+FastICA on X,spearman,mixture_0005.npz,0.7260059415755259
+FastICA on X,spearman,mixture_0006.npz,0.7053943514174745
+FastICA on X,spearman,mixture_0007.npz,0.6928375420245769
+FastICA on X,spearman,mixture_0008.npz,0.7206021479196786
+FastICA on X,spearman,mixture_0009.npz,0.7441133296725613
+FastICA on X,spearman,mixture_0010.npz,0.7319491697405259
+FastICA on X,spearman,mixture_0011.npz,0.7525832523196061
+FastICA on X,spearman,mixture_0012.npz,0.7765482310773215
+FastICA on X,spearman,mixture_0013.npz,0.7569172914015841
+FastICA on X,spearman,mixture_0014.npz,0.7393326189635796
+FastICA on X,spearman,mixture_0015.npz,0.7341303035639419
+FastICA on X,spearman,mixture_0016.npz,0.744728348066555
+FastICA on X,spearman,mixture_0017.npz,0.7467673299123712
+FastICA on X,spearman,mixture_0018.npz,0.7386353029644164
+FastICA on X,spearman,mixture_0019.npz,0.7743400113700625
+FastICA on X,spearman,mixture_0020.npz,0.7616028320626589
+FastICA on X,spearman,mixture_0021.npz,0.7774265251796497
+FastICA on X,spearman,mixture_0022.npz,0.7567355722882356
+FastICA on X,spearman,mixture_0023.npz,0.7219364513354468
+FastICA on X,spearman,mixture_0024.npz,0.7390984063094251
+FastICA on X,spearman,mixture_0025.npz,0.761577698230153
+FastICA on X,spearman,mixture_0026.npz,0.7541329062993785
+FastICA on X,spearman,mixture_0027.npz,0.7351546977153545
+FastICA on X,spearman,mixture_0028.npz,0.7355305740313753
+FastICA on X,spearman,mixture_0029.npz,0.753101008379813
+FastICA on X,spearman,mixture_0030.npz,0.7248786560105911
+FastICA on X,spearman,mixture_0031.npz,0.755660771334296
+FastICA on X,spearman,mixture_0032.npz,0.7508746335000486
+FastICA on X,spearman,mixture_0033.npz,0.7565544916472408
+FastICA on X,spearman,mixture_0034.npz,0.7395495138828441
+FastICA on X,spearman,mixture_0035.npz,0.7541141754175785
+FastICA on X,spearman,mixture_0036.npz,0.7670215896520992
+FastICA on X,spearman,mixture_0037.npz,0.7265056934303262
+FastICA on X,spearman,mixture_0038.npz,0.7434547826126496
+FastICA on X,spearman,mixture_0039.npz,0.7441303663177369
+FastICA on X,spearman,mixture_0040.npz,0.7572041003364105
+FastICA on X,spearman,mixture_0041.npz,0.7453828787181964
+FastICA on X,spearman,mixture_0042.npz,0.7456695017725353
+FastICA on X,spearman,mixture_0043.npz,0.7437086719935245
+FastICA on X,spearman,mixture_0044.npz,0.7551197400064307
+FastICA on X,spearman,mixture_0045.npz,0.7492468571874278
+FastICA on X,spearman,mixture_0046.npz,0.7627923701301644
+FastICA on X,spearman,mixture_0047.npz,0.7405100039386535
+FastICA on X,spearman,mixture_0048.npz,0.754178918888737
+FastICA on X,spearman,mixture_0049.npz,0.754802441688935
+X (no unmixing),pearson,mixture_0000.npz,0.8338981178829532
+X (no unmixing),pearson,mixture_0001.npz,0.8295927287316096
+X (no unmixing),pearson,mixture_0002.npz,0.8294965552755617
+X (no unmixing),pearson,mixture_0003.npz,0.8348115279153032
+X (no unmixing),pearson,mixture_0004.npz,0.8282531804666365
+X (no unmixing),pearson,mixture_0005.npz,0.8364668412174419
+X (no unmixing),pearson,mixture_0006.npz,0.8316094206055555
+X (no unmixing),pearson,mixture_0007.npz,0.8370688520821703
+X (no unmixing),pearson,mixture_0008.npz,0.8340679760871395
+X (no unmixing),pearson,mixture_0009.npz,0.8359247096152906
+X (no unmixing),pearson,mixture_0010.npz,0.8355493082040867
+X (no unmixing),pearson,mixture_0011.npz,0.8284048222985372
+X (no unmixing),pearson,mixture_0012.npz,0.8348904617158793
+X (no unmixing),pearson,mixture_0013.npz,0.8288973205832328
+X (no unmixing),pearson,mixture_0014.npz,0.8326087432459268
+X (no unmixing),pearson,mixture_0015.npz,0.8320137528509759
+X (no unmixing),pearson,mixture_0016.npz,0.8308263133327237
+X (no unmixing),pearson,mixture_0017.npz,0.8342162823352486
+X (no unmixing),pearson,mixture_0018.npz,0.8294566026753174
+X (no unmixing),pearson,mixture_0019.npz,0.8296374174926058
+X (no unmixing),pearson,mixture_0020.npz,0.8377207328494182
+X (no unmixing),pearson,mixture_0021.npz,0.8343673898001371
+X (no unmixing),pearson,mixture_0022.npz,0.8334951077893222
+X (no unmixing),pearson,mixture_0023.npz,0.834088641351102
+X (no unmixing),pearson,mixture_0024.npz,0.8374336558021842
+X (no unmixing),pearson,mixture_0025.npz,0.8323666460162291
+X (no unmixing),pearson,mixture_0026.npz,0.8307977712853802
+X (no unmixing),pearson,mixture_0027.npz,0.831414476939353
+X (no unmixing),pearson,mixture_0028.npz,0.8360541535237629
+X (no unmixing),pearson,mixture_0029.npz,0.8301222050809428
+X (no unmixing),pearson,mixture_0030.npz,0.8356992029454924
+X (no unmixing),pearson,mixture_0031.npz,0.8384426640132939
+X (no unmixing),pearson,mixture_0032.npz,0.8345169049923143
+X (no unmixing),pearson,mixture_0033.npz,0.8314141041177409
+X (no unmixing),pearson,mixture_0034.npz,0.8341058886186425
+X (no unmixing),pearson,mixture_0035.npz,0.8299360807881961
+X (no unmixing),pearson,mixture_0036.npz,0.8321686729222251
+X (no unmixing),pearson,mixture_0037.npz,0.8326214968520913
+X (no unmixing),pearson,mixture_0038.npz,0.8347797982782845
+X (no unmixing),pearson,mixture_0039.npz,0.837498570405153
+X (no unmixing),pearson,mixture_0040.npz,0.8336767181066639
+X (no unmixing),pearson,mixture_0041.npz,0.8266205564680298
+X (no unmixing),pearson,mixture_0042.npz,0.829556114228735
+X (no unmixing),pearson,mixture_0043.npz,0.8313913753985345
+X (no unmixing),pearson,mixture_0044.npz,0.8329529812074661
+X (no unmixing),pearson,mixture_0045.npz,0.8325492171507687
+X (no unmixing),pearson,mixture_0046.npz,0.8297568246981353
+X (no unmixing),pearson,mixture_0047.npz,0.8348187187065153
+X (no unmixing),pearson,mixture_0048.npz,0.8325995727182914
+X (no unmixing),pearson,mixture_0049.npz,0.8339398382436228
+X (no unmixing),spearman,mixture_0000.npz,0.7675055777788379
+X (no unmixing),spearman,mixture_0001.npz,0.7490534085973308
+X (no unmixing),spearman,mixture_0002.npz,0.7350247525214112
+X (no unmixing),spearman,mixture_0003.npz,0.7470564396794392
+X (no unmixing),spearman,mixture_0004.npz,0.7393652419571667
+X (no unmixing),spearman,mixture_0005.npz,0.7289339096658591
+X (no unmixing),spearman,mixture_0006.npz,0.7211650759321914
+X (no unmixing),spearman,mixture_0007.npz,0.7135710152064823
+X (no unmixing),spearman,mixture_0008.npz,0.7298184485242651
+X (no unmixing),spearman,mixture_0009.npz,0.7354181455774562
+X (no unmixing),spearman,mixture_0010.npz,0.7341542598648861
+X (no unmixing),spearman,mixture_0011.npz,0.7515736561403109
+X (no unmixing),spearman,mixture_0012.npz,0.7768544073759172
+X (no unmixing),spearman,mixture_0013.npz,0.753428220567637
+X (no unmixing),spearman,mixture_0014.npz,0.7390792530031232
+X (no unmixing),spearman,mixture_0015.npz,0.7332321213215066
+X (no unmixing),spearman,mixture_0016.npz,0.7493401141071252
+X (no unmixing),spearman,mixture_0017.npz,0.7475772871500096
+X (no unmixing),spearman,mixture_0018.npz,0.7326129095185884
+X (no unmixing),spearman,mixture_0019.npz,0.7774230508877866
+X (no unmixing),spearman,mixture_0020.npz,0.7549461255119614
+X (no unmixing),spearman,mixture_0021.npz,0.7766234747894947
+X (no unmixing),spearman,mixture_0022.npz,0.7489641151004611
+X (no unmixing),spearman,mixture_0023.npz,0.7325891353515591
+X (no unmixing),spearman,mixture_0024.npz,0.7261232598978048
+X (no unmixing),spearman,mixture_0025.npz,0.7512418787130848
+X (no unmixing),spearman,mixture_0026.npz,0.7444034264014319
+X (no unmixing),spearman,mixture_0027.npz,0.7370484527031479
+X (no unmixing),spearman,mixture_0028.npz,0.7278157073603108
+X (no unmixing),spearman,mixture_0029.npz,0.7560882977561663
+X (no unmixing),spearman,mixture_0030.npz,0.7281948459506804
+X (no unmixing),spearman,mixture_0031.npz,0.751754813925805
+X (no unmixing),spearman,mixture_0032.npz,0.7562283444016025
+X (no unmixing),spearman,mixture_0033.npz,0.7522457273271657
+X (no unmixing),spearman,mixture_0034.npz,0.7426659512849833
+X (no unmixing),spearman,mixture_0035.npz,0.7527923684525881
+X (no unmixing),spearman,mixture_0036.npz,0.75612053877538
+X (no unmixing),spearman,mixture_0037.npz,0.7249457665272573
+X (no unmixing),spearman,mixture_0038.npz,0.7392885707986747
+X (no unmixing),spearman,mixture_0039.npz,0.7462297691763123
+X (no unmixing),spearman,mixture_0040.npz,0.7527765203723298
+X (no unmixing),spearman,mixture_0041.npz,0.7411230275822303
+X (no unmixing),spearman,mixture_0042.npz,0.7496222416542637
+X (no unmixing),spearman,mixture_0043.npz,0.7412705495814322
+X (no unmixing),spearman,mixture_0044.npz,0.748549191004722
+X (no unmixing),spearman,mixture_0045.npz,0.7434486202949993
+X (no unmixing),spearman,mixture_0046.npz,0.7560332716948412
+X (no unmixing),spearman,mixture_0047.npz,0.7362534540956294
+X (no unmixing),spearman,mixture_0048.npz,0.7553362934901984
+X (no unmixing),spearman,mixture_0049.npz,0.7448601485413349
