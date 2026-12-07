@@ -1,0 +1,1601 @@
+method,metric,file,mcc
+TCL + FastICA,signed_pearson,mixture_0000.npz,0.016991183891357946
+TCL + FastICA,signed_pearson,mixture_0001.npz,0.022599432708537807
+TCL + FastICA,signed_pearson,mixture_0002.npz,0.02518174520933713
+TCL + FastICA,signed_pearson,mixture_0003.npz,0.018990094571663785
+TCL + FastICA,signed_pearson,mixture_0004.npz,0.024624583661611462
+TCL + FastICA,signed_pearson,mixture_0005.npz,0.008666217541287172
+TCL + FastICA,signed_pearson,mixture_0006.npz,0.008122419825156007
+TCL + FastICA,signed_pearson,mixture_0007.npz,0.012318416255952147
+TCL + FastICA,signed_pearson,mixture_0008.npz,0.01964698152480815
+TCL + FastICA,signed_pearson,mixture_0009.npz,0.0198038529869033
+TCL + FastICA,signed_pearson,mixture_0010.npz,0.013446363450053789
+TCL + FastICA,signed_pearson,mixture_0011.npz,0.0165179681463091
+TCL + FastICA,signed_pearson,mixture_0012.npz,0.04697989302877846
+TCL + FastICA,signed_pearson,mixture_0013.npz,0.021478164045241444
+TCL + FastICA,signed_pearson,mixture_0014.npz,0.03272259048865451
+TCL + FastICA,signed_pearson,mixture_0015.npz,0.05591018895606617
+TCL + FastICA,signed_pearson,mixture_0016.npz,0.024629331848450658
+TCL + FastICA,signed_pearson,mixture_0017.npz,0.010904933295412807
+TCL + FastICA,signed_pearson,mixture_0018.npz,0.013389472325016886
+TCL + FastICA,signed_pearson,mixture_0019.npz,0.02642561379969936
+TCL + FastICA,signed_pearson,mixture_0020.npz,0.015048647504747763
+TCL + FastICA,signed_pearson,mixture_0021.npz,0.01891532899281392
+TCL + FastICA,signed_pearson,mixture_0022.npz,0.015168050077055607
+TCL + FastICA,signed_pearson,mixture_0023.npz,0.014003138971941274
+TCL + FastICA,signed_pearson,mixture_0024.npz,0.02475243564416005
+TCL + FastICA,signed_pearson,mixture_0025.npz,0.029295845626399964
+TCL + FastICA,signed_pearson,mixture_0026.npz,0.01264815025521359
+TCL + FastICA,signed_pearson,mixture_0027.npz,0.014491302595809049
+TCL + FastICA,signed_pearson,mixture_0028.npz,0.0241099729914053
+TCL + FastICA,signed_pearson,mixture_0029.npz,0.011587160304057069
+TCL + FastICA,signed_pearson,mixture_0030.npz,0.02046960845905158
+TCL + FastICA,signed_pearson,mixture_0031.npz,0.014909672236061693
+TCL + FastICA,signed_pearson,mixture_0032.npz,0.05453014062236677
+TCL + FastICA,signed_pearson,mixture_0033.npz,0.012589514897951602
+TCL + FastICA,signed_pearson,mixture_0034.npz,0.02527064495192822
+TCL + FastICA,signed_pearson,mixture_0035.npz,0.015160576916449463
+TCL + FastICA,signed_pearson,mixture_0036.npz,0.01675398942471451
+TCL + FastICA,signed_pearson,mixture_0037.npz,0.015073300111950606
+TCL + FastICA,signed_pearson,mixture_0038.npz,0.027783268624878402
+TCL + FastICA,signed_pearson,mixture_0039.npz,0.048073023023236114
+TCL + FastICA,signed_pearson,mixture_0040.npz,0.030524184389685693
+TCL + FastICA,signed_pearson,mixture_0041.npz,0.008622285288549133
+TCL + FastICA,signed_pearson,mixture_0042.npz,0.031338216852971765
+TCL + FastICA,signed_pearson,mixture_0043.npz,0.01956624695956584
+TCL + FastICA,signed_pearson,mixture_0044.npz,0.0167406639523777
+TCL + FastICA,signed_pearson,mixture_0045.npz,0.010095582546332724
+TCL + FastICA,signed_pearson,mixture_0046.npz,0.027823498966706106
+TCL + FastICA,signed_pearson,mixture_0047.npz,0.01780167734648098
+TCL + FastICA,signed_pearson,mixture_0048.npz,0.014538219651435955
+TCL + FastICA,signed_pearson,mixture_0049.npz,0.02680554481921971
+TCL + FastICA,signed_pearson,mixture_0050.npz,0.035542864614002335
+TCL + FastICA,signed_pearson,mixture_0051.npz,0.01635757049183569
+TCL + FastICA,signed_pearson,mixture_0052.npz,0.017327266757493933
+TCL + FastICA,signed_pearson,mixture_0053.npz,0.01496833539846943
+TCL + FastICA,signed_pearson,mixture_0054.npz,0.02176816478758999
+TCL + FastICA,signed_pearson,mixture_0055.npz,0.014430568054014612
+TCL + FastICA,signed_pearson,mixture_0056.npz,0.007849808197566699
+TCL + FastICA,signed_pearson,mixture_0057.npz,0.02685425181401267
+TCL + FastICA,signed_pearson,mixture_0058.npz,0.015861986081772778
+TCL + FastICA,signed_pearson,mixture_0059.npz,0.020184149161928622
+TCL + FastICA,signed_pearson,mixture_0060.npz,0.007394360875020609
+TCL + FastICA,signed_pearson,mixture_0061.npz,0.03348002944994827
+TCL + FastICA,signed_pearson,mixture_0062.npz,0.014303110810140138
+TCL + FastICA,signed_pearson,mixture_0063.npz,0.022341971041621188
+TCL + FastICA,signed_pearson,mixture_0064.npz,0.016937585327431722
+TCL + FastICA,signed_pearson,mixture_0065.npz,0.012749065895851994
+TCL + FastICA,signed_pearson,mixture_0066.npz,0.014196760785087793
+TCL + FastICA,signed_pearson,mixture_0067.npz,0.029029829488825643
+TCL + FastICA,signed_pearson,mixture_0068.npz,0.026968062396314788
+TCL + FastICA,signed_pearson,mixture_0069.npz,0.0060534102435935285
+TCL + FastICA,signed_pearson,mixture_0070.npz,0.0328702843996939
+TCL + FastICA,signed_pearson,mixture_0071.npz,0.01130880208705878
+TCL + FastICA,signed_pearson,mixture_0072.npz,0.01330440821304394
+TCL + FastICA,signed_pearson,mixture_0073.npz,0.019000309869086573
+TCL + FastICA,signed_pearson,mixture_0074.npz,0.01910978241556769
+TCL + FastICA,signed_pearson,mixture_0075.npz,0.020563078234398787
+TCL + FastICA,signed_pearson,mixture_0076.npz,0.024372722386906173
+TCL + FastICA,signed_pearson,mixture_0077.npz,0.009623579164400646
+TCL + FastICA,signed_pearson,mixture_0078.npz,0.010034535001608036
+TCL + FastICA,signed_pearson,mixture_0079.npz,0.01804509524594777
+TCL + FastICA,signed_pearson,mixture_0080.npz,0.016703226616492782
+TCL + FastICA,signed_pearson,mixture_0081.npz,0.009994692725032419
+TCL + FastICA,signed_pearson,mixture_0082.npz,0.03822001562841154
+TCL + FastICA,signed_pearson,mixture_0083.npz,0.02490950605789077
+TCL + FastICA,signed_pearson,mixture_0084.npz,0.025762023284398253
+TCL + FastICA,signed_pearson,mixture_0085.npz,0.020221279458207845
+TCL + FastICA,signed_pearson,mixture_0086.npz,0.0059508012010666
+TCL + FastICA,signed_pearson,mixture_0087.npz,0.018854926276691636
+TCL + FastICA,signed_pearson,mixture_0088.npz,0.01530288422987156
+TCL + FastICA,signed_pearson,mixture_0089.npz,0.015918384720563714
+TCL + FastICA,signed_pearson,mixture_0090.npz,0.01733663752774318
+TCL + FastICA,signed_pearson,mixture_0091.npz,0.008685910411667387
+TCL + FastICA,signed_pearson,mixture_0092.npz,0.048410568870826676
+TCL + FastICA,signed_pearson,mixture_0093.npz,0.01649048057899058
+TCL + FastICA,signed_pearson,mixture_0094.npz,0.019127325963775997
+TCL + FastICA,signed_pearson,mixture_0095.npz,0.009463717356924091
+TCL + FastICA,signed_pearson,mixture_0096.npz,0.01091541368311833
+TCL + FastICA,signed_pearson,mixture_0097.npz,0.02350248697247548
+TCL + FastICA,signed_pearson,mixture_0098.npz,0.00925287163536669
+TCL + FastICA,signed_pearson,mixture_0099.npz,0.026405587249888167
+TCL + FastICA,signed_spearman,mixture_0000.npz,0.019033716564001185
+TCL + FastICA,signed_spearman,mixture_0001.npz,0.023596132359676836
+TCL + FastICA,signed_spearman,mixture_0002.npz,0.012374772908079826
+TCL + FastICA,signed_spearman,mixture_0003.npz,0.02604418592471377
+TCL + FastICA,signed_spearman,mixture_0004.npz,0.008402228017229089
+TCL + FastICA,signed_spearman,mixture_0005.npz,0.010078765967602798
+TCL + FastICA,signed_spearman,mixture_0006.npz,0.011897879935654224
+TCL + FastICA,signed_spearman,mixture_0007.npz,0.0151686379668092
+TCL + FastICA,signed_spearman,mixture_0008.npz,0.016823432971284667
+TCL + FastICA,signed_spearman,mixture_0009.npz,0.011415054960842113
+TCL + FastICA,signed_spearman,mixture_0010.npz,0.018653203335034788
+TCL + FastICA,signed_spearman,mixture_0011.npz,0.015332223663542307
+TCL + FastICA,signed_spearman,mixture_0012.npz,0.03835046352493798
+TCL + FastICA,signed_spearman,mixture_0013.npz,0.0230984038870964
+TCL + FastICA,signed_spearman,mixture_0014.npz,0.0208414603572316
+TCL + FastICA,signed_spearman,mixture_0015.npz,0.032883454439503704
+TCL + FastICA,signed_spearman,mixture_0016.npz,0.025818099206477645
+TCL + FastICA,signed_spearman,mixture_0017.npz,0.021310570594332844
+TCL + FastICA,signed_spearman,mixture_0018.npz,0.006602360833517661
+TCL + FastICA,signed_spearman,mixture_0019.npz,0.010251466012183895
+TCL + FastICA,signed_spearman,mixture_0020.npz,0.021815354866109457
+TCL + FastICA,signed_spearman,mixture_0021.npz,0.01769892256663899
+TCL + FastICA,signed_spearman,mixture_0022.npz,0.008818987064414774
+TCL + FastICA,signed_spearman,mixture_0023.npz,0.013004639036757696
+TCL + FastICA,signed_spearman,mixture_0024.npz,0.021655781166196958
+TCL + FastICA,signed_spearman,mixture_0025.npz,0.01309643886494433
+TCL + FastICA,signed_spearman,mixture_0026.npz,0.0057440281545903995
+TCL + FastICA,signed_spearman,mixture_0027.npz,0.014324872848714192
+TCL + FastICA,signed_spearman,mixture_0028.npz,0.00920352742888453
+TCL + FastICA,signed_spearman,mixture_0029.npz,0.010165863405977265
+TCL + FastICA,signed_spearman,mixture_0030.npz,0.020637963576935956
+TCL + FastICA,signed_spearman,mixture_0031.npz,0.020596428064836147
+TCL + FastICA,signed_spearman,mixture_0032.npz,0.04364029096577116
+TCL + FastICA,signed_spearman,mixture_0033.npz,0.015139175372851919
+TCL + FastICA,signed_spearman,mixture_0034.npz,0.01758217166322812
+TCL + FastICA,signed_spearman,mixture_0035.npz,0.029980205738923706
+TCL + FastICA,signed_spearman,mixture_0036.npz,0.017861262577927074
+TCL + FastICA,signed_spearman,mixture_0037.npz,0.02351085517092926
+TCL + FastICA,signed_spearman,mixture_0038.npz,0.014951660663187668
+TCL + FastICA,signed_spearman,mixture_0039.npz,0.04142849996807087
+TCL + FastICA,signed_spearman,mixture_0040.npz,0.022253793871142433
+TCL + FastICA,signed_spearman,mixture_0041.npz,0.01294629314192587
+TCL + FastICA,signed_spearman,mixture_0042.npz,0.02852075736950238
+TCL + FastICA,signed_spearman,mixture_0043.npz,0.0069797584816065645
+TCL + FastICA,signed_spearman,mixture_0044.npz,0.015592348319609723
+TCL + FastICA,signed_spearman,mixture_0045.npz,0.019956927727923485
+TCL + FastICA,signed_spearman,mixture_0046.npz,0.010950042678193524
+TCL + FastICA,signed_spearman,mixture_0047.npz,0.010634457804596011
+TCL + FastICA,signed_spearman,mixture_0048.npz,0.020729282259463692
+TCL + FastICA,signed_spearman,mixture_0049.npz,0.012878496894095339
+TCL + FastICA,signed_spearman,mixture_0050.npz,0.010559627909890634
+TCL + FastICA,signed_spearman,mixture_0051.npz,0.019951352558834817
+TCL + FastICA,signed_spearman,mixture_0052.npz,0.011397873597812174
+TCL + FastICA,signed_spearman,mixture_0053.npz,0.01270300082467335
+TCL + FastICA,signed_spearman,mixture_0054.npz,0.019249322771406507
+TCL + FastICA,signed_spearman,mixture_0055.npz,0.0035248990215498745
+TCL + FastICA,signed_spearman,mixture_0056.npz,0.010488138077222675
+TCL + FastICA,signed_spearman,mixture_0057.npz,0.01159381840094699
+TCL + FastICA,signed_spearman,mixture_0058.npz,0.017904033193803584
+TCL + FastICA,signed_spearman,mixture_0059.npz,0.022607139860811434
+TCL + FastICA,signed_spearman,mixture_0060.npz,0.011970864898925541
+TCL + FastICA,signed_spearman,mixture_0061.npz,0.034420445432673565
+TCL + FastICA,signed_spearman,mixture_0062.npz,0.011043276423330545
+TCL + FastICA,signed_spearman,mixture_0063.npz,0.015008848580388362
+TCL + FastICA,signed_spearman,mixture_0064.npz,0.01171466324907287
+TCL + FastICA,signed_spearman,mixture_0065.npz,0.013310188670361815
+TCL + FastICA,signed_spearman,mixture_0066.npz,0.014526568036541097
+TCL + FastICA,signed_spearman,mixture_0067.npz,0.01627004242326935
+TCL + FastICA,signed_spearman,mixture_0068.npz,0.0203977005919781
+TCL + FastICA,signed_spearman,mixture_0069.npz,0.00860632961210753
+TCL + FastICA,signed_spearman,mixture_0070.npz,0.025446135130274435
+TCL + FastICA,signed_spearman,mixture_0071.npz,0.008487808182688666
+TCL + FastICA,signed_spearman,mixture_0072.npz,0.013664642624639844
+TCL + FastICA,signed_spearman,mixture_0073.npz,0.01959135417198874
+TCL + FastICA,signed_spearman,mixture_0074.npz,0.0187539558919338
+TCL + FastICA,signed_spearman,mixture_0075.npz,0.022749220289023216
+TCL + FastICA,signed_spearman,mixture_0076.npz,0.019319102170331816
+TCL + FastICA,signed_spearman,mixture_0077.npz,0.011379844678462474
+TCL + FastICA,signed_spearman,mixture_0078.npz,0.019341269681021307
+TCL + FastICA,signed_spearman,mixture_0079.npz,0.01077672385018703
+TCL + FastICA,signed_spearman,mixture_0080.npz,0.013140265711177556
+TCL + FastICA,signed_spearman,mixture_0081.npz,0.010736001069010721
+TCL + FastICA,signed_spearman,mixture_0082.npz,0.01535300401208344
+TCL + FastICA,signed_spearman,mixture_0083.npz,0.019115630240483048
+TCL + FastICA,signed_spearman,mixture_0084.npz,0.024748424635298874
+TCL + FastICA,signed_spearman,mixture_0085.npz,0.023084294289564426
+TCL + FastICA,signed_spearman,mixture_0086.npz,0.009793218987442832
+TCL + FastICA,signed_spearman,mixture_0087.npz,0.002691837301072671
+TCL + FastICA,signed_spearman,mixture_0088.npz,0.022162467774581564
+TCL + FastICA,signed_spearman,mixture_0089.npz,0.02252635797399917
+TCL + FastICA,signed_spearman,mixture_0090.npz,0.014176922308547921
+TCL + FastICA,signed_spearman,mixture_0091.npz,0.026364244301073463
+TCL + FastICA,signed_spearman,mixture_0092.npz,0.025860043390776723
+TCL + FastICA,signed_spearman,mixture_0093.npz,0.02137583060743485
+TCL + FastICA,signed_spearman,mixture_0094.npz,0.021882811952555686
+TCL + FastICA,signed_spearman,mixture_0095.npz,0.011796019490147813
+TCL + FastICA,signed_spearman,mixture_0096.npz,0.005453305392495843
+TCL + FastICA,signed_spearman,mixture_0097.npz,0.018305192156988174
+TCL + FastICA,signed_spearman,mixture_0098.npz,0.013435788972536212
+TCL + FastICA,signed_spearman,mixture_0099.npz,0.016557486822716395
+TCL + FastICA,magnitude_pearson,mixture_0000.npz,0.9915504911516883
+TCL + FastICA,magnitude_pearson,mixture_0001.npz,0.9908940880791475
+TCL + FastICA,magnitude_pearson,mixture_0002.npz,0.9916949601048974
+TCL + FastICA,magnitude_pearson,mixture_0003.npz,0.9922626662786986
+TCL + FastICA,magnitude_pearson,mixture_0004.npz,0.9932730522388961
+TCL + FastICA,magnitude_pearson,mixture_0005.npz,0.9917664450075867
+TCL + FastICA,magnitude_pearson,mixture_0006.npz,0.9924537204303006
+TCL + FastICA,magnitude_pearson,mixture_0007.npz,0.991878252139003
+TCL + FastICA,magnitude_pearson,mixture_0008.npz,0.9926650806346744
+TCL + FastICA,magnitude_pearson,mixture_0009.npz,0.9929775161363563
+TCL + FastICA,magnitude_pearson,mixture_0010.npz,0.9928374911216427
+TCL + FastICA,magnitude_pearson,mixture_0011.npz,0.9930388997841391
+TCL + FastICA,magnitude_pearson,mixture_0012.npz,0.9935571582571183
+TCL + FastICA,magnitude_pearson,mixture_0013.npz,0.9924543373266227
+TCL + FastICA,magnitude_pearson,mixture_0014.npz,0.990996737052062
+TCL + FastICA,magnitude_pearson,mixture_0015.npz,0.9932742564591113
+TCL + FastICA,magnitude_pearson,mixture_0016.npz,0.9919776900056282
+TCL + FastICA,magnitude_pearson,mixture_0017.npz,0.9931287138915068
+TCL + FastICA,magnitude_pearson,mixture_0018.npz,0.9919446734578666
+TCL + FastICA,magnitude_pearson,mixture_0019.npz,0.9934164235102364
+TCL + FastICA,magnitude_pearson,mixture_0020.npz,0.9921790759717743
+TCL + FastICA,magnitude_pearson,mixture_0021.npz,0.9915690994634045
+TCL + FastICA,magnitude_pearson,mixture_0022.npz,0.9935945942178995
+TCL + FastICA,magnitude_pearson,mixture_0023.npz,0.9926471568403632
+TCL + FastICA,magnitude_pearson,mixture_0024.npz,0.9914286132730901
+TCL + FastICA,magnitude_pearson,mixture_0025.npz,0.9923600634587341
+TCL + FastICA,magnitude_pearson,mixture_0026.npz,0.9924928845433872
+TCL + FastICA,magnitude_pearson,mixture_0027.npz,0.9924390211954119
+TCL + FastICA,magnitude_pearson,mixture_0028.npz,0.9928262985812942
+TCL + FastICA,magnitude_pearson,mixture_0029.npz,0.9925326553267863
+TCL + FastICA,magnitude_pearson,mixture_0030.npz,0.9877397014969841
+TCL + FastICA,magnitude_pearson,mixture_0031.npz,0.9927514011482044
+TCL + FastICA,magnitude_pearson,mixture_0032.npz,0.9926758462582038
+TCL + FastICA,magnitude_pearson,mixture_0033.npz,0.9923872140058038
+TCL + FastICA,magnitude_pearson,mixture_0034.npz,0.9935369985091259
+TCL + FastICA,magnitude_pearson,mixture_0035.npz,0.9932105866391292
+TCL + FastICA,magnitude_pearson,mixture_0036.npz,0.9928880434499452
+TCL + FastICA,magnitude_pearson,mixture_0037.npz,0.9925835213631611
+TCL + FastICA,magnitude_pearson,mixture_0038.npz,0.992332105652182
+TCL + FastICA,magnitude_pearson,mixture_0039.npz,0.9935584712311584
+TCL + FastICA,magnitude_pearson,mixture_0040.npz,0.9912142847078649
+TCL + FastICA,magnitude_pearson,mixture_0041.npz,0.9929048580076254
+TCL + FastICA,magnitude_pearson,mixture_0042.npz,0.9938522034942177
+TCL + FastICA,magnitude_pearson,mixture_0043.npz,0.9931599083342677
+TCL + FastICA,magnitude_pearson,mixture_0044.npz,0.9918640724129788
+TCL + FastICA,magnitude_pearson,mixture_0045.npz,0.9936075547875778
+TCL + FastICA,magnitude_pearson,mixture_0046.npz,0.9922609327292431
+TCL + FastICA,magnitude_pearson,mixture_0047.npz,0.9927258748309808
+TCL + FastICA,magnitude_pearson,mixture_0048.npz,0.9924480118510707
+TCL + FastICA,magnitude_pearson,mixture_0049.npz,0.9921886238569072
+TCL + FastICA,magnitude_pearson,mixture_0050.npz,0.993389161213712
+TCL + FastICA,magnitude_pearson,mixture_0051.npz,0.9932347862162599
+TCL + FastICA,magnitude_pearson,mixture_0052.npz,0.9928891219325038
+TCL + FastICA,magnitude_pearson,mixture_0053.npz,0.9926763743368641
+TCL + FastICA,magnitude_pearson,mixture_0054.npz,0.9942616430912004
+TCL + FastICA,magnitude_pearson,mixture_0055.npz,0.9930311356538232
+TCL + FastICA,magnitude_pearson,mixture_0056.npz,0.9931547242992802
+TCL + FastICA,magnitude_pearson,mixture_0057.npz,0.9932602532826971
+TCL + FastICA,magnitude_pearson,mixture_0058.npz,0.9930760862977226
+TCL + FastICA,magnitude_pearson,mixture_0059.npz,0.9928472368394672
+TCL + FastICA,magnitude_pearson,mixture_0060.npz,0.9929792809792757
+TCL + FastICA,magnitude_pearson,mixture_0061.npz,0.9907822166862275
+TCL + FastICA,magnitude_pearson,mixture_0062.npz,0.9934211929072558
+TCL + FastICA,magnitude_pearson,mixture_0063.npz,0.99274257545735
+TCL + FastICA,magnitude_pearson,mixture_0064.npz,0.9926416177838455
+TCL + FastICA,magnitude_pearson,mixture_0065.npz,0.9931302652583295
+TCL + FastICA,magnitude_pearson,mixture_0066.npz,0.9920944370046556
+TCL + FastICA,magnitude_pearson,mixture_0067.npz,0.9924199245677503
+TCL + FastICA,magnitude_pearson,mixture_0068.npz,0.992968375140709
+TCL + FastICA,magnitude_pearson,mixture_0069.npz,0.9934634234123669
+TCL + FastICA,magnitude_pearson,mixture_0070.npz,0.9934549812644381
+TCL + FastICA,magnitude_pearson,mixture_0071.npz,0.9920327926085595
+TCL + FastICA,magnitude_pearson,mixture_0072.npz,0.993436219219497
+TCL + FastICA,magnitude_pearson,mixture_0073.npz,0.9926082743089931
+TCL + FastICA,magnitude_pearson,mixture_0074.npz,0.993089977233581
+TCL + FastICA,magnitude_pearson,mixture_0075.npz,0.9925890626171132
+TCL + FastICA,magnitude_pearson,mixture_0076.npz,0.992867584982807
+TCL + FastICA,magnitude_pearson,mixture_0077.npz,0.9924815912487326
+TCL + FastICA,magnitude_pearson,mixture_0078.npz,0.9923461526655374
+TCL + FastICA,magnitude_pearson,mixture_0079.npz,0.9926905028853226
+TCL + FastICA,magnitude_pearson,mixture_0080.npz,0.9926902663403581
+TCL + FastICA,magnitude_pearson,mixture_0081.npz,0.9927950816824735
+TCL + FastICA,magnitude_pearson,mixture_0082.npz,0.9918591989483143
+TCL + FastICA,magnitude_pearson,mixture_0083.npz,0.9923324180894759
+TCL + FastICA,magnitude_pearson,mixture_0084.npz,0.9928730599360682
+TCL + FastICA,magnitude_pearson,mixture_0085.npz,0.9932160051182926
+TCL + FastICA,magnitude_pearson,mixture_0086.npz,0.9925058117063599
+TCL + FastICA,magnitude_pearson,mixture_0087.npz,0.9927581126731964
+TCL + FastICA,magnitude_pearson,mixture_0088.npz,0.9928191829698985
+TCL + FastICA,magnitude_pearson,mixture_0089.npz,0.9921688523413681
+TCL + FastICA,magnitude_pearson,mixture_0090.npz,0.9904288496377859
+TCL + FastICA,magnitude_pearson,mixture_0091.npz,0.9929793455473787
+TCL + FastICA,magnitude_pearson,mixture_0092.npz,0.9911648379201354
+TCL + FastICA,magnitude_pearson,mixture_0093.npz,0.9918583356232307
+TCL + FastICA,magnitude_pearson,mixture_0094.npz,0.9927652772096552
+TCL + FastICA,magnitude_pearson,mixture_0095.npz,0.9923631980637546
+TCL + FastICA,magnitude_pearson,mixture_0096.npz,0.9920926872221385
+TCL + FastICA,magnitude_pearson,mixture_0097.npz,0.991435038167124
+TCL + FastICA,magnitude_pearson,mixture_0098.npz,0.9925308422117188
+TCL + FastICA,magnitude_pearson,mixture_0099.npz,0.992682563271777
+TCL + FastICA,magnitude_spearman,mixture_0000.npz,0.9750815603040057
+TCL + FastICA,magnitude_spearman,mixture_0001.npz,0.974617504138821
+TCL + FastICA,magnitude_spearman,mixture_0002.npz,0.9756405445356529
+TCL + FastICA,magnitude_spearman,mixture_0003.npz,0.9750546356206851
+TCL + FastICA,magnitude_spearman,mixture_0004.npz,0.9765235415788888
+TCL + FastICA,magnitude_spearman,mixture_0005.npz,0.976223940762442
+TCL + FastICA,magnitude_spearman,mixture_0006.npz,0.9759524835835793
+TCL + FastICA,magnitude_spearman,mixture_0007.npz,0.9759573933486914
+TCL + FastICA,magnitude_spearman,mixture_0008.npz,0.9749080387858025
+TCL + FastICA,magnitude_spearman,mixture_0009.npz,0.9764953925424337
+TCL + FastICA,magnitude_spearman,mixture_0010.npz,0.9770072063911649
+TCL + FastICA,magnitude_spearman,mixture_0011.npz,0.9755340357961133
+TCL + FastICA,magnitude_spearman,mixture_0012.npz,0.9758609470606521
+TCL + FastICA,magnitude_spearman,mixture_0013.npz,0.9762775178005336
+TCL + FastICA,magnitude_spearman,mixture_0014.npz,0.9752803795071194
+TCL + FastICA,magnitude_spearman,mixture_0015.npz,0.9780599557170486
+TCL + FastICA,magnitude_spearman,mixture_0016.npz,0.9764123186590731
+TCL + FastICA,magnitude_spearman,mixture_0017.npz,0.9769867259357946
+TCL + FastICA,magnitude_spearman,mixture_0018.npz,0.9751633029003326
+TCL + FastICA,magnitude_spearman,mixture_0019.npz,0.9776007668645028
+TCL + FastICA,magnitude_spearman,mixture_0020.npz,0.9749897760690306
+TCL + FastICA,magnitude_spearman,mixture_0021.npz,0.975480260131546
+TCL + FastICA,magnitude_spearman,mixture_0022.npz,0.9759767783214071
+TCL + FastICA,magnitude_spearman,mixture_0023.npz,0.9766034231438078
+TCL + FastICA,magnitude_spearman,mixture_0024.npz,0.9748440064271312
+TCL + FastICA,magnitude_spearman,mixture_0025.npz,0.9768851189362671
+TCL + FastICA,magnitude_spearman,mixture_0026.npz,0.9774780912089214
+TCL + FastICA,magnitude_spearman,mixture_0027.npz,0.9767185093367575
+TCL + FastICA,magnitude_spearman,mixture_0028.npz,0.9764162650377589
+TCL + FastICA,magnitude_spearman,mixture_0029.npz,0.9761027833276759
+TCL + FastICA,magnitude_spearman,mixture_0030.npz,0.9749156991392669
+TCL + FastICA,magnitude_spearman,mixture_0031.npz,0.9769939334088771
+TCL + FastICA,magnitude_spearman,mixture_0032.npz,0.9744800072651336
+TCL + FastICA,magnitude_spearman,mixture_0033.npz,0.9758661904859611
+TCL + FastICA,magnitude_spearman,mixture_0034.npz,0.9761912086831479
+TCL + FastICA,magnitude_spearman,mixture_0035.npz,0.9777723160404612
+TCL + FastICA,magnitude_spearman,mixture_0036.npz,0.9754960696145909
+TCL + FastICA,magnitude_spearman,mixture_0037.npz,0.9753474148118314
+TCL + FastICA,magnitude_spearman,mixture_0038.npz,0.974820758437515
+TCL + FastICA,magnitude_spearman,mixture_0039.npz,0.9763459130210645
+TCL + FastICA,magnitude_spearman,mixture_0040.npz,0.9748079419909306
+TCL + FastICA,magnitude_spearman,mixture_0041.npz,0.9761044249733195
+TCL + FastICA,magnitude_spearman,mixture_0042.npz,0.9792495273059261
+TCL + FastICA,magnitude_spearman,mixture_0043.npz,0.9770104906137935
+TCL + FastICA,magnitude_spearman,mixture_0044.npz,0.9746610505723323
+TCL + FastICA,magnitude_spearman,mixture_0045.npz,0.9783951029486514
+TCL + FastICA,magnitude_spearman,mixture_0046.npz,0.9757096954437025
+TCL + FastICA,magnitude_spearman,mixture_0047.npz,0.9762422608804473
+TCL + FastICA,magnitude_spearman,mixture_0048.npz,0.9745741591973345
+TCL + FastICA,magnitude_spearman,mixture_0049.npz,0.975059811982303
+TCL + FastICA,magnitude_spearman,mixture_0050.npz,0.9773470931698962
+TCL + FastICA,magnitude_spearman,mixture_0051.npz,0.9762282035859855
+TCL + FastICA,magnitude_spearman,mixture_0052.npz,0.9736344533155896
+TCL + FastICA,magnitude_spearman,mixture_0053.npz,0.9753106812406206
+TCL + FastICA,magnitude_spearman,mixture_0054.npz,0.9782061939655176
+TCL + FastICA,magnitude_spearman,mixture_0055.npz,0.9761790925334147
+TCL + FastICA,magnitude_spearman,mixture_0056.npz,0.9764356258663907
+TCL + FastICA,magnitude_spearman,mixture_0057.npz,0.9759883213304996
+TCL + FastICA,magnitude_spearman,mixture_0058.npz,0.9766402246709796
+TCL + FastICA,magnitude_spearman,mixture_0059.npz,0.9765706118652255
+TCL + FastICA,magnitude_spearman,mixture_0060.npz,0.9761588971702228
+TCL + FastICA,magnitude_spearman,mixture_0061.npz,0.9746639054089546
+TCL + FastICA,magnitude_spearman,mixture_0062.npz,0.9751195920710656
+TCL + FastICA,magnitude_spearman,mixture_0063.npz,0.9757260071247702
+TCL + FastICA,magnitude_spearman,mixture_0064.npz,0.9760222988168477
+TCL + FastICA,magnitude_spearman,mixture_0065.npz,0.9757265548092968
+TCL + FastICA,magnitude_spearman,mixture_0066.npz,0.9741845868602925
+TCL + FastICA,magnitude_spearman,mixture_0067.npz,0.9761192497268675
+TCL + FastICA,magnitude_spearman,mixture_0068.npz,0.9755849697808627
+TCL + FastICA,magnitude_spearman,mixture_0069.npz,0.9762818520228091
+TCL + FastICA,magnitude_spearman,mixture_0070.npz,0.9758669426610599
+TCL + FastICA,magnitude_spearman,mixture_0071.npz,0.9752183707877928
+TCL + FastICA,magnitude_spearman,mixture_0072.npz,0.9767164376243498
+TCL + FastICA,magnitude_spearman,mixture_0073.npz,0.9752275646179085
+TCL + FastICA,magnitude_spearman,mixture_0074.npz,0.9759362499022206
+TCL + FastICA,magnitude_spearman,mixture_0075.npz,0.9747531010073097
+TCL + FastICA,magnitude_spearman,mixture_0076.npz,0.9748760780851983
+TCL + FastICA,magnitude_spearman,mixture_0077.npz,0.9769497923288553
+TCL + FastICA,magnitude_spearman,mixture_0078.npz,0.9757078623499895
+TCL + FastICA,magnitude_spearman,mixture_0079.npz,0.9761215077556791
+TCL + FastICA,magnitude_spearman,mixture_0080.npz,0.9758219863482922
+TCL + FastICA,magnitude_spearman,mixture_0081.npz,0.9759854909194833
+TCL + FastICA,magnitude_spearman,mixture_0082.npz,0.974381590151482
+TCL + FastICA,magnitude_spearman,mixture_0083.npz,0.9749477089244427
+TCL + FastICA,magnitude_spearman,mixture_0084.npz,0.9762970753224112
+TCL + FastICA,magnitude_spearman,mixture_0085.npz,0.9765483633836425
+TCL + FastICA,magnitude_spearman,mixture_0086.npz,0.9761080312082286
+TCL + FastICA,magnitude_spearman,mixture_0087.npz,0.976298849555923
+TCL + FastICA,magnitude_spearman,mixture_0088.npz,0.9764412019885114
+TCL + FastICA,magnitude_spearman,mixture_0089.npz,0.9764696984015175
+TCL + FastICA,magnitude_spearman,mixture_0090.npz,0.9735117545758086
+TCL + FastICA,magnitude_spearman,mixture_0091.npz,0.9749131626877372
+TCL + FastICA,magnitude_spearman,mixture_0092.npz,0.9718266401768887
+TCL + FastICA,magnitude_spearman,mixture_0093.npz,0.9762107185705464
+TCL + FastICA,magnitude_spearman,mixture_0094.npz,0.9760052500404337
+TCL + FastICA,magnitude_spearman,mixture_0095.npz,0.9769987717269205
+TCL + FastICA,magnitude_spearman,mixture_0096.npz,0.9760004278316532
+TCL + FastICA,magnitude_spearman,mixture_0097.npz,0.9750738241519223
+TCL + FastICA,magnitude_spearman,mixture_0098.npz,0.9762322286410907
+TCL + FastICA,magnitude_spearman,mixture_0099.npz,0.9754889861738985
+Signed TCL,signed_pearson,mixture_0000.npz,0.999947667028884
+Signed TCL,signed_pearson,mixture_0001.npz,0.99994981690055
+Signed TCL,signed_pearson,mixture_0002.npz,0.999947633698523
+Signed TCL,signed_pearson,mixture_0003.npz,0.9999496814415143
+Signed TCL,signed_pearson,mixture_0004.npz,0.9999472938808789
+Signed TCL,signed_pearson,mixture_0005.npz,0.9999471705168704
+Signed TCL,signed_pearson,mixture_0006.npz,0.9999466940977866
+Signed TCL,signed_pearson,mixture_0007.npz,0.9999486883594201
+Signed TCL,signed_pearson,mixture_0008.npz,0.9999481452521003
+Signed TCL,signed_pearson,mixture_0009.npz,0.9999496628368858
+Signed TCL,signed_pearson,mixture_0010.npz,0.9999482982065308
+Signed TCL,signed_pearson,mixture_0011.npz,0.9999465135278286
+Signed TCL,signed_pearson,mixture_0012.npz,0.9999500628277542
+Signed TCL,signed_pearson,mixture_0013.npz,0.999947065856634
+Signed TCL,signed_pearson,mixture_0014.npz,0.9999469721762828
+Signed TCL,signed_pearson,mixture_0015.npz,0.999944964698194
+Signed TCL,signed_pearson,mixture_0016.npz,0.9999477268936542
+Signed TCL,signed_pearson,mixture_0017.npz,0.9999473875705309
+Signed TCL,signed_pearson,mixture_0018.npz,0.9999485439306437
+Signed TCL,signed_pearson,mixture_0019.npz,0.999947759663876
+Signed TCL,signed_pearson,mixture_0020.npz,0.9999494244418032
+Signed TCL,signed_pearson,mixture_0021.npz,0.9999465232631696
+Signed TCL,signed_pearson,mixture_0022.npz,0.9999476529972668
+Signed TCL,signed_pearson,mixture_0023.npz,0.9999473899576241
+Signed TCL,signed_pearson,mixture_0024.npz,0.9999496479946755
+Signed TCL,signed_pearson,mixture_0025.npz,0.9999482578269254
+Signed TCL,signed_pearson,mixture_0026.npz,0.999948275094164
+Signed TCL,signed_pearson,mixture_0027.npz,0.9999462487994473
+Signed TCL,signed_pearson,mixture_0028.npz,0.9999486292728027
+Signed TCL,signed_pearson,mixture_0029.npz,0.9999475908610719
+Signed TCL,signed_pearson,mixture_0030.npz,0.9999501811168627
+Signed TCL,signed_pearson,mixture_0031.npz,0.9999476114489376
+Signed TCL,signed_pearson,mixture_0032.npz,0.9999494801771955
+Signed TCL,signed_pearson,mixture_0033.npz,0.9999483781041951
+Signed TCL,signed_pearson,mixture_0034.npz,0.9999485620481805
+Signed TCL,signed_pearson,mixture_0035.npz,0.9999501620835998
+Signed TCL,signed_pearson,mixture_0036.npz,0.999948178580721
+Signed TCL,signed_pearson,mixture_0037.npz,0.9999475241027651
+Signed TCL,signed_pearson,mixture_0038.npz,0.9999471380881322
+Signed TCL,signed_pearson,mixture_0039.npz,0.9999482861915118
+Signed TCL,signed_pearson,mixture_0040.npz,0.9999479149079212
+Signed TCL,signed_pearson,mixture_0041.npz,0.9999475226640259
+Signed TCL,signed_pearson,mixture_0042.npz,0.9999491545424357
+Signed TCL,signed_pearson,mixture_0043.npz,0.9999486413719287
+Signed TCL,signed_pearson,mixture_0044.npz,0.9999487681044903
+Signed TCL,signed_pearson,mixture_0045.npz,0.9999473980181417
+Signed TCL,signed_pearson,mixture_0046.npz,0.9999485037561985
+Signed TCL,signed_pearson,mixture_0047.npz,0.9999486286055292
+Signed TCL,signed_pearson,mixture_0048.npz,0.9999479650410943
+Signed TCL,signed_pearson,mixture_0049.npz,0.9999491195646444
+Signed TCL,signed_pearson,mixture_0050.npz,0.9999492382358626
+Signed TCL,signed_pearson,mixture_0051.npz,0.9999484163607186
+Signed TCL,signed_pearson,mixture_0052.npz,0.9999456756856051
+Signed TCL,signed_pearson,mixture_0053.npz,0.9999476557944151
+Signed TCL,signed_pearson,mixture_0054.npz,0.9999480540637363
+Signed TCL,signed_pearson,mixture_0055.npz,0.9999463338398875
+Signed TCL,signed_pearson,mixture_0056.npz,0.9999495760292995
+Signed TCL,signed_pearson,mixture_0057.npz,0.9999487376408308
+Signed TCL,signed_pearson,mixture_0058.npz,0.9999493620083099
+Signed TCL,signed_pearson,mixture_0059.npz,0.9999477743922878
+Signed TCL,signed_pearson,mixture_0060.npz,0.9999486724312767
+Signed TCL,signed_pearson,mixture_0061.npz,0.9999484180095797
+Signed TCL,signed_pearson,mixture_0062.npz,0.9999477051404435
+Signed TCL,signed_pearson,mixture_0063.npz,0.9999471665661019
+Signed TCL,signed_pearson,mixture_0064.npz,0.9999463204418741
+Signed TCL,signed_pearson,mixture_0065.npz,0.9999471634299913
+Signed TCL,signed_pearson,mixture_0066.npz,0.9999466597694171
+Signed TCL,signed_pearson,mixture_0067.npz,0.9999476480250509
+Signed TCL,signed_pearson,mixture_0068.npz,0.9999473391186299
+Signed TCL,signed_pearson,mixture_0069.npz,0.9999488287675733
+Signed TCL,signed_pearson,mixture_0070.npz,0.9999474976444437
+Signed TCL,signed_pearson,mixture_0071.npz,0.9999485549950089
+Signed TCL,signed_pearson,mixture_0072.npz,0.9999489099814914
+Signed TCL,signed_pearson,mixture_0073.npz,0.9999476710245326
+Signed TCL,signed_pearson,mixture_0074.npz,0.9999478482271993
+Signed TCL,signed_pearson,mixture_0075.npz,0.99994728730528
+Signed TCL,signed_pearson,mixture_0076.npz,0.9999497926903417
+Signed TCL,signed_pearson,mixture_0077.npz,0.9999478922410618
+Signed TCL,signed_pearson,mixture_0078.npz,0.9999492725218508
+Signed TCL,signed_pearson,mixture_0079.npz,0.9999470617072026
+Signed TCL,signed_pearson,mixture_0080.npz,0.999947962075072
+Signed TCL,signed_pearson,mixture_0081.npz,0.9999481996602961
+Signed TCL,signed_pearson,mixture_0082.npz,0.9999462380453803
+Signed TCL,signed_pearson,mixture_0083.npz,0.9999473900639818
+Signed TCL,signed_pearson,mixture_0084.npz,0.9999495011775907
+Signed TCL,signed_pearson,mixture_0085.npz,0.9999475645343745
+Signed TCL,signed_pearson,mixture_0086.npz,0.999947976313059
+Signed TCL,signed_pearson,mixture_0087.npz,0.9999476392379159
+Signed TCL,signed_pearson,mixture_0088.npz,0.9999491054301811
+Signed TCL,signed_pearson,mixture_0089.npz,0.9999482324794202
+Signed TCL,signed_pearson,mixture_0090.npz,0.9999481462181099
+Signed TCL,signed_pearson,mixture_0091.npz,0.9999482005542145
+Signed TCL,signed_pearson,mixture_0092.npz,0.9999492313663506
+Signed TCL,signed_pearson,mixture_0093.npz,0.999948817068954
+Signed TCL,signed_pearson,mixture_0094.npz,0.9999488491319086
+Signed TCL,signed_pearson,mixture_0095.npz,0.9999487913188789
+Signed TCL,signed_pearson,mixture_0096.npz,0.999946108384064
+Signed TCL,signed_pearson,mixture_0097.npz,0.9999486526864442
+Signed TCL,signed_pearson,mixture_0098.npz,0.99994774966722
+Signed TCL,signed_pearson,mixture_0099.npz,0.9999476989072176
+Signed TCL,signed_spearman,mixture_0000.npz,0.9999011324864879
+Signed TCL,signed_spearman,mixture_0001.npz,0.9999007449250819
+Signed TCL,signed_spearman,mixture_0002.npz,0.9998989299390479
+Signed TCL,signed_spearman,mixture_0003.npz,0.9999005718412953
+Signed TCL,signed_spearman,mixture_0004.npz,0.9998969414514751
+Signed TCL,signed_spearman,mixture_0005.npz,0.9999009094540747
+Signed TCL,signed_spearman,mixture_0006.npz,0.9999016104494762
+Signed TCL,signed_spearman,mixture_0007.npz,0.9999040302385769
+Signed TCL,signed_spearman,mixture_0008.npz,0.9999030594077853
+Signed TCL,signed_spearman,mixture_0009.npz,0.9999005123877435
+Signed TCL,signed_spearman,mixture_0010.npz,0.9999047204104382
+Signed TCL,signed_spearman,mixture_0011.npz,0.9999008997533221
+Signed TCL,signed_spearman,mixture_0012.npz,0.999897849055079
+Signed TCL,signed_spearman,mixture_0013.npz,0.9999008025215769
+Signed TCL,signed_spearman,mixture_0014.npz,0.9999000106072584
+Signed TCL,signed_spearman,mixture_0015.npz,0.9998915289307742
+Signed TCL,signed_spearman,mixture_0016.npz,0.9999035920332406
+Signed TCL,signed_spearman,mixture_0017.npz,0.9998978941751935
+Signed TCL,signed_spearman,mixture_0018.npz,0.9999017370629095
+Signed TCL,signed_spearman,mixture_0019.npz,0.9998973377884166
+Signed TCL,signed_spearman,mixture_0020.npz,0.9999054783603069
+Signed TCL,signed_spearman,mixture_0021.npz,0.9999027306267978
+Signed TCL,signed_spearman,mixture_0022.npz,0.99990036373542
+Signed TCL,signed_spearman,mixture_0023.npz,0.9999020429115419
+Signed TCL,signed_spearman,mixture_0024.npz,0.9998993580172292
+Signed TCL,signed_spearman,mixture_0025.npz,0.999902662472071
+Signed TCL,signed_spearman,mixture_0026.npz,0.9999030775372294
+Signed TCL,signed_spearman,mixture_0027.npz,0.9998935225043328
+Signed TCL,signed_spearman,mixture_0028.npz,0.9998985374790336
+Signed TCL,signed_spearman,mixture_0029.npz,0.9999019958277429
+Signed TCL,signed_spearman,mixture_0030.npz,0.9999000722633822
+Signed TCL,signed_spearman,mixture_0031.npz,0.9998983162257978
+Signed TCL,signed_spearman,mixture_0032.npz,0.999895933947216
+Signed TCL,signed_spearman,mixture_0033.npz,0.9999006721573278
+Signed TCL,signed_spearman,mixture_0034.npz,0.9999013037008622
+Signed TCL,signed_spearman,mixture_0035.npz,0.999900583365284
+Signed TCL,signed_spearman,mixture_0036.npz,0.9998995835212507
+Signed TCL,signed_spearman,mixture_0037.npz,0.9998997979905321
+Signed TCL,signed_spearman,mixture_0038.npz,0.9998939845520827
+Signed TCL,signed_spearman,mixture_0039.npz,0.9998962538357231
+Signed TCL,signed_spearman,mixture_0040.npz,0.9998974340276703
+Signed TCL,signed_spearman,mixture_0041.npz,0.9998922748818999
+Signed TCL,signed_spearman,mixture_0042.npz,0.9998982462734961
+Signed TCL,signed_spearman,mixture_0043.npz,0.9999013342850109
+Signed TCL,signed_spearman,mixture_0044.npz,0.9999052490855866
+Signed TCL,signed_spearman,mixture_0045.npz,0.9999008061965746
+Signed TCL,signed_spearman,mixture_0046.npz,0.9999006843807736
+Signed TCL,signed_spearman,mixture_0047.npz,0.999904944570248
+Signed TCL,signed_spearman,mixture_0048.npz,0.9998989337374604
+Signed TCL,signed_spearman,mixture_0049.npz,0.9998985186882035
+Signed TCL,signed_spearman,mixture_0050.npz,0.9998975588934592
+Signed TCL,signed_spearman,mixture_0051.npz,0.999903090586197
+Signed TCL,signed_spearman,mixture_0052.npz,0.9998838230339682
+Signed TCL,signed_spearman,mixture_0053.npz,0.9998952499265652
+Signed TCL,signed_spearman,mixture_0054.npz,0.9998938749335422
+Signed TCL,signed_spearman,mixture_0055.npz,0.9998984302367756
+Signed TCL,signed_spearman,mixture_0056.npz,0.9998975312828126
+Signed TCL,signed_spearman,mixture_0057.npz,0.9998966065899652
+Signed TCL,signed_spearman,mixture_0058.npz,0.9999033437743247
+Signed TCL,signed_spearman,mixture_0059.npz,0.9999008754817899
+Signed TCL,signed_spearman,mixture_0060.npz,0.9998947279543278
+Signed TCL,signed_spearman,mixture_0061.npz,0.9998966288130815
+Signed TCL,signed_spearman,mixture_0062.npz,0.9998951062332826
+Signed TCL,signed_spearman,mixture_0063.npz,0.9998969472922715
+Signed TCL,signed_spearman,mixture_0064.npz,0.9998954112809058
+Signed TCL,signed_spearman,mixture_0065.npz,0.999898276400109
+Signed TCL,signed_spearman,mixture_0066.npz,0.9998990564374598
+Signed TCL,signed_spearman,mixture_0067.npz,0.9999008270473192
+Signed TCL,signed_spearman,mixture_0068.npz,0.9998958233544004
+Signed TCL,signed_spearman,mixture_0069.npz,0.9999010377960151
+Signed TCL,signed_spearman,mixture_0070.npz,0.9998932535708851
+Signed TCL,signed_spearman,mixture_0071.npz,0.9998975725817129
+Signed TCL,signed_spearman,mixture_0072.npz,0.9999008251564909
+Signed TCL,signed_spearman,mixture_0073.npz,0.9999014269388856
+Signed TCL,signed_spearman,mixture_0074.npz,0.9998970241639613
+Signed TCL,signed_spearman,mixture_0075.npz,0.999900454245453
+Signed TCL,signed_spearman,mixture_0076.npz,0.9999006221128702
+Signed TCL,signed_spearman,mixture_0077.npz,0.9999002122343789
+Signed TCL,signed_spearman,mixture_0078.npz,0.9999007041891724
+Signed TCL,signed_spearman,mixture_0079.npz,0.9999005935293677
+Signed TCL,signed_spearman,mixture_0080.npz,0.9999024746389926
+Signed TCL,signed_spearman,mixture_0081.npz,0.9999035056670058
+Signed TCL,signed_spearman,mixture_0082.npz,0.9998987998568554
+Signed TCL,signed_spearman,mixture_0083.npz,0.9998979841288924
+Signed TCL,signed_spearman,mixture_0084.npz,0.9998986173565357
+Signed TCL,signed_spearman,mixture_0085.npz,0.9998950433250298
+Signed TCL,signed_spearman,mixture_0086.npz,0.9999009138471382
+Signed TCL,signed_spearman,mixture_0087.npz,0.999900720592395
+Signed TCL,signed_spearman,mixture_0088.npz,0.999903146237018
+Signed TCL,signed_spearman,mixture_0089.npz,0.9999001701043315
+Signed TCL,signed_spearman,mixture_0090.npz,0.999898638037557
+Signed TCL,signed_spearman,mixture_0091.npz,0.9998958815997091
+Signed TCL,signed_spearman,mixture_0092.npz,0.9998871450115389
+Signed TCL,signed_spearman,mixture_0093.npz,0.9999026836430103
+Signed TCL,signed_spearman,mixture_0094.npz,0.9998997128883939
+Signed TCL,signed_spearman,mixture_0095.npz,0.9999025975836118
+Signed TCL,signed_spearman,mixture_0096.npz,0.9998980190904277
+Signed TCL,signed_spearman,mixture_0097.npz,0.9998945499500259
+Signed TCL,signed_spearman,mixture_0098.npz,0.9998990722429465
+Signed TCL,signed_spearman,mixture_0099.npz,0.9999000879752297
+Signed TCL,magnitude_pearson,mixture_0000.npz,0.9998980961725412
+Signed TCL,magnitude_pearson,mixture_0001.npz,0.9999025628558655
+Signed TCL,magnitude_pearson,mixture_0002.npz,0.9998994040369535
+Signed TCL,magnitude_pearson,mixture_0003.npz,0.9999030357429826
+Signed TCL,magnitude_pearson,mixture_0004.npz,0.9998976022365953
+Signed TCL,magnitude_pearson,mixture_0005.npz,0.9998983292072993
+Signed TCL,magnitude_pearson,mixture_0006.npz,0.9998965577205597
+Signed TCL,magnitude_pearson,mixture_0007.npz,0.9999008236903748
+Signed TCL,magnitude_pearson,mixture_0008.npz,0.999899321380656
+Signed TCL,magnitude_pearson,mixture_0009.npz,0.9999025912669716
+Signed TCL,magnitude_pearson,mixture_0010.npz,0.9998987364887104
+Signed TCL,magnitude_pearson,mixture_0011.npz,0.9998974416937727
+Signed TCL,magnitude_pearson,mixture_0012.npz,0.9999038973895437
+Signed TCL,magnitude_pearson,mixture_0013.npz,0.9998984139225034
+Signed TCL,magnitude_pearson,mixture_0014.npz,0.9998963051067884
+Signed TCL,magnitude_pearson,mixture_0015.npz,0.9998905837865703
+Signed TCL,magnitude_pearson,mixture_0016.npz,0.9998978226315975
+Signed TCL,magnitude_pearson,mixture_0017.npz,0.999897907659024
+Signed TCL,magnitude_pearson,mixture_0018.npz,0.9999012702262717
+Signed TCL,magnitude_pearson,mixture_0019.npz,0.9998977035563548
+Signed TCL,magnitude_pearson,mixture_0020.npz,0.9999011441378136
+Signed TCL,magnitude_pearson,mixture_0021.npz,0.9998969764263228
+Signed TCL,magnitude_pearson,mixture_0022.npz,0.9998997490873345
+Signed TCL,magnitude_pearson,mixture_0023.npz,0.9998983834797716
+Signed TCL,magnitude_pearson,mixture_0024.npz,0.9999024575268936
+Signed TCL,magnitude_pearson,mixture_0025.npz,0.9998991112492844
+Signed TCL,magnitude_pearson,mixture_0026.npz,0.9998998640828317
+Signed TCL,magnitude_pearson,mixture_0027.npz,0.999894698262258
+Signed TCL,magnitude_pearson,mixture_0028.npz,0.9999007711324044
+Signed TCL,magnitude_pearson,mixture_0029.npz,0.9998986207609813
+Signed TCL,magnitude_pearson,mixture_0030.npz,0.9999044594760559
+Signed TCL,magnitude_pearson,mixture_0031.npz,0.9998978149233199
+Signed TCL,magnitude_pearson,mixture_0032.npz,0.9999041248571294
+Signed TCL,magnitude_pearson,mixture_0033.npz,0.9999004499861969
+Signed TCL,magnitude_pearson,mixture_0034.npz,0.999901265706324
+Signed TCL,magnitude_pearson,mixture_0035.npz,0.9999033589041703
+Signed TCL,magnitude_pearson,mixture_0036.npz,0.9999001126107151
+Signed TCL,magnitude_pearson,mixture_0037.npz,0.9998982355980999
+Signed TCL,magnitude_pearson,mixture_0038.npz,0.9998964430731607
+Signed TCL,magnitude_pearson,mixture_0039.npz,0.9999002394692013
+Signed TCL,magnitude_pearson,mixture_0040.npz,0.9999000350354538
+Signed TCL,magnitude_pearson,mixture_0041.npz,0.9999002908026954
+Signed TCL,magnitude_pearson,mixture_0042.npz,0.9999016034237351
+Signed TCL,magnitude_pearson,mixture_0043.npz,0.9999005917138122
+Signed TCL,magnitude_pearson,mixture_0044.npz,0.9999005263590064
+Signed TCL,magnitude_pearson,mixture_0045.npz,0.9998986136294076
+Signed TCL,magnitude_pearson,mixture_0046.npz,0.9999006518681446
+Signed TCL,magnitude_pearson,mixture_0047.npz,0.9999001886757324
+Signed TCL,magnitude_pearson,mixture_0048.npz,0.9999004547763303
+Signed TCL,magnitude_pearson,mixture_0049.npz,0.9999026468647184
+Signed TCL,magnitude_pearson,mixture_0050.npz,0.9999017941274542
+Signed TCL,magnitude_pearson,mixture_0051.npz,0.9998999945158207
+Signed TCL,magnitude_pearson,mixture_0052.npz,0.9998971724098249
+Signed TCL,magnitude_pearson,mixture_0053.npz,0.9998981129292333
+Signed TCL,magnitude_pearson,mixture_0054.npz,0.9999021491875391
+Signed TCL,magnitude_pearson,mixture_0055.npz,0.999896073004257
+Signed TCL,magnitude_pearson,mixture_0056.npz,0.999902227991774
+Signed TCL,magnitude_pearson,mixture_0057.npz,0.9999021108415407
+Signed TCL,magnitude_pearson,mixture_0058.npz,0.9999023031466578
+Signed TCL,magnitude_pearson,mixture_0059.npz,0.9999002249529909
+Signed TCL,magnitude_pearson,mixture_0060.npz,0.9999021313503628
+Signed TCL,magnitude_pearson,mixture_0061.npz,0.9998991967239489
+Signed TCL,magnitude_pearson,mixture_0062.npz,0.9998991416853444
+Signed TCL,magnitude_pearson,mixture_0063.npz,0.9998981666893829
+Signed TCL,magnitude_pearson,mixture_0064.npz,0.9998966511660745
+Signed TCL,magnitude_pearson,mixture_0065.npz,0.9998989997132366
+Signed TCL,magnitude_pearson,mixture_0066.npz,0.9998956130276504
+Signed TCL,magnitude_pearson,mixture_0067.npz,0.9998979186518405
+Signed TCL,magnitude_pearson,mixture_0068.npz,0.9998994087218109
+Signed TCL,magnitude_pearson,mixture_0069.npz,0.9999010921411249
+Signed TCL,magnitude_pearson,mixture_0070.npz,0.9998996441389847
+Signed TCL,magnitude_pearson,mixture_0071.npz,0.9999020509414528
+Signed TCL,magnitude_pearson,mixture_0072.npz,0.9999023477153114
+Signed TCL,magnitude_pearson,mixture_0073.npz,0.9998981237432615
+Signed TCL,magnitude_pearson,mixture_0074.npz,0.9998988363641834
+Signed TCL,magnitude_pearson,mixture_0075.npz,0.9998981551830175
+Signed TCL,magnitude_pearson,mixture_0076.npz,0.9999039674856431
+Signed TCL,magnitude_pearson,mixture_0077.npz,0.9998988180126774
+Signed TCL,magnitude_pearson,mixture_0078.npz,0.9999024711339964
+Signed TCL,magnitude_pearson,mixture_0079.npz,0.9998986152352595
+Signed TCL,magnitude_pearson,mixture_0080.npz,0.9998993996981544
+Signed TCL,magnitude_pearson,mixture_0081.npz,0.9998987260588331
+Signed TCL,magnitude_pearson,mixture_0082.npz,0.9998959636295264
+Signed TCL,magnitude_pearson,mixture_0083.npz,0.9998974041173387
+Signed TCL,magnitude_pearson,mixture_0084.npz,0.9999004443479668
+Signed TCL,magnitude_pearson,mixture_0085.npz,0.9999002429324
+Signed TCL,magnitude_pearson,mixture_0086.npz,0.9999001121048922
+Signed TCL,magnitude_pearson,mixture_0087.npz,0.9998984066344038
+Signed TCL,magnitude_pearson,mixture_0088.npz,0.9999015221074632
+Signed TCL,magnitude_pearson,mixture_0089.npz,0.9999012121041552
+Signed TCL,magnitude_pearson,mixture_0090.npz,0.999900340773844
+Signed TCL,magnitude_pearson,mixture_0091.npz,0.9999015381428069
+Signed TCL,magnitude_pearson,mixture_0092.npz,0.9999033286860866
+Signed TCL,magnitude_pearson,mixture_0093.npz,0.9999012790832509
+Signed TCL,magnitude_pearson,mixture_0094.npz,0.9999021383126507
+Signed TCL,magnitude_pearson,mixture_0095.npz,0.999900150297701
+Signed TCL,magnitude_pearson,mixture_0096.npz,0.9998947628851313
+Signed TCL,magnitude_pearson,mixture_0097.npz,0.9999023990815613
+Signed TCL,magnitude_pearson,mixture_0098.npz,0.999898821956243
+Signed TCL,magnitude_pearson,mixture_0099.npz,0.9998990815246102
+Signed TCL,magnitude_spearman,mixture_0000.npz,0.9995921463029218
+Signed TCL,magnitude_spearman,mixture_0001.npz,0.9996027473554712
+Signed TCL,magnitude_spearman,mixture_0002.npz,0.9995968900031367
+Signed TCL,magnitude_spearman,mixture_0003.npz,0.9995961536791382
+Signed TCL,magnitude_spearman,mixture_0004.npz,0.999580121835707
+Signed TCL,magnitude_spearman,mixture_0005.npz,0.999600160976091
+Signed TCL,magnitude_spearman,mixture_0006.npz,0.9995970411716992
+Signed TCL,magnitude_spearman,mixture_0007.npz,0.9996067408483489
+Signed TCL,magnitude_spearman,mixture_0008.npz,0.9996039699527361
+Signed TCL,magnitude_spearman,mixture_0009.npz,0.9995885979910343
+Signed TCL,magnitude_spearman,mixture_0010.npz,0.9996061149441028
+Signed TCL,magnitude_spearman,mixture_0011.npz,0.9995936046289617
+Signed TCL,magnitude_spearman,mixture_0012.npz,0.9995917946392392
+Signed TCL,magnitude_spearman,mixture_0013.npz,0.9995952852100227
+Signed TCL,magnitude_spearman,mixture_0014.npz,0.9995909812542358
+Signed TCL,magnitude_spearman,mixture_0015.npz,0.999572431574975
+Signed TCL,magnitude_spearman,mixture_0016.npz,0.9996102324040368
+Signed TCL,magnitude_spearman,mixture_0017.npz,0.9995767971537876
+Signed TCL,magnitude_spearman,mixture_0018.npz,0.9996011995110146
+Signed TCL,magnitude_spearman,mixture_0019.npz,0.9995819808044176
+Signed TCL,magnitude_spearman,mixture_0020.npz,0.9996123764993412
+Signed TCL,magnitude_spearman,mixture_0021.npz,0.9996110260224998
+Signed TCL,magnitude_spearman,mixture_0022.npz,0.9995910060742141
+Signed TCL,magnitude_spearman,mixture_0023.npz,0.9996016415831622
+Signed TCL,magnitude_spearman,mixture_0024.npz,0.9995882322600247
+Signed TCL,magnitude_spearman,mixture_0025.npz,0.9995994491234284
+Signed TCL,magnitude_spearman,mixture_0026.npz,0.9996068646102185
+Signed TCL,magnitude_spearman,mixture_0027.npz,0.9995764342252372
+Signed TCL,magnitude_spearman,mixture_0028.npz,0.999582226364786
+Signed TCL,magnitude_spearman,mixture_0029.npz,0.9996002615378277
+Signed TCL,magnitude_spearman,mixture_0030.npz,0.9995955550407034
+Signed TCL,magnitude_spearman,mixture_0031.npz,0.999586707392868
+Signed TCL,magnitude_spearman,mixture_0032.npz,0.9995859257116612
+Signed TCL,magnitude_spearman,mixture_0033.npz,0.9995945656504714
+Signed TCL,magnitude_spearman,mixture_0034.npz,0.999597408607388
+Signed TCL,magnitude_spearman,mixture_0035.npz,0.999604072145913
+Signed TCL,magnitude_spearman,mixture_0036.npz,0.999593162334319
+Signed TCL,magnitude_spearman,mixture_0037.npz,0.9995853027592814
+Signed TCL,magnitude_spearman,mixture_0038.npz,0.9995771042804299
+Signed TCL,magnitude_spearman,mixture_0039.npz,0.9995937369785133
+Signed TCL,magnitude_spearman,mixture_0040.npz,0.9995835677381935
+Signed TCL,magnitude_spearman,mixture_0041.npz,0.9995684844787582
+Signed TCL,magnitude_spearman,mixture_0042.npz,0.9995966410963237
+Signed TCL,magnitude_spearman,mixture_0043.npz,0.9995955507793027
+Signed TCL,magnitude_spearman,mixture_0044.npz,0.9996148166247592
+Signed TCL,magnitude_spearman,mixture_0045.npz,0.9996110114126389
+Signed TCL,magnitude_spearman,mixture_0046.npz,0.9995921476392058
+Signed TCL,magnitude_spearman,mixture_0047.npz,0.9996096412029825
+Signed TCL,magnitude_spearman,mixture_0048.npz,0.9995877331610946
+Signed TCL,magnitude_spearman,mixture_0049.npz,0.9995912207181884
+Signed TCL,magnitude_spearman,mixture_0050.npz,0.999585038890741
+Signed TCL,magnitude_spearman,mixture_0051.npz,0.9995981799925957
+Signed TCL,magnitude_spearman,mixture_0052.npz,0.9995383918668113
+Signed TCL,magnitude_spearman,mixture_0053.npz,0.9995741703872427
+Signed TCL,magnitude_spearman,mixture_0054.npz,0.9995850526653666
+Signed TCL,magnitude_spearman,mixture_0055.npz,0.999579957730894
+Signed TCL,magnitude_spearman,mixture_0056.npz,0.9995938877446121
+Signed TCL,magnitude_spearman,mixture_0057.npz,0.9995765189770767
+Signed TCL,magnitude_spearman,mixture_0058.npz,0.9996059539011174
+Signed TCL,magnitude_spearman,mixture_0059.npz,0.9995996163752847
+Signed TCL,magnitude_spearman,mixture_0060.npz,0.9995812520392882
+Signed TCL,magnitude_spearman,mixture_0061.npz,0.9995853515816993
+Signed TCL,magnitude_spearman,mixture_0062.npz,0.9995725153268402
+Signed TCL,magnitude_spearman,mixture_0063.npz,0.9995756099001085
+Signed TCL,magnitude_spearman,mixture_0064.npz,0.9995779095707555
+Signed TCL,magnitude_spearman,mixture_0065.npz,0.9995805706682459
+Signed TCL,magnitude_spearman,mixture_0066.npz,0.9995941792255718
+Signed TCL,magnitude_spearman,mixture_0067.npz,0.9995989127002327
+Signed TCL,magnitude_spearman,mixture_0068.npz,0.9995738552633433
+Signed TCL,magnitude_spearman,mixture_0069.npz,0.9995934056690192
+Signed TCL,magnitude_spearman,mixture_0070.npz,0.9995696531735928
+Signed TCL,magnitude_spearman,mixture_0071.npz,0.9995813324066567
+Signed TCL,magnitude_spearman,mixture_0072.npz,0.9995953651223153
+Signed TCL,magnitude_spearman,mixture_0073.npz,0.9996034346057706
+Signed TCL,magnitude_spearman,mixture_0074.npz,0.9995793065595302
+Signed TCL,magnitude_spearman,mixture_0075.npz,0.9995945076646522
+Signed TCL,magnitude_spearman,mixture_0076.npz,0.9996004476669426
+Signed TCL,magnitude_spearman,mixture_0077.npz,0.9995949633949424
+Signed TCL,magnitude_spearman,mixture_0078.npz,0.9995961761721961
+Signed TCL,magnitude_spearman,mixture_0079.npz,0.9995886096573582
+Signed TCL,magnitude_spearman,mixture_0080.npz,0.9996016189687564
+Signed TCL,magnitude_spearman,mixture_0081.npz,0.999606176850951
+Signed TCL,magnitude_spearman,mixture_0082.npz,0.9995850453635915
+Signed TCL,magnitude_spearman,mixture_0083.npz,0.9995851131899828
+Signed TCL,magnitude_spearman,mixture_0084.npz,0.9996054381933561
+Signed TCL,magnitude_spearman,mixture_0085.npz,0.9995780455948012
+Signed TCL,magnitude_spearman,mixture_0086.npz,0.9995910056437929
+Signed TCL,magnitude_spearman,mixture_0087.npz,0.9995978965345282
+Signed TCL,magnitude_spearman,mixture_0088.npz,0.9996017950604711
+Signed TCL,magnitude_spearman,mixture_0089.npz,0.9995937783404607
+Signed TCL,magnitude_spearman,mixture_0090.npz,0.9995902587310337
+Signed TCL,magnitude_spearman,mixture_0091.npz,0.9995890676400598
+Signed TCL,magnitude_spearman,mixture_0092.npz,0.9995618360528447
+Signed TCL,magnitude_spearman,mixture_0093.npz,0.9996021824449537
+Signed TCL,magnitude_spearman,mixture_0094.npz,0.9995886932097643
+Signed TCL,magnitude_spearman,mixture_0095.npz,0.9996075355664682
+Signed TCL,magnitude_spearman,mixture_0096.npz,0.9995909525431697
+Signed TCL,magnitude_spearman,mixture_0097.npz,0.999572103624081
+Signed TCL,magnitude_spearman,mixture_0098.npz,0.9995925087182208
+Signed TCL,magnitude_spearman,mixture_0099.npz,0.9995931904131763
+FastICA on X,signed_pearson,mixture_0000.npz,0.747603008641319
+FastICA on X,signed_pearson,mixture_0001.npz,0.733301209402494
+FastICA on X,signed_pearson,mixture_0002.npz,0.7480444740519744
+FastICA on X,signed_pearson,mixture_0003.npz,0.7414399175965355
+FastICA on X,signed_pearson,mixture_0004.npz,0.747979020814149
+FastICA on X,signed_pearson,mixture_0005.npz,0.7409901375512435
+FastICA on X,signed_pearson,mixture_0006.npz,0.7451333226748288
+FastICA on X,signed_pearson,mixture_0007.npz,0.747886417756525
+FastICA on X,signed_pearson,mixture_0008.npz,0.7428226563488252
+FastICA on X,signed_pearson,mixture_0009.npz,0.7417812866362606
+FastICA on X,signed_pearson,mixture_0010.npz,0.7399055808980927
+FastICA on X,signed_pearson,mixture_0011.npz,0.7461489241494424
+FastICA on X,signed_pearson,mixture_0012.npz,0.7456400345262195
+FastICA on X,signed_pearson,mixture_0013.npz,0.7430138775800909
+FastICA on X,signed_pearson,mixture_0014.npz,0.7479779117079818
+FastICA on X,signed_pearson,mixture_0015.npz,0.7455033148970407
+FastICA on X,signed_pearson,mixture_0016.npz,0.7401754005952457
+FastICA on X,signed_pearson,mixture_0017.npz,0.7465796863086662
+FastICA on X,signed_pearson,mixture_0018.npz,0.7387718987909506
+FastICA on X,signed_pearson,mixture_0019.npz,0.7512204266502959
+FastICA on X,signed_pearson,mixture_0020.npz,0.7487298058586651
+FastICA on X,signed_pearson,mixture_0021.npz,0.7455011116724684
+FastICA on X,signed_pearson,mixture_0022.npz,0.7472478915779075
+FastICA on X,signed_pearson,mixture_0023.npz,0.7493074832195008
+FastICA on X,signed_pearson,mixture_0024.npz,0.7378304437666432
+FastICA on X,signed_pearson,mixture_0025.npz,0.7499720241872064
+FastICA on X,signed_pearson,mixture_0026.npz,0.7455753441566744
+FastICA on X,signed_pearson,mixture_0027.npz,0.7404883027112811
+FastICA on X,signed_pearson,mixture_0028.npz,0.73888908946833
+FastICA on X,signed_pearson,mixture_0029.npz,0.744900491753401
+FastICA on X,signed_pearson,mixture_0030.npz,0.7314352620856239
+FastICA on X,signed_pearson,mixture_0031.npz,0.7543259651224101
+FastICA on X,signed_pearson,mixture_0032.npz,0.7383840545950933
+FastICA on X,signed_pearson,mixture_0033.npz,0.74222727349521
+FastICA on X,signed_pearson,mixture_0034.npz,0.7439496964731167
+FastICA on X,signed_pearson,mixture_0035.npz,0.7369850897835102
+FastICA on X,signed_pearson,mixture_0036.npz,0.749131247174477
+FastICA on X,signed_pearson,mixture_0037.npz,0.7463156212648469
+FastICA on X,signed_pearson,mixture_0038.npz,0.7449767509529373
+FastICA on X,signed_pearson,mixture_0039.npz,0.7380650640567878
+FastICA on X,signed_pearson,mixture_0040.npz,0.7461715901919832
+FastICA on X,signed_pearson,mixture_0041.npz,0.7401050215295517
+FastICA on X,signed_pearson,mixture_0042.npz,0.7452208809559036
+FastICA on X,signed_pearson,mixture_0043.npz,0.7483106156434809
+FastICA on X,signed_pearson,mixture_0044.npz,0.7462253961516321
+FastICA on X,signed_pearson,mixture_0045.npz,0.7397079474584851
+FastICA on X,signed_pearson,mixture_0046.npz,0.7363761267691759
+FastICA on X,signed_pearson,mixture_0047.npz,0.7495095054644809
+FastICA on X,signed_pearson,mixture_0048.npz,0.7437869552492942
+FastICA on X,signed_pearson,mixture_0049.npz,0.7413327928020763
+FastICA on X,signed_pearson,mixture_0050.npz,0.7460752152181829
+FastICA on X,signed_pearson,mixture_0051.npz,0.740985875412312
+FastICA on X,signed_pearson,mixture_0052.npz,0.7532453067498603
+FastICA on X,signed_pearson,mixture_0053.npz,0.748951493293712
+FastICA on X,signed_pearson,mixture_0054.npz,0.7407916370836902
+FastICA on X,signed_pearson,mixture_0055.npz,0.7448816336071653
+FastICA on X,signed_pearson,mixture_0056.npz,0.7506819700674172
+FastICA on X,signed_pearson,mixture_0057.npz,0.7456371519873011
+FastICA on X,signed_pearson,mixture_0058.npz,0.7410101456553186
+FastICA on X,signed_pearson,mixture_0059.npz,0.7418564064379474
+FastICA on X,signed_pearson,mixture_0060.npz,0.7401328555696349
+FastICA on X,signed_pearson,mixture_0061.npz,0.7337902187641464
+FastICA on X,signed_pearson,mixture_0062.npz,0.7410337417012767
+FastICA on X,signed_pearson,mixture_0063.npz,0.743616204967278
+FastICA on X,signed_pearson,mixture_0064.npz,0.7386832376382392
+FastICA on X,signed_pearson,mixture_0065.npz,0.7467422190137523
+FastICA on X,signed_pearson,mixture_0066.npz,0.7437150314872931
+FastICA on X,signed_pearson,mixture_0067.npz,0.7431429680490119
+FastICA on X,signed_pearson,mixture_0068.npz,0.7325332209398767
+FastICA on X,signed_pearson,mixture_0069.npz,0.748104041936753
+FastICA on X,signed_pearson,mixture_0070.npz,0.7422130198002597
+FastICA on X,signed_pearson,mixture_0071.npz,0.7389406500913971
+FastICA on X,signed_pearson,mixture_0072.npz,0.742578884326943
+FastICA on X,signed_pearson,mixture_0073.npz,0.7407049688697045
+FastICA on X,signed_pearson,mixture_0074.npz,0.743407716387563
+FastICA on X,signed_pearson,mixture_0075.npz,0.7449173421329243
+FastICA on X,signed_pearson,mixture_0076.npz,0.7473522497889218
+FastICA on X,signed_pearson,mixture_0077.npz,0.7426438716538075
+FastICA on X,signed_pearson,mixture_0078.npz,0.7395387693769877
+FastICA on X,signed_pearson,mixture_0079.npz,0.7371538392468133
+FastICA on X,signed_pearson,mixture_0080.npz,0.752359751306739
+FastICA on X,signed_pearson,mixture_0081.npz,0.7416376398672448
+FastICA on X,signed_pearson,mixture_0082.npz,0.7480633497794468
+FastICA on X,signed_pearson,mixture_0083.npz,0.7382428365834324
+FastICA on X,signed_pearson,mixture_0084.npz,0.7465162585487383
+FastICA on X,signed_pearson,mixture_0085.npz,0.7441971056838329
+FastICA on X,signed_pearson,mixture_0086.npz,0.739183292315519
+FastICA on X,signed_pearson,mixture_0087.npz,0.7419159099797707
+FastICA on X,signed_pearson,mixture_0088.npz,0.7372696653079316
+FastICA on X,signed_pearson,mixture_0089.npz,0.747282256710883
+FastICA on X,signed_pearson,mixture_0090.npz,0.7387427384665401
+FastICA on X,signed_pearson,mixture_0091.npz,0.7441156137111409
+FastICA on X,signed_pearson,mixture_0092.npz,0.7386449221879652
+FastICA on X,signed_pearson,mixture_0093.npz,0.7393078877253341
+FastICA on X,signed_pearson,mixture_0094.npz,0.7445053499328977
+FastICA on X,signed_pearson,mixture_0095.npz,0.7407016189098009
+FastICA on X,signed_pearson,mixture_0096.npz,0.7400089359134336
+FastICA on X,signed_pearson,mixture_0097.npz,0.7451649579763129
+FastICA on X,signed_pearson,mixture_0098.npz,0.7447508678531651
+FastICA on X,signed_pearson,mixture_0099.npz,0.7382524704843716
+FastICA on X,signed_spearman,mixture_0000.npz,0.758052884397757
+FastICA on X,signed_spearman,mixture_0001.npz,0.7549424582043394
+FastICA on X,signed_spearman,mixture_0002.npz,0.7621779709288217
+FastICA on X,signed_spearman,mixture_0003.npz,0.7583117064108689
+FastICA on X,signed_spearman,mixture_0004.npz,0.7585831700506883
+FastICA on X,signed_spearman,mixture_0005.npz,0.7557049118480084
+FastICA on X,signed_spearman,mixture_0006.npz,0.7564633755423422
+FastICA on X,signed_spearman,mixture_0007.npz,0.760421244937513
+FastICA on X,signed_spearman,mixture_0008.npz,0.7625100875648501
+FastICA on X,signed_spearman,mixture_0009.npz,0.7631754460852882
+FastICA on X,signed_spearman,mixture_0010.npz,0.7610983242195197
+FastICA on X,signed_spearman,mixture_0011.npz,0.7590872535449811
+FastICA on X,signed_spearman,mixture_0012.npz,0.7563790374959338
+FastICA on X,signed_spearman,mixture_0013.npz,0.7591120109053704
+FastICA on X,signed_spearman,mixture_0014.npz,0.7619316848409092
+FastICA on X,signed_spearman,mixture_0015.npz,0.7651982697235051
+FastICA on X,signed_spearman,mixture_0016.npz,0.7604338489939129
+FastICA on X,signed_spearman,mixture_0017.npz,0.7602084974776449
+FastICA on X,signed_spearman,mixture_0018.npz,0.7546919602902828
+FastICA on X,signed_spearman,mixture_0019.npz,0.7584806478005149
+FastICA on X,signed_spearman,mixture_0020.npz,0.759161180017267
+FastICA on X,signed_spearman,mixture_0021.npz,0.7593118911104062
+FastICA on X,signed_spearman,mixture_0022.npz,0.7625562447642975
+FastICA on X,signed_spearman,mixture_0023.npz,0.7617692563600666
+FastICA on X,signed_spearman,mixture_0024.npz,0.7606332353292697
+FastICA on X,signed_spearman,mixture_0025.npz,0.7620354402756947
+FastICA on X,signed_spearman,mixture_0026.npz,0.7585316244834962
+FastICA on X,signed_spearman,mixture_0027.npz,0.7572339741740594
+FastICA on X,signed_spearman,mixture_0028.npz,0.7534700948736688
+FastICA on X,signed_spearman,mixture_0029.npz,0.7590728941362166
+FastICA on X,signed_spearman,mixture_0030.npz,0.7554184749061434
+FastICA on X,signed_spearman,mixture_0031.npz,0.7626852758897611
+FastICA on X,signed_spearman,mixture_0032.npz,0.7626336518226862
+FastICA on X,signed_spearman,mixture_0033.npz,0.7613751407986431
+FastICA on X,signed_spearman,mixture_0034.npz,0.7557316472505773
+FastICA on X,signed_spearman,mixture_0035.npz,0.7583149830440294
+FastICA on X,signed_spearman,mixture_0036.npz,0.7608754614618896
+FastICA on X,signed_spearman,mixture_0037.npz,0.7575434687749703
+FastICA on X,signed_spearman,mixture_0038.npz,0.7552083092335578
+FastICA on X,signed_spearman,mixture_0039.npz,0.7594719204975868
+FastICA on X,signed_spearman,mixture_0040.npz,0.7567969982221612
+FastICA on X,signed_spearman,mixture_0041.npz,0.7585033391886186
+FastICA on X,signed_spearman,mixture_0042.npz,0.7588001524563766
+FastICA on X,signed_spearman,mixture_0043.npz,0.7585288763883222
+FastICA on X,signed_spearman,mixture_0044.npz,0.7617721102933901
+FastICA on X,signed_spearman,mixture_0045.npz,0.750353435173343
+FastICA on X,signed_spearman,mixture_0046.npz,0.7583297504877844
+FastICA on X,signed_spearman,mixture_0047.npz,0.7623998257945499
+FastICA on X,signed_spearman,mixture_0048.npz,0.7588991213889258
+FastICA on X,signed_spearman,mixture_0049.npz,0.753816892385945
+FastICA on X,signed_spearman,mixture_0050.npz,0.7630665945460604
+FastICA on X,signed_spearman,mixture_0051.npz,0.7602151717780657
+FastICA on X,signed_spearman,mixture_0052.npz,0.7670433821207003
+FastICA on X,signed_spearman,mixture_0053.npz,0.7614260659002201
+FastICA on X,signed_spearman,mixture_0054.npz,0.7583398258751199
+FastICA on X,signed_spearman,mixture_0055.npz,0.7594610312177199
+FastICA on X,signed_spearman,mixture_0056.npz,0.7609610863583527
+FastICA on X,signed_spearman,mixture_0057.npz,0.7592028797351805
+FastICA on X,signed_spearman,mixture_0058.npz,0.7564652901262762
+FastICA on X,signed_spearman,mixture_0059.npz,0.7610456906536522
+FastICA on X,signed_spearman,mixture_0060.npz,0.7557045348129076
+FastICA on X,signed_spearman,mixture_0061.npz,0.7592039937826843
+FastICA on X,signed_spearman,mixture_0062.npz,0.7581270966506966
+FastICA on X,signed_spearman,mixture_0063.npz,0.7553793697008477
+FastICA on X,signed_spearman,mixture_0064.npz,0.7591920491216356
+FastICA on X,signed_spearman,mixture_0065.npz,0.7602543273790876
+FastICA on X,signed_spearman,mixture_0066.npz,0.7577232360559387
+FastICA on X,signed_spearman,mixture_0067.npz,0.7668068892599023
+FastICA on X,signed_spearman,mixture_0068.npz,0.7572892476388343
+FastICA on X,signed_spearman,mixture_0069.npz,0.7553145255383329
+FastICA on X,signed_spearman,mixture_0070.npz,0.7502389678453398
+FastICA on X,signed_spearman,mixture_0071.npz,0.7603387857910044
+FastICA on X,signed_spearman,mixture_0072.npz,0.7568469264353175
+FastICA on X,signed_spearman,mixture_0073.npz,0.7603108262001804
+FastICA on X,signed_spearman,mixture_0074.npz,0.7638533874759754
+FastICA on X,signed_spearman,mixture_0075.npz,0.759139316665411
+FastICA on X,signed_spearman,mixture_0076.npz,0.756474948038683
+FastICA on X,signed_spearman,mixture_0077.npz,0.7577917396032331
+FastICA on X,signed_spearman,mixture_0078.npz,0.7605081897236867
+FastICA on X,signed_spearman,mixture_0079.npz,0.7557434297507026
+FastICA on X,signed_spearman,mixture_0080.npz,0.7608042902227169
+FastICA on X,signed_spearman,mixture_0081.npz,0.7609319919834214
+FastICA on X,signed_spearman,mixture_0082.npz,0.7613525383310014
+FastICA on X,signed_spearman,mixture_0083.npz,0.7585113777053358
+FastICA on X,signed_spearman,mixture_0084.npz,0.7569931866626236
+FastICA on X,signed_spearman,mixture_0085.npz,0.7544701845677955
+FastICA on X,signed_spearman,mixture_0086.npz,0.7561589148577954
+FastICA on X,signed_spearman,mixture_0087.npz,0.7598464960888323
+FastICA on X,signed_spearman,mixture_0088.npz,0.7576355699810408
+FastICA on X,signed_spearman,mixture_0089.npz,0.757298107279361
+FastICA on X,signed_spearman,mixture_0090.npz,0.7611937870177901
+FastICA on X,signed_spearman,mixture_0091.npz,0.7536683311961585
+FastICA on X,signed_spearman,mixture_0092.npz,0.7502864279199534
+FastICA on X,signed_spearman,mixture_0093.npz,0.7572434764413043
+FastICA on X,signed_spearman,mixture_0094.npz,0.7581632955360851
+FastICA on X,signed_spearman,mixture_0095.npz,0.7587368217233379
+FastICA on X,signed_spearman,mixture_0096.npz,0.7559737350150335
+FastICA on X,signed_spearman,mixture_0097.npz,0.7572511125743129
+FastICA on X,signed_spearman,mixture_0098.npz,0.7575185934956243
+FastICA on X,signed_spearman,mixture_0099.npz,0.7590063638024194
+FastICA on X,magnitude_pearson,mixture_0000.npz,0.6196322356772574
+FastICA on X,magnitude_pearson,mixture_0001.npz,0.5953635832329267
+FastICA on X,magnitude_pearson,mixture_0002.npz,0.6181675896289702
+FastICA on X,magnitude_pearson,mixture_0003.npz,0.6128138522494133
+FastICA on X,magnitude_pearson,mixture_0004.npz,0.6229571981876082
+FastICA on X,magnitude_pearson,mixture_0005.npz,0.6141507202997706
+FastICA on X,magnitude_pearson,mixture_0006.npz,0.6207969439732745
+FastICA on X,magnitude_pearson,mixture_0007.npz,0.6244581495507001
+FastICA on X,magnitude_pearson,mixture_0008.npz,0.6154309058883032
+FastICA on X,magnitude_pearson,mixture_0009.npz,0.6100529931691191
+FastICA on X,magnitude_pearson,mixture_0010.npz,0.6026007791168014
+FastICA on X,magnitude_pearson,mixture_0011.npz,0.6191925433339489
+FastICA on X,magnitude_pearson,mixture_0012.npz,0.6177704085597101
+FastICA on X,magnitude_pearson,mixture_0013.npz,0.6150405001633008
+FastICA on X,magnitude_pearson,mixture_0014.npz,0.6156778757979814
+FastICA on X,magnitude_pearson,mixture_0015.npz,0.6062993352689945
+FastICA on X,magnitude_pearson,mixture_0016.npz,0.6091258888557187
+FastICA on X,magnitude_pearson,mixture_0017.npz,0.6154744489164087
+FastICA on X,magnitude_pearson,mixture_0018.npz,0.6115996122188339
+FastICA on X,magnitude_pearson,mixture_0019.npz,0.6359751425250787
+FastICA on X,magnitude_pearson,mixture_0020.npz,0.6214372974987905
+FastICA on X,magnitude_pearson,mixture_0021.npz,0.6170040439824165
+FastICA on X,magnitude_pearson,mixture_0022.npz,0.6195271758554834
+FastICA on X,magnitude_pearson,mixture_0023.npz,0.6224799465362257
+FastICA on X,magnitude_pearson,mixture_0024.npz,0.5987499973554234
+FastICA on X,magnitude_pearson,mixture_0025.npz,0.622978499726693
+FastICA on X,magnitude_pearson,mixture_0026.npz,0.6186062181014476
+FastICA on X,magnitude_pearson,mixture_0027.npz,0.610588946855189
+FastICA on X,magnitude_pearson,mixture_0028.npz,0.6093552450231666
+FastICA on X,magnitude_pearson,mixture_0029.npz,0.6171778588998513
+FastICA on X,magnitude_pearson,mixture_0030.npz,0.5982279814287028
+FastICA on X,magnitude_pearson,mixture_0031.npz,0.6260401263423412
+FastICA on X,magnitude_pearson,mixture_0032.npz,0.5993665341832612
+FastICA on X,magnitude_pearson,mixture_0033.npz,0.6127924930889985
+FastICA on X,magnitude_pearson,mixture_0034.npz,0.6174482643757395
+FastICA on X,magnitude_pearson,mixture_0035.npz,0.5936265326917172
+FastICA on X,magnitude_pearson,mixture_0036.npz,0.6256956980516635
+FastICA on X,magnitude_pearson,mixture_0037.npz,0.6212178013656746
+FastICA on X,magnitude_pearson,mixture_0038.npz,0.6232309446537394
+FastICA on X,magnitude_pearson,mixture_0039.npz,0.5965435956244447
+FastICA on X,magnitude_pearson,mixture_0040.npz,0.6201912159320552
+FastICA on X,magnitude_pearson,mixture_0041.npz,0.6127370611915379
+FastICA on X,magnitude_pearson,mixture_0042.npz,0.6169091947800238
+FastICA on X,magnitude_pearson,mixture_0043.npz,0.6252019110231858
+FastICA on X,magnitude_pearson,mixture_0044.npz,0.6180073081383575
+FastICA on X,magnitude_pearson,mixture_0045.npz,0.6180661843454509
+FastICA on X,magnitude_pearson,mixture_0046.npz,0.5990528774983714
+FastICA on X,magnitude_pearson,mixture_0047.npz,0.6235811387969339
+FastICA on X,magnitude_pearson,mixture_0048.npz,0.6164676287917232
+FastICA on X,magnitude_pearson,mixture_0049.npz,0.6153860340865316
+FastICA on X,magnitude_pearson,mixture_0050.npz,0.6146171952953317
+FastICA on X,magnitude_pearson,mixture_0051.npz,0.6097235316645336
+FastICA on X,magnitude_pearson,mixture_0052.npz,0.6343819219254888
+FastICA on X,magnitude_pearson,mixture_0053.npz,0.6171821057836169
+FastICA on X,magnitude_pearson,mixture_0054.npz,0.6153417448338283
+FastICA on X,magnitude_pearson,mixture_0055.npz,0.61686076743166
+FastICA on X,magnitude_pearson,mixture_0056.npz,0.6255158182518847
+FastICA on X,magnitude_pearson,mixture_0057.npz,0.6225072024687625
+FastICA on X,magnitude_pearson,mixture_0058.npz,0.6118211744805078
+FastICA on X,magnitude_pearson,mixture_0059.npz,0.6102239125486636
+FastICA on X,magnitude_pearson,mixture_0060.npz,0.6118382608981958
+FastICA on X,magnitude_pearson,mixture_0061.npz,0.5883948771215617
+FastICA on X,magnitude_pearson,mixture_0062.npz,0.6114620410502443
+FastICA on X,magnitude_pearson,mixture_0063.npz,0.6181236206113588
+FastICA on X,magnitude_pearson,mixture_0064.npz,0.6074188992003124
+FastICA on X,magnitude_pearson,mixture_0065.npz,0.6211074183629959
+FastICA on X,magnitude_pearson,mixture_0066.npz,0.6142698906797807
+FastICA on X,magnitude_pearson,mixture_0067.npz,0.6039910685171599
+FastICA on X,magnitude_pearson,mixture_0068.npz,0.5939130488986243
+FastICA on X,magnitude_pearson,mixture_0069.npz,0.6266330053259558
+FastICA on X,magnitude_pearson,mixture_0070.npz,0.6233648891521381
+FastICA on X,magnitude_pearson,mixture_0071.npz,0.6101748910765133
+FastICA on X,magnitude_pearson,mixture_0072.npz,0.6148391493109676
+FastICA on X,magnitude_pearson,mixture_0073.npz,0.6069323308510306
+FastICA on X,magnitude_pearson,mixture_0074.npz,0.6087830073399764
+FastICA on X,magnitude_pearson,mixture_0075.npz,0.614385383180734
+FastICA on X,magnitude_pearson,mixture_0076.npz,0.6235260126360569
+FastICA on X,magnitude_pearson,mixture_0077.npz,0.6104322636027836
+FastICA on X,magnitude_pearson,mixture_0078.npz,0.6040292630243285
+FastICA on X,magnitude_pearson,mixture_0079.npz,0.6076743757937934
+FastICA on X,magnitude_pearson,mixture_0080.npz,0.6290586402928386
+FastICA on X,magnitude_pearson,mixture_0081.npz,0.6068675543367655
+FastICA on X,magnitude_pearson,mixture_0082.npz,0.6191796842341469
+FastICA on X,magnitude_pearson,mixture_0083.npz,0.6001179096123388
+FastICA on X,magnitude_pearson,mixture_0084.npz,0.6222950258528261
+FastICA on X,magnitude_pearson,mixture_0085.npz,0.6172553109341793
+FastICA on X,magnitude_pearson,mixture_0086.npz,0.6103397259909138
+FastICA on X,magnitude_pearson,mixture_0087.npz,0.6069323632008792
+FastICA on X,magnitude_pearson,mixture_0088.npz,0.6044439789545206
+FastICA on X,magnitude_pearson,mixture_0089.npz,0.6235120750244676
+FastICA on X,magnitude_pearson,mixture_0090.npz,0.6076344087257346
+FastICA on X,magnitude_pearson,mixture_0091.npz,0.6241323216525527
+FastICA on X,magnitude_pearson,mixture_0092.npz,0.6103767627938542
+FastICA on X,magnitude_pearson,mixture_0093.npz,0.6033092028320448
+FastICA on X,magnitude_pearson,mixture_0094.npz,0.6167689886307239
+FastICA on X,magnitude_pearson,mixture_0095.npz,0.6114815174110065
+FastICA on X,magnitude_pearson,mixture_0096.npz,0.6134618944106016
+FastICA on X,magnitude_pearson,mixture_0097.npz,0.6234549929587406
+FastICA on X,magnitude_pearson,mixture_0098.npz,0.6147547208083686
+FastICA on X,magnitude_pearson,mixture_0099.npz,0.6040691151042408
+FastICA on X,magnitude_spearman,mixture_0000.npz,0.47865869349380935
+FastICA on X,magnitude_spearman,mixture_0001.npz,0.4681060115522804
+FastICA on X,magnitude_spearman,mixture_0002.npz,0.47576472825664307
+FastICA on X,magnitude_spearman,mixture_0003.npz,0.4762751280743185
+FastICA on X,magnitude_spearman,mixture_0004.npz,0.4733239358576972
+FastICA on X,magnitude_spearman,mixture_0005.npz,0.46599505883099424
+FastICA on X,magnitude_spearman,mixture_0006.npz,0.48131658623499113
+FastICA on X,magnitude_spearman,mixture_0007.npz,0.48080352740467025
+FastICA on X,magnitude_spearman,mixture_0008.npz,0.4823806095512601
+FastICA on X,magnitude_spearman,mixture_0009.npz,0.4850644845762059
+FastICA on X,magnitude_spearman,mixture_0010.npz,0.4767373647224612
+FastICA on X,magnitude_spearman,mixture_0011.npz,0.4773645988775726
+FastICA on X,magnitude_spearman,mixture_0012.npz,0.47195718309982493
+FastICA on X,magnitude_spearman,mixture_0013.npz,0.4791574245197513
+FastICA on X,magnitude_spearman,mixture_0014.npz,0.48369312590243635
+FastICA on X,magnitude_spearman,mixture_0015.npz,0.47408556767572213
+FastICA on X,magnitude_spearman,mixture_0016.npz,0.48097357410897484
+FastICA on X,magnitude_spearman,mixture_0017.npz,0.47586637509471497
+FastICA on X,magnitude_spearman,mixture_0018.npz,0.4770629624559654
+FastICA on X,magnitude_spearman,mixture_0019.npz,0.4853125495920566
+FastICA on X,magnitude_spearman,mixture_0020.npz,0.48596992149597684
+FastICA on X,magnitude_spearman,mixture_0021.npz,0.4792521343934185
+FastICA on X,magnitude_spearman,mixture_0022.npz,0.4710674989027648
+FastICA on X,magnitude_spearman,mixture_0023.npz,0.4742668440868829
+FastICA on X,magnitude_spearman,mixture_0024.npz,0.472026759167275
+FastICA on X,magnitude_spearman,mixture_0025.npz,0.4789698556491396
+FastICA on X,magnitude_spearman,mixture_0026.npz,0.4841428381159737
+FastICA on X,magnitude_spearman,mixture_0027.npz,0.4742131299956956
+FastICA on X,magnitude_spearman,mixture_0028.npz,0.4718908250710716
+FastICA on X,magnitude_spearman,mixture_0029.npz,0.4780572384365583
+FastICA on X,magnitude_spearman,mixture_0030.npz,0.4774697248004187
+FastICA on X,magnitude_spearman,mixture_0031.npz,0.4750336217552995
+FastICA on X,magnitude_spearman,mixture_0032.npz,0.47051565926627525
+FastICA on X,magnitude_spearman,mixture_0033.npz,0.4839922407880285
+FastICA on X,magnitude_spearman,mixture_0034.npz,0.47329623479851646
+FastICA on X,magnitude_spearman,mixture_0035.npz,0.47073826957236786
+FastICA on X,magnitude_spearman,mixture_0036.npz,0.47956567194256244
+FastICA on X,magnitude_spearman,mixture_0037.npz,0.478701628049197
+FastICA on X,magnitude_spearman,mixture_0038.npz,0.4799449308919266
+FastICA on X,magnitude_spearman,mixture_0039.npz,0.4785993746207481
+FastICA on X,magnitude_spearman,mixture_0040.npz,0.4703341367891716
+FastICA on X,magnitude_spearman,mixture_0041.npz,0.4739006640960951
+FastICA on X,magnitude_spearman,mixture_0042.npz,0.4729159413364845
+FastICA on X,magnitude_spearman,mixture_0043.npz,0.47604252739282304
+FastICA on X,magnitude_spearman,mixture_0044.npz,0.47764089530656195
+FastICA on X,magnitude_spearman,mixture_0045.npz,0.47296223932203235
+FastICA on X,magnitude_spearman,mixture_0046.npz,0.4682293554274487
+FastICA on X,magnitude_spearman,mixture_0047.npz,0.4752297644735371
+FastICA on X,magnitude_spearman,mixture_0048.npz,0.47380757962988895
+FastICA on X,magnitude_spearman,mixture_0049.npz,0.47076229789792257
+FastICA on X,magnitude_spearman,mixture_0050.npz,0.47716589589890906
+FastICA on X,magnitude_spearman,mixture_0051.npz,0.4758491122239078
+FastICA on X,magnitude_spearman,mixture_0052.npz,0.5001566712927927
+FastICA on X,magnitude_spearman,mixture_0053.npz,0.4854074699110138
+FastICA on X,magnitude_spearman,mixture_0054.npz,0.4796655155227115
+FastICA on X,magnitude_spearman,mixture_0055.npz,0.47759607192146736
+FastICA on X,magnitude_spearman,mixture_0056.npz,0.48884652170001375
+FastICA on X,magnitude_spearman,mixture_0057.npz,0.47866030722936165
+FastICA on X,magnitude_spearman,mixture_0058.npz,0.47778641943155287
+FastICA on X,magnitude_spearman,mixture_0059.npz,0.47556682312516785
+FastICA on X,magnitude_spearman,mixture_0060.npz,0.4694111273704882
+FastICA on X,magnitude_spearman,mixture_0061.npz,0.4777500198057079
+FastICA on X,magnitude_spearman,mixture_0062.npz,0.4804352176837368
+FastICA on X,magnitude_spearman,mixture_0063.npz,0.474170528908583
+FastICA on X,magnitude_spearman,mixture_0064.npz,0.475816648557041
+FastICA on X,magnitude_spearman,mixture_0065.npz,0.4757087502812411
+FastICA on X,magnitude_spearman,mixture_0066.npz,0.47961369580644275
+FastICA on X,magnitude_spearman,mixture_0067.npz,0.47252488449398
+FastICA on X,magnitude_spearman,mixture_0068.npz,0.47113783670975046
+FastICA on X,magnitude_spearman,mixture_0069.npz,0.47629100479972103
+FastICA on X,magnitude_spearman,mixture_0070.npz,0.4831715394037098
+FastICA on X,magnitude_spearman,mixture_0071.npz,0.47246225111462575
+FastICA on X,magnitude_spearman,mixture_0072.npz,0.477993232165013
+FastICA on X,magnitude_spearman,mixture_0073.npz,0.47303896778254034
+FastICA on X,magnitude_spearman,mixture_0074.npz,0.48083773277279585
+FastICA on X,magnitude_spearman,mixture_0075.npz,0.47740494227458274
+FastICA on X,magnitude_spearman,mixture_0076.npz,0.47902404072131954
+FastICA on X,magnitude_spearman,mixture_0077.npz,0.47745159740609455
+FastICA on X,magnitude_spearman,mixture_0078.npz,0.47187258149141453
+FastICA on X,magnitude_spearman,mixture_0079.npz,0.4802053425761108
+FastICA on X,magnitude_spearman,mixture_0080.npz,0.484794384740499
+FastICA on X,magnitude_spearman,mixture_0081.npz,0.484246435660065
+FastICA on X,magnitude_spearman,mixture_0082.npz,0.4788967407550553
+FastICA on X,magnitude_spearman,mixture_0083.npz,0.4765703701718801
+FastICA on X,magnitude_spearman,mixture_0084.npz,0.4880539898920124
+FastICA on X,magnitude_spearman,mixture_0085.npz,0.4669652390588336
+FastICA on X,magnitude_spearman,mixture_0086.npz,0.472987922791432
+FastICA on X,magnitude_spearman,mixture_0087.npz,0.4745826572040162
+FastICA on X,magnitude_spearman,mixture_0088.npz,0.4768041236544248
+FastICA on X,magnitude_spearman,mixture_0089.npz,0.4769085826797105
+FastICA on X,magnitude_spearman,mixture_0090.npz,0.47608071031553734
+FastICA on X,magnitude_spearman,mixture_0091.npz,0.47601845455298675
+FastICA on X,magnitude_spearman,mixture_0092.npz,0.4643335505892425
+FastICA on X,magnitude_spearman,mixture_0093.npz,0.47039366014359474
+FastICA on X,magnitude_spearman,mixture_0094.npz,0.4771254526173748
+FastICA on X,magnitude_spearman,mixture_0095.npz,0.4884059163822595
+FastICA on X,magnitude_spearman,mixture_0096.npz,0.4761882619791609
+FastICA on X,magnitude_spearman,mixture_0097.npz,0.4828565627414524
+FastICA on X,magnitude_spearman,mixture_0098.npz,0.4740146374016088
+FastICA on X,magnitude_spearman,mixture_0099.npz,0.4762147937933706
+Random features + FastICA,signed_pearson,mixture_0000.npz,0.42181320019956653
+Random features + FastICA,signed_pearson,mixture_0001.npz,0.42607675001943107
+Random features + FastICA,signed_pearson,mixture_0002.npz,0.4202925355088722
+Random features + FastICA,signed_pearson,mixture_0003.npz,0.41680354801377884
+Random features + FastICA,signed_pearson,mixture_0004.npz,0.41383465252898244
+Random features + FastICA,signed_pearson,mixture_0005.npz,0.4210750252459295
+Random features + FastICA,signed_pearson,mixture_0006.npz,0.4192017089963015
+Random features + FastICA,signed_pearson,mixture_0007.npz,0.41800555707208814
+Random features + FastICA,signed_pearson,mixture_0008.npz,0.4258790347221496
+Random features + FastICA,signed_pearson,mixture_0009.npz,0.4212506512615303
+Random features + FastICA,signed_pearson,mixture_0010.npz,0.4193566868507982
+Random features + FastICA,signed_pearson,mixture_0011.npz,0.4148775547483589
+Random features + FastICA,signed_pearson,mixture_0012.npz,0.42934528212972767
+Random features + FastICA,signed_pearson,mixture_0013.npz,0.42389908213947997
+Random features + FastICA,signed_pearson,mixture_0014.npz,0.4098655396659904
+Random features + FastICA,signed_pearson,mixture_0015.npz,0.42069587646349044
+Random features + FastICA,signed_pearson,mixture_0016.npz,0.421175383386183
+Random features + FastICA,signed_pearson,mixture_0017.npz,0.4069330694233668
+Random features + FastICA,signed_pearson,mixture_0018.npz,0.4283475445829237
+Random features + FastICA,signed_pearson,mixture_0019.npz,0.41988108691109305
+Random features + FastICA,signed_pearson,mixture_0020.npz,0.4252888152535434
+Random features + FastICA,signed_pearson,mixture_0021.npz,0.42172599924143345
+Random features + FastICA,signed_pearson,mixture_0022.npz,0.41779654095986096
+Random features + FastICA,signed_pearson,mixture_0023.npz,0.4195262127455899
+Random features + FastICA,signed_pearson,mixture_0024.npz,0.4101806104079232
+Random features + FastICA,signed_pearson,mixture_0025.npz,0.4198638794527533
+Random features + FastICA,signed_pearson,mixture_0026.npz,0.4296197185124685
+Random features + FastICA,signed_pearson,mixture_0027.npz,0.44627993085457685
+Random features + FastICA,signed_pearson,mixture_0028.npz,0.4130395435702603
+Random features + FastICA,signed_pearson,mixture_0029.npz,0.41892316215014846
+Random features + FastICA,signed_pearson,mixture_0030.npz,0.437562255299262
+Random features + FastICA,signed_pearson,mixture_0031.npz,0.4149632114811552
+Random features + FastICA,signed_pearson,mixture_0032.npz,0.4290891906608604
+Random features + FastICA,signed_pearson,mixture_0033.npz,0.4269793299124577
+Random features + FastICA,signed_pearson,mixture_0034.npz,0.4298921154033523
+Random features + FastICA,signed_pearson,mixture_0035.npz,0.42769345902181655
+Random features + FastICA,signed_pearson,mixture_0036.npz,0.4193620662273102
+Random features + FastICA,signed_pearson,mixture_0037.npz,0.42189297577944795
+Random features + FastICA,signed_pearson,mixture_0038.npz,0.4239732612667781
+Random features + FastICA,signed_pearson,mixture_0039.npz,0.40644838520280857
+Random features + FastICA,signed_pearson,mixture_0040.npz,0.40958607206846664
+Random features + FastICA,signed_pearson,mixture_0041.npz,0.4326273037573299
+Random features + FastICA,signed_pearson,mixture_0042.npz,0.4120151064456731
+Random features + FastICA,signed_pearson,mixture_0043.npz,0.4218122226562107
+Random features + FastICA,signed_pearson,mixture_0044.npz,0.4295120141787683
+Random features + FastICA,signed_pearson,mixture_0045.npz,0.4208593945651555
+Random features + FastICA,signed_pearson,mixture_0046.npz,0.4290839167110726
+Random features + FastICA,signed_pearson,mixture_0047.npz,0.42573097679855243
+Random features + FastICA,signed_pearson,mixture_0048.npz,0.4239280144363419
+Random features + FastICA,signed_pearson,mixture_0049.npz,0.42189128210865573
+Random features + FastICA,signed_pearson,mixture_0050.npz,0.4500264837083709
+Random features + FastICA,signed_pearson,mixture_0051.npz,0.4245424806243031
+Random features + FastICA,signed_pearson,mixture_0052.npz,0.4297085926259223
+Random features + FastICA,signed_pearson,mixture_0053.npz,0.42260334803051114
+Random features + FastICA,signed_pearson,mixture_0054.npz,0.414967566401455
+Random features + FastICA,signed_pearson,mixture_0055.npz,0.43083482096498316
+Random features + FastICA,signed_pearson,mixture_0056.npz,0.41395719072266746
+Random features + FastICA,signed_pearson,mixture_0057.npz,0.43612182354599177
+Random features + FastICA,signed_pearson,mixture_0058.npz,0.41522851615632084
+Random features + FastICA,signed_pearson,mixture_0059.npz,0.41939061241581677
+Random features + FastICA,signed_pearson,mixture_0060.npz,0.4118265325696591
+Random features + FastICA,signed_pearson,mixture_0061.npz,0.4262923849102992
+Random features + FastICA,signed_pearson,mixture_0062.npz,0.4400607443715595
+Random features + FastICA,signed_pearson,mixture_0063.npz,0.41655112307016856
+Random features + FastICA,signed_pearson,mixture_0064.npz,0.41802812696924674
+Random features + FastICA,signed_pearson,mixture_0065.npz,0.4183073730007218
+Random features + FastICA,signed_pearson,mixture_0066.npz,0.4321984323067841
+Random features + FastICA,signed_pearson,mixture_0067.npz,0.42360988092674867
+Random features + FastICA,signed_pearson,mixture_0068.npz,0.4168480512026239
+Random features + FastICA,signed_pearson,mixture_0069.npz,0.4196739746516155
+Random features + FastICA,signed_pearson,mixture_0070.npz,0.3997424263410403
+Random features + FastICA,signed_pearson,mixture_0071.npz,0.41997633967574866
+Random features + FastICA,signed_pearson,mixture_0072.npz,0.4387419909735436
+Random features + FastICA,signed_pearson,mixture_0073.npz,0.42889756085976405
+Random features + FastICA,signed_pearson,mixture_0074.npz,0.4243490140595824
+Random features + FastICA,signed_pearson,mixture_0075.npz,0.42268839263609786
+Random features + FastICA,signed_pearson,mixture_0076.npz,0.4145982579365501
+Random features + FastICA,signed_pearson,mixture_0077.npz,0.42425675144154407
+Random features + FastICA,signed_pearson,mixture_0078.npz,0.41481864038022204
+Random features + FastICA,signed_pearson,mixture_0079.npz,0.415012959117017
+Random features + FastICA,signed_pearson,mixture_0080.npz,0.4093086838071395
+Random features + FastICA,signed_pearson,mixture_0081.npz,0.39914911288520283
+Random features + FastICA,signed_pearson,mixture_0082.npz,0.4374671684019742
+Random features + FastICA,signed_pearson,mixture_0083.npz,0.4052950499299983
+Random features + FastICA,signed_pearson,mixture_0084.npz,0.4017297285720575
+Random features + FastICA,signed_pearson,mixture_0085.npz,0.41555157092683087
+Random features + FastICA,signed_pearson,mixture_0086.npz,0.4176592226163849
+Random features + FastICA,signed_pearson,mixture_0087.npz,0.3890806506747226
+Random features + FastICA,signed_pearson,mixture_0088.npz,0.4084489976335305
+Random features + FastICA,signed_pearson,mixture_0089.npz,0.42276149328077994
+Random features + FastICA,signed_pearson,mixture_0090.npz,0.41619937506481475
+Random features + FastICA,signed_pearson,mixture_0091.npz,0.4170427411623703
+Random features + FastICA,signed_pearson,mixture_0092.npz,0.4491549315114255
+Random features + FastICA,signed_pearson,mixture_0093.npz,0.4247245275991419
+Random features + FastICA,signed_pearson,mixture_0094.npz,0.4059812182421427
+Random features + FastICA,signed_pearson,mixture_0095.npz,0.42483832671225685
+Random features + FastICA,signed_pearson,mixture_0096.npz,0.4206430941010044
+Random features + FastICA,signed_pearson,mixture_0097.npz,0.43132033836846956
+Random features + FastICA,signed_pearson,mixture_0098.npz,0.4239095529783612
+Random features + FastICA,signed_pearson,mixture_0099.npz,0.4258178532001543
+Random features + FastICA,signed_spearman,mixture_0000.npz,0.30600174581605216
+Random features + FastICA,signed_spearman,mixture_0001.npz,0.31016524582266003
+Random features + FastICA,signed_spearman,mixture_0002.npz,0.312088822132507
+Random features + FastICA,signed_spearman,mixture_0003.npz,0.3049093152435408
+Random features + FastICA,signed_spearman,mixture_0004.npz,0.3106359901215161
+Random features + FastICA,signed_spearman,mixture_0005.npz,0.30625651172107804
+Random features + FastICA,signed_spearman,mixture_0006.npz,0.30505893139527707
+Random features + FastICA,signed_spearman,mixture_0007.npz,0.30938255286594235
+Random features + FastICA,signed_spearman,mixture_0008.npz,0.3032738217675548
+Random features + FastICA,signed_spearman,mixture_0009.npz,0.31898546457119437
+Random features + FastICA,signed_spearman,mixture_0010.npz,0.3135536166591978
+Random features + FastICA,signed_spearman,mixture_0011.npz,0.30585542814698313
+Random features + FastICA,signed_spearman,mixture_0012.npz,0.3154329973661423
+Random features + FastICA,signed_spearman,mixture_0013.npz,0.30435965262565495
+Random features + FastICA,signed_spearman,mixture_0014.npz,0.30638172441727024
+Random features + FastICA,signed_spearman,mixture_0015.npz,0.3279753080440986
+Random features + FastICA,signed_spearman,mixture_0016.npz,0.31082947869028854
+Random features + FastICA,signed_spearman,mixture_0017.npz,0.2998099680047726
+Random features + FastICA,signed_spearman,mixture_0018.npz,0.3060745696755891
+Random features + FastICA,signed_spearman,mixture_0019.npz,0.30971164064489565
+Random features + FastICA,signed_spearman,mixture_0020.npz,0.3068949626939085
+Random features + FastICA,signed_spearman,mixture_0021.npz,0.3036389088586343
+Random features + FastICA,signed_spearman,mixture_0022.npz,0.30101931458814335
+Random features + FastICA,signed_spearman,mixture_0023.npz,0.2925863619942919
+Random features + FastICA,signed_spearman,mixture_0024.npz,0.29884491123579027
+Random features + FastICA,signed_spearman,mixture_0025.npz,0.31097704038216284
+Random features + FastICA,signed_spearman,mixture_0026.npz,0.3095400313768131
+Random features + FastICA,signed_spearman,mixture_0027.npz,0.3220112513044574
+Random features + FastICA,signed_spearman,mixture_0028.npz,0.3027731769954661
+Random features + FastICA,signed_spearman,mixture_0029.npz,0.3089957757527276
+Random features + FastICA,signed_spearman,mixture_0030.npz,0.31282072167489994
+Random features + FastICA,signed_spearman,mixture_0031.npz,0.30445655938387894
+Random features + FastICA,signed_spearman,mixture_0032.npz,0.3096779712277757
+Random features + FastICA,signed_spearman,mixture_0033.npz,0.30663395715305714
+Random features + FastICA,signed_spearman,mixture_0034.npz,0.31310675297156976
+Random features + FastICA,signed_spearman,mixture_0035.npz,0.328246009894007
+Random features + FastICA,signed_spearman,mixture_0036.npz,0.2993295362721204
+Random features + FastICA,signed_spearman,mixture_0037.npz,0.30658494721930923
+Random features + FastICA,signed_spearman,mixture_0038.npz,0.30885644777289745
+Random features + FastICA,signed_spearman,mixture_0039.npz,0.3053722381681889
+Random features + FastICA,signed_spearman,mixture_0040.npz,0.2991425801568554
+Random features + FastICA,signed_spearman,mixture_0041.npz,0.30410686144463805
+Random features + FastICA,signed_spearman,mixture_0042.npz,0.2890955057791603
+Random features + FastICA,signed_spearman,mixture_0043.npz,0.3024245718747123
+Random features + FastICA,signed_spearman,mixture_0044.npz,0.3135778887296985
+Random features + FastICA,signed_spearman,mixture_0045.npz,0.30221609712634756
+Random features + FastICA,signed_spearman,mixture_0046.npz,0.30893516393108345
+Random features + FastICA,signed_spearman,mixture_0047.npz,0.30838462951380247
+Random features + FastICA,signed_spearman,mixture_0048.npz,0.31650000069109663
+Random features + FastICA,signed_spearman,mixture_0049.npz,0.31270966426059127
+Random features + FastICA,signed_spearman,mixture_0050.npz,0.3124048138220939
+Random features + FastICA,signed_spearman,mixture_0051.npz,0.3128133107685894
+Random features + FastICA,signed_spearman,mixture_0052.npz,0.31017751823144984
+Random features + FastICA,signed_spearman,mixture_0053.npz,0.3126529399508504
+Random features + FastICA,signed_spearman,mixture_0054.npz,0.2976965834551736
+Random features + FastICA,signed_spearman,mixture_0055.npz,0.30837140570619936
+Random features + FastICA,signed_spearman,mixture_0056.npz,0.3075687072946023
+Random features + FastICA,signed_spearman,mixture_0057.npz,0.31470936858675913
+Random features + FastICA,signed_spearman,mixture_0058.npz,0.30534909822161627
+Random features + FastICA,signed_spearman,mixture_0059.npz,0.3075425531056978
+Random features + FastICA,signed_spearman,mixture_0060.npz,0.3142889502387227
+Random features + FastICA,signed_spearman,mixture_0061.npz,0.30162488864139647
+Random features + FastICA,signed_spearman,mixture_0062.npz,0.31725711330099104
+Random features + FastICA,signed_spearman,mixture_0063.npz,0.2975405344618949
+Random features + FastICA,signed_spearman,mixture_0064.npz,0.3051266800256177
+Random features + FastICA,signed_spearman,mixture_0065.npz,0.30596132192383924
+Random features + FastICA,signed_spearman,mixture_0066.npz,0.3167710264147743
+Random features + FastICA,signed_spearman,mixture_0067.npz,0.3110914870666398
+Random features + FastICA,signed_spearman,mixture_0068.npz,0.30263288876264516
+Random features + FastICA,signed_spearman,mixture_0069.npz,0.30547675303990657
+Random features + FastICA,signed_spearman,mixture_0070.npz,0.3029000738637553
+Random features + FastICA,signed_spearman,mixture_0071.npz,0.3035764581766642
+Random features + FastICA,signed_spearman,mixture_0072.npz,0.31323953609628385
+Random features + FastICA,signed_spearman,mixture_0073.npz,0.32053294125597587
+Random features + FastICA,signed_spearman,mixture_0074.npz,0.30684971064457245
+Random features + FastICA,signed_spearman,mixture_0075.npz,0.30475491669474586
+Random features + FastICA,signed_spearman,mixture_0076.npz,0.3093071534738018
+Random features + FastICA,signed_spearman,mixture_0077.npz,0.3066191923978456
+Random features + FastICA,signed_spearman,mixture_0078.npz,0.30471738995611564
+Random features + FastICA,signed_spearman,mixture_0079.npz,0.31061702740938596
+Random features + FastICA,signed_spearman,mixture_0080.npz,0.30164452586810386
+Random features + FastICA,signed_spearman,mixture_0081.npz,0.2968653797864478
+Random features + FastICA,signed_spearman,mixture_0082.npz,0.3162531752327419
+Random features + FastICA,signed_spearman,mixture_0083.npz,0.29393820502415724
+Random features + FastICA,signed_spearman,mixture_0084.npz,0.29926751207851343
+Random features + FastICA,signed_spearman,mixture_0085.npz,0.3054755891843087
+Random features + FastICA,signed_spearman,mixture_0086.npz,0.31504647818567105
+Random features + FastICA,signed_spearman,mixture_0087.npz,0.2962786852668582
+Random features + FastICA,signed_spearman,mixture_0088.npz,0.30203298386007194
+Random features + FastICA,signed_spearman,mixture_0089.npz,0.31494788960823666
+Random features + FastICA,signed_spearman,mixture_0090.npz,0.30380071225049887
+Random features + FastICA,signed_spearman,mixture_0091.npz,0.3002367353310928
+Random features + FastICA,signed_spearman,mixture_0092.npz,0.32187184350496284
+Random features + FastICA,signed_spearman,mixture_0093.npz,0.30769559908313426
+Random features + FastICA,signed_spearman,mixture_0094.npz,0.301623459688969
+Random features + FastICA,signed_spearman,mixture_0095.npz,0.3087891367061384
+Random features + FastICA,signed_spearman,mixture_0096.npz,0.30724326587515893
+Random features + FastICA,signed_spearman,mixture_0097.npz,0.2901233952646742
+Random features + FastICA,signed_spearman,mixture_0098.npz,0.3082381237999925
+Random features + FastICA,signed_spearman,mixture_0099.npz,0.31159091783578663
+Random features + FastICA,magnitude_pearson,mixture_0000.npz,0.36453403627698117
+Random features + FastICA,magnitude_pearson,mixture_0001.npz,0.396862869894286
+Random features + FastICA,magnitude_pearson,mixture_0002.npz,0.37383836807250836
+Random features + FastICA,magnitude_pearson,mixture_0003.npz,0.3813796311620624
+Random features + FastICA,magnitude_pearson,mixture_0004.npz,0.3827068497414683
+Random features + FastICA,magnitude_pearson,mixture_0005.npz,0.3828725919324557
+Random features + FastICA,magnitude_pearson,mixture_0006.npz,0.3847055970937433
+Random features + FastICA,magnitude_pearson,mixture_0007.npz,0.38049916997611455
+Random features + FastICA,magnitude_pearson,mixture_0008.npz,0.38214245821880516
+Random features + FastICA,magnitude_pearson,mixture_0009.npz,0.3614402654910688
+Random features + FastICA,magnitude_pearson,mixture_0010.npz,0.3752306080388561
+Random features + FastICA,magnitude_pearson,mixture_0011.npz,0.37049782020220007
+Random features + FastICA,magnitude_pearson,mixture_0012.npz,0.3750761252781911
+Random features + FastICA,magnitude_pearson,mixture_0013.npz,0.3900902977686155
+Random features + FastICA,magnitude_pearson,mixture_0014.npz,0.3647361412394905
+Random features + FastICA,magnitude_pearson,mixture_0015.npz,0.34192656170049296
+Random features + FastICA,magnitude_pearson,mixture_0016.npz,0.3756561804664744
+Random features + FastICA,magnitude_pearson,mixture_0017.npz,0.36292628296681306
+Random features + FastICA,magnitude_pearson,mixture_0018.npz,0.3940281765800181
+Random features + FastICA,magnitude_pearson,mixture_0019.npz,0.37771649022784576
+Random features + FastICA,magnitude_pearson,mixture_0020.npz,0.37924420307640616
+Random features + FastICA,magnitude_pearson,mixture_0021.npz,0.3683721209628174
+Random features + FastICA,magnitude_pearson,mixture_0022.npz,0.3857719466615887
+Random features + FastICA,magnitude_pearson,mixture_0023.npz,0.38884488412766927
+Random features + FastICA,magnitude_pearson,mixture_0024.npz,0.37113653396694657
+Random features + FastICA,magnitude_pearson,mixture_0025.npz,0.38098523541590035
+Random features + FastICA,magnitude_pearson,mixture_0026.npz,0.3879536500423224
+Random features + FastICA,magnitude_pearson,mixture_0027.npz,0.3928070260489642
+Random features + FastICA,magnitude_pearson,mixture_0028.npz,0.36860469345926666
+Random features + FastICA,magnitude_pearson,mixture_0029.npz,0.377257800298994
+Random features + FastICA,magnitude_pearson,mixture_0030.npz,0.38531574736151053
+Random features + FastICA,magnitude_pearson,mixture_0031.npz,0.3651727606715277
+Random features + FastICA,magnitude_pearson,mixture_0032.npz,0.3719767329268866
+Random features + FastICA,magnitude_pearson,mixture_0033.npz,0.3856013797801764
+Random features + FastICA,magnitude_pearson,mixture_0034.npz,0.37654064376314356
+Random features + FastICA,magnitude_pearson,mixture_0035.npz,0.38007585251426057
+Random features + FastICA,magnitude_pearson,mixture_0036.npz,0.3850633217263359
+Random features + FastICA,magnitude_pearson,mixture_0037.npz,0.3932106528241611
+Random features + FastICA,magnitude_pearson,mixture_0038.npz,0.39293395823123867
+Random features + FastICA,magnitude_pearson,mixture_0039.npz,0.3783727961257979
+Random features + FastICA,magnitude_pearson,mixture_0040.npz,0.3782693821573233
+Random features + FastICA,magnitude_pearson,mixture_0041.npz,0.38844488213606976
+Random features + FastICA,magnitude_pearson,mixture_0042.npz,0.3990102613167152
+Random features + FastICA,magnitude_pearson,mixture_0043.npz,0.3996761113466158
+Random features + FastICA,magnitude_pearson,mixture_0044.npz,0.38540120791245264
+Random features + FastICA,magnitude_pearson,mixture_0045.npz,0.407191899742147
+Random features + FastICA,magnitude_pearson,mixture_0046.npz,0.362383685552774
+Random features + FastICA,magnitude_pearson,mixture_0047.npz,0.37308508136135476
+Random features + FastICA,magnitude_pearson,mixture_0048.npz,0.382282584637741
+Random features + FastICA,magnitude_pearson,mixture_0049.npz,0.37127207620232633
+Random features + FastICA,magnitude_pearson,mixture_0050.npz,0.37985292100023493
+Random features + FastICA,magnitude_pearson,mixture_0051.npz,0.3838223612211804
+Random features + FastICA,magnitude_pearson,mixture_0052.npz,0.3765598272135933
+Random features + FastICA,magnitude_pearson,mixture_0053.npz,0.36435231598961504
+Random features + FastICA,magnitude_pearson,mixture_0054.npz,0.4061004700291185
+Random features + FastICA,magnitude_pearson,mixture_0055.npz,0.38683311472429893
+Random features + FastICA,magnitude_pearson,mixture_0056.npz,0.36593488234403626
+Random features + FastICA,magnitude_pearson,mixture_0057.npz,0.3983055579884882
+Random features + FastICA,magnitude_pearson,mixture_0058.npz,0.3794454185597236
+Random features + FastICA,magnitude_pearson,mixture_0059.npz,0.3859908463829912
+Random features + FastICA,magnitude_pearson,mixture_0060.npz,0.3940822729052498
+Random features + FastICA,magnitude_pearson,mixture_0061.npz,0.3612781631986871
+Random features + FastICA,magnitude_pearson,mixture_0062.npz,0.3951456667449648
+Random features + FastICA,magnitude_pearson,mixture_0063.npz,0.3733617554702008
+Random features + FastICA,magnitude_pearson,mixture_0064.npz,0.3648591213765352
+Random features + FastICA,magnitude_pearson,mixture_0065.npz,0.3782799927450856
+Random features + FastICA,magnitude_pearson,mixture_0066.npz,0.3581675564380737
+Random features + FastICA,magnitude_pearson,mixture_0067.npz,0.36348939585732426
+Random features + FastICA,magnitude_pearson,mixture_0068.npz,0.36844942032232064
+Random features + FastICA,magnitude_pearson,mixture_0069.npz,0.37665855318681263
+Random features + FastICA,magnitude_pearson,mixture_0070.npz,0.36928905923143235
+Random features + FastICA,magnitude_pearson,mixture_0071.npz,0.40182174605154414
+Random features + FastICA,magnitude_pearson,mixture_0072.npz,0.385803511291778
+Random features + FastICA,magnitude_pearson,mixture_0073.npz,0.37399676331428655
+Random features + FastICA,magnitude_pearson,mixture_0074.npz,0.37964179397090025
+Random features + FastICA,magnitude_pearson,mixture_0075.npz,0.36662558862848216
+Random features + FastICA,magnitude_pearson,mixture_0076.npz,0.3535664612956705
+Random features + FastICA,magnitude_pearson,mixture_0077.npz,0.3827088115563274
+Random features + FastICA,magnitude_pearson,mixture_0078.npz,0.36728381709399627
+Random features + FastICA,magnitude_pearson,mixture_0079.npz,0.38031910519184686
+Random features + FastICA,magnitude_pearson,mixture_0080.npz,0.3635699732905796
+Random features + FastICA,magnitude_pearson,mixture_0081.npz,0.37197774823920937
+Random features + FastICA,magnitude_pearson,mixture_0082.npz,0.37498925529488375
+Random features + FastICA,magnitude_pearson,mixture_0083.npz,0.3732512562100605
+Random features + FastICA,magnitude_pearson,mixture_0084.npz,0.36706647707114576
+Random features + FastICA,magnitude_pearson,mixture_0085.npz,0.3777125438403197
+Random features + FastICA,magnitude_pearson,mixture_0086.npz,0.3828664905669297
+Random features + FastICA,magnitude_pearson,mixture_0087.npz,0.36913539969600917
+Random features + FastICA,magnitude_pearson,mixture_0088.npz,0.3729692877725861
+Random features + FastICA,magnitude_pearson,mixture_0089.npz,0.3898242543610293
+Random features + FastICA,magnitude_pearson,mixture_0090.npz,0.35485257003772197
+Random features + FastICA,magnitude_pearson,mixture_0091.npz,0.4007630216520439
+Random features + FastICA,magnitude_pearson,mixture_0092.npz,0.374312005725183
+Random features + FastICA,magnitude_pearson,mixture_0093.npz,0.38469789637687435
+Random features + FastICA,magnitude_pearson,mixture_0094.npz,0.3699739238833438
+Random features + FastICA,magnitude_pearson,mixture_0095.npz,0.3645449295759171
+Random features + FastICA,magnitude_pearson,mixture_0096.npz,0.39037479753487003
+Random features + FastICA,magnitude_pearson,mixture_0097.npz,0.4048341247248293
+Random features + FastICA,magnitude_pearson,mixture_0098.npz,0.38402669568367653
+Random features + FastICA,magnitude_pearson,mixture_0099.npz,0.3771345509391474
+Random features + FastICA,magnitude_spearman,mixture_0000.npz,0.23535049179955234
+Random features + FastICA,magnitude_spearman,mixture_0001.npz,0.24078489994712252
+Random features + FastICA,magnitude_spearman,mixture_0002.npz,0.22441209271153167
+Random features + FastICA,magnitude_spearman,mixture_0003.npz,0.22539610381068143
+Random features + FastICA,magnitude_spearman,mixture_0004.npz,0.2307536975638539
+Random features + FastICA,magnitude_spearman,mixture_0005.npz,0.2237154326580594
+Random features + FastICA,magnitude_spearman,mixture_0006.npz,0.2339643792775792
+Random features + FastICA,magnitude_spearman,mixture_0007.npz,0.2268119752558595
+Random features + FastICA,magnitude_spearman,mixture_0008.npz,0.23435081804859367
+Random features + FastICA,magnitude_spearman,mixture_0009.npz,0.22863226038704695
+Random features + FastICA,magnitude_spearman,mixture_0010.npz,0.22973313865594985
+Random features + FastICA,magnitude_spearman,mixture_0011.npz,0.24012613855480766
+Random features + FastICA,magnitude_spearman,mixture_0012.npz,0.2242735085332983
+Random features + FastICA,magnitude_spearman,mixture_0013.npz,0.2311076511220038
+Random features + FastICA,magnitude_spearman,mixture_0014.npz,0.22779413752443398
+Random features + FastICA,magnitude_spearman,mixture_0015.npz,0.2281106059443839
+Random features + FastICA,magnitude_spearman,mixture_0016.npz,0.23409563865790667
+Random features + FastICA,magnitude_spearman,mixture_0017.npz,0.21603075708441116
+Random features + FastICA,magnitude_spearman,mixture_0018.npz,0.23811006447624466
+Random features + FastICA,magnitude_spearman,mixture_0019.npz,0.24039557406014878
+Random features + FastICA,magnitude_spearman,mixture_0020.npz,0.2259560850109531
+Random features + FastICA,magnitude_spearman,mixture_0021.npz,0.23675684415223572
+Random features + FastICA,magnitude_spearman,mixture_0022.npz,0.2340302290727605
+Random features + FastICA,magnitude_spearman,mixture_0023.npz,0.23025274190487427
+Random features + FastICA,magnitude_spearman,mixture_0024.npz,0.23026034848481575
+Random features + FastICA,magnitude_spearman,mixture_0025.npz,0.22315968713310724
+Random features + FastICA,magnitude_spearman,mixture_0026.npz,0.23376324951813304
+Random features + FastICA,magnitude_spearman,mixture_0027.npz,0.21674768224178748
+Random features + FastICA,magnitude_spearman,mixture_0028.npz,0.23249606050904154
+Random features + FastICA,magnitude_spearman,mixture_0029.npz,0.2201546873763262
+Random features + FastICA,magnitude_spearman,mixture_0030.npz,0.23401744836631844
+Random features + FastICA,magnitude_spearman,mixture_0031.npz,0.22935313726607026
+Random features + FastICA,magnitude_spearman,mixture_0032.npz,0.2294761584534421
+Random features + FastICA,magnitude_spearman,mixture_0033.npz,0.23623488308687454
+Random features + FastICA,magnitude_spearman,mixture_0034.npz,0.2302045486227018
+Random features + FastICA,magnitude_spearman,mixture_0035.npz,0.24520273884806104
+Random features + FastICA,magnitude_spearman,mixture_0036.npz,0.22826415204242761
+Random features + FastICA,magnitude_spearman,mixture_0037.npz,0.23171804852185163
+Random features + FastICA,magnitude_spearman,mixture_0038.npz,0.2395888941333809
+Random features + FastICA,magnitude_spearman,mixture_0039.npz,0.22446005280623177
+Random features + FastICA,magnitude_spearman,mixture_0040.npz,0.23104046853226923
+Random features + FastICA,magnitude_spearman,mixture_0041.npz,0.22731252308302882
+Random features + FastICA,magnitude_spearman,mixture_0042.npz,0.20871601308615
+Random features + FastICA,magnitude_spearman,mixture_0043.npz,0.229645016995268
+Random features + FastICA,magnitude_spearman,mixture_0044.npz,0.2402580723100054
+Random features + FastICA,magnitude_spearman,mixture_0045.npz,0.24204433003191525
+Random features + FastICA,magnitude_spearman,mixture_0046.npz,0.22195407156919528
+Random features + FastICA,magnitude_spearman,mixture_0047.npz,0.22782426605840458
+Random features + FastICA,magnitude_spearman,mixture_0048.npz,0.22588931425718733
+Random features + FastICA,magnitude_spearman,mixture_0049.npz,0.2295529286284687
+Random features + FastICA,magnitude_spearman,mixture_0050.npz,0.23065117104319172
+Random features + FastICA,magnitude_spearman,mixture_0051.npz,0.22765050089173244
+Random features + FastICA,magnitude_spearman,mixture_0052.npz,0.21736905939101311
+Random features + FastICA,magnitude_spearman,mixture_0053.npz,0.2322184707886799
+Random features + FastICA,magnitude_spearman,mixture_0054.npz,0.23371095753813964
+Random features + FastICA,magnitude_spearman,mixture_0055.npz,0.22630873501086657
+Random features + FastICA,magnitude_spearman,mixture_0056.npz,0.2291389360844529
+Random features + FastICA,magnitude_spearman,mixture_0057.npz,0.23541229263464825
+Random features + FastICA,magnitude_spearman,mixture_0058.npz,0.22772220125314485
+Random features + FastICA,magnitude_spearman,mixture_0059.npz,0.2285655877314047
+Random features + FastICA,magnitude_spearman,mixture_0060.npz,0.23829054560899132
+Random features + FastICA,magnitude_spearman,mixture_0061.npz,0.22162243214654512
+Random features + FastICA,magnitude_spearman,mixture_0062.npz,0.2382215582075236
+Random features + FastICA,magnitude_spearman,mixture_0063.npz,0.2187911924915379
+Random features + FastICA,magnitude_spearman,mixture_0064.npz,0.22108194140907506
+Random features + FastICA,magnitude_spearman,mixture_0065.npz,0.23701139578086006
+Random features + FastICA,magnitude_spearman,mixture_0066.npz,0.2180290308653999
+Random features + FastICA,magnitude_spearman,mixture_0067.npz,0.24107550820709978
+Random features + FastICA,magnitude_spearman,mixture_0068.npz,0.22275577154362214
+Random features + FastICA,magnitude_spearman,mixture_0069.npz,0.22529029569527503
+Random features + FastICA,magnitude_spearman,mixture_0070.npz,0.2133220383714982
+Random features + FastICA,magnitude_spearman,mixture_0071.npz,0.2307230368118418
+Random features + FastICA,magnitude_spearman,mixture_0072.npz,0.22204244323439537
+Random features + FastICA,magnitude_spearman,mixture_0073.npz,0.21963522699702986
+Random features + FastICA,magnitude_spearman,mixture_0074.npz,0.2288298366973185
+Random features + FastICA,magnitude_spearman,mixture_0075.npz,0.23243881323366605
+Random features + FastICA,magnitude_spearman,mixture_0076.npz,0.2245855355790152
+Random features + FastICA,magnitude_spearman,mixture_0077.npz,0.23765785686435809
+Random features + FastICA,magnitude_spearman,mixture_0078.npz,0.22478472664488075
+Random features + FastICA,magnitude_spearman,mixture_0079.npz,0.2323880689636616
+Random features + FastICA,magnitude_spearman,mixture_0080.npz,0.2246264715707477
+Random features + FastICA,magnitude_spearman,mixture_0081.npz,0.23926660841713504
+Random features + FastICA,magnitude_spearman,mixture_0082.npz,0.23238000383356167
+Random features + FastICA,magnitude_spearman,mixture_0083.npz,0.23498957805908052
+Random features + FastICA,magnitude_spearman,mixture_0084.npz,0.22731927828417883
+Random features + FastICA,magnitude_spearman,mixture_0085.npz,0.24260387264559702
+Random features + FastICA,magnitude_spearman,mixture_0086.npz,0.2335366609798249
+Random features + FastICA,magnitude_spearman,mixture_0087.npz,0.23125307554322552
+Random features + FastICA,magnitude_spearman,mixture_0088.npz,0.23224726274086682
+Random features + FastICA,magnitude_spearman,mixture_0089.npz,0.22241822862022526
+Random features + FastICA,magnitude_spearman,mixture_0090.npz,0.22646949310652276
+Random features + FastICA,magnitude_spearman,mixture_0091.npz,0.2411972413966999
+Random features + FastICA,magnitude_spearman,mixture_0092.npz,0.21985418087724026
+Random features + FastICA,magnitude_spearman,mixture_0093.npz,0.22495497716630572
+Random features + FastICA,magnitude_spearman,mixture_0094.npz,0.22086155796580054
+Random features + FastICA,magnitude_spearman,mixture_0095.npz,0.22914515083349607
+Random features + FastICA,magnitude_spearman,mixture_0096.npz,0.23116838027730574
+Random features + FastICA,magnitude_spearman,mixture_0097.npz,0.23788788847613435
+Random features + FastICA,magnitude_spearman,mixture_0098.npz,0.23728107112897978
+Random features + FastICA,magnitude_spearman,mixture_0099.npz,0.23150250567112346

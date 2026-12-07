@@ -1,0 +1,6 @@
+domain,model,selected_epoch,train_loss,validation_loss,test_loss,train_accuracy,validation_accuracy,test_accuracy
+speech,TCL,24,2.68955075,2.6851196597387603,2.646851674193322,0.116924,0.1216154290250415,0.12741283721932808
+speech,Signed TCL,44,2.7085015,2.701351979144115,2.6634852987369544,0.1101635,0.11637980803925814,0.1312538067574687
+speech,Chance: frozen random features + MLR,,,,2.7389023491814983,,,0.10571635819079486
+speech,Chance: uniform,,,,2.772588722239781,,,0.0625
+speech,Reference: MLR on true source magnitudes (evaluation only),,,,2.556867837905884,,,0.14654819667339325
