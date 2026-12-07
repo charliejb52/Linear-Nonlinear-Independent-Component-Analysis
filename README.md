@@ -6,7 +6,7 @@ This repository contains the code behind the report. It compares five approaches
 
 | Person | Methods and notebooks | Report parts |
 |---|---|---|
-| Aradhana | GCL (`experiments/gcl-nonlinear-ica.ipynb`) | Abstract, evaluation protocol, comparative discussion and conclusion |
+| Aradhana | GCL (`experiments/gcl-nonlinear-ica.ipynb`) | GCL section, results, figures, and speech listening notes. Abstract, evaluation protocol, and comparative discussion and conclusion. |
 | Jacob | TCL (`tcl-nonlinear-ica.ipynb`), structural sparsity (`structural-sparsity-nonlinear-ica.ipynb`) | TCL and structural-sparsity sections, tables, figures and listening notes |
 | Charles | Linear ICA (`experiments/linear-ica.ipynb`), volume-preserving ICA (`experiments/vp-nonlinear-ica.ipynb`) | Linear and volume-preserving sections, tables, figures and listening notes |
 
