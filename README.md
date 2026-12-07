@@ -16,7 +16,7 @@ This repository contains the code behind the report. It compares five approaches
 |---|---|
 | `experiments/linear-ica.ipynb` | Linear ICA |
 | `tcl-nonlinear-ica.ipynb` | TCL |
-| `experiments/gcl-nonlinear-ica.ipynb` | GCL (details in `experiments/README.md`) |
+| `experiments/gcl-nonlinear-ica.ipynb` | GCL ([reproduction details](#generalized-contrastive-learning-gcl)) |
 | `structural-sparsity-nonlinear-ica.ipynb` | Structural sparsity |
 | `experiments/vp-nonlinear-ica.ipynb` | Volume-preserving ICA |
 | `results/tcl/`, `results/sparsity/` | Saved outputs of the TCL and sparsity runs (CSV, JSON, figures, audio, model weights) |
@@ -38,7 +38,7 @@ The methods were run in different environments, so each has its own requirements
 
 Open a notebook in VS Code or Jupyter, select the kernel for the matching environment, and run all cells from top to bottom. Seeds are fixed in each notebook (685 for the TCL, sparsity and GCL runs). Training the GPU-based methods takes hours, so a full rerun is slow and overwrites the saved results. Training is stochastic, so a rerun may change numbers slightly. The saved `results/` files are the numbers quoted in the report.
 
-Per-method details (data paths, environment variables, runtimes, output files) are below. GCL's are in [`experiments/README.md`](experiments/README.md).
+Per-method details follow, including data paths, environment variables, runtimes, and output files.
 
 ## TCL and structural sparsity
 
@@ -59,6 +59,43 @@ Notebooks: `tcl-nonlinear-ica.ipynb` (time-contrastive learning) and `structural
 
 - **Which numbers go in the common table.** For TCL, the row is ordinary TCL followed by FastICA. Its signed score is near zero by construction, because its absolute-valued features discard the sign. The magnitude columns (against $|s_i|$) and the signed-TCL variant are reported in the text. Sparsity's NLL-rule model is the primary result. The support-rule model was defined after the first MCC results and is post hoc.
 - **Papers.** Hyvärinen and Morioka (2016), "Unsupervised Feature Extraction by Time-Contrastive Learning and Nonlinear ICA" (NeurIPS 2016). Zheng, Ng and Zhang (2022), "On the Identifiability of Nonlinear ICA: Sparsity and Beyond" (NeurIPS 2022).
+
+## Generalized contrastive learning (GCL)
+
+The [executed GCL notebook](experiments/gcl-nonlinear-ica.ipynb) contains the method, data assumptions, held-out metrics, figures, and audio examples. Its **Report summary** section explains the main findings.
+
+### Reproduce
+
+The recorded run used Python 3.15.2 with a CPU kernel. From the repository root, run the following commands, select the matching Python kernel, and run all notebook cells.
+
+```sh
+cd experiments
+python -m pip install -r requirements-gcl.txt
+python -m jupyter lab gcl-nonlinear-ica.ipynb
+```
+
+For a headless run, use the same environment from `experiments/`.
+
+```sh
+python -c 'import nbformat; from nbclient import NotebookClient; p = "gcl-nonlinear-ica.ipynb"; n = nbformat.read(p, as_version=4); NotebookClient(n, timeout=2400, kernel_name="python3").execute(); nbformat.write(n, "gcl-rerun.ipynb")'
+```
+
+On the first run, the notebook downloads the official `synthetic/GCL` and `speech/GCL` files (about 440 MB) from the pinned course data commit. To reuse a local copy, set `GCL_DATA_ROOT` to the directory containing `synthetic/GCL` and `speech/GCL`. The notebook writes results to `gcl_results/` relative to its working directory. Set `GCL_RESULTS_DIR` to choose another location.
+
+### Recorded run
+
+| Domain | Sources | Fit / validation / test files | Held-out samples |
+|---|---:|---|---:|
+| Synthetic | 4 | 450 / 50 / 100 | 600,000 |
+| Speech, 8 kHz | 4 | 180 / 20 / 50 | 1,449,640 |
+
+Model selection uses mixtures and permitted auxiliary labels. FastICA fits on mixture-derived features or directly on mixtures. The notebook opens the ground-truth source arrays only for held-out evaluation. The signed variant uses the published mixing architecture class as a prior and learns its own parameters.
+
+- **Metrics.** `gcl_results/{synthetic,speech}/summary.csv` contains test binary cross-entropy, contrastive accuracy, and pooled and per-recording MCC summaries. Use the ordinary GCL + FastICA row's pooled signed Pearson and Spearman MCC in the shared results tables. Magnitude MCC compares estimates with source magnitudes and is reported separately in the discussion.
+- **Diagnostics and figures.** `training_history.csv` and `training_curves.png` show epoch diagnostics. `metrics.json` records the splits, assignments, scores, and selected checkpoints. `per_recording_mcc.csv` gives file-level scores. `source_recovery.png` compares references and estimates. The speech plot uses the most energetic 80 ms window in the first test recording, selected after scoring for visibility.
+- **Listening.** `gcl_results/speech/audio/` contains 60 WAVs across three held-out recordings. In `mixture_0000/`, compare `mixture_1.wav`, `reference_1.wav`, `gcl_1.wav`, `signed_gcl_1.wav`, and `fastica_1.wav`. For this clip, ordinary GCL made the target voice easier to hear, with heavy distortion and unintelligible words. Signed GCL improved word recognition with audible noise. Direct FastICA had slightly less noise with similar word clarity. `gcl_results/speech/listening_clip_correlations.csv` records target and other-speaker correlations for the listening clips.
+
+[Hyvärinen, Sasaki, and Turner (2019)](https://proceedings.mlr.press/v89/hyvarinen19a.html)
 
 ## Linear ICA and volume-preserving ICA
 
