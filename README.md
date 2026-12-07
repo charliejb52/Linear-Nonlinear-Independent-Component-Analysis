@@ -1,0 +1,77 @@
+# Comparative Study of Linear and Nonlinear ICA (ECE 685D, Project 3, Group 7)
+
+This repository contains the code behind the report. It compares five approaches to independent component analysis on the course synthetic and speech benchmarks: linear ICA, time-contrastive learning (TCL), generalized contrastive learning (GCL), structural-sparsity-constrained nonlinear ICA, and volume-preserving ICA. Every table and figure in the report comes from one of the notebooks below, and the executed notebooks and saved outputs are included.
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `experiments/linear-ica.ipynb` | Linear ICA |
+| `tcl-nonlinear-ica.ipynb` | TCL |
+| `experiments/gcl-nonlinear-ica.ipynb` | GCL (details in `experiments/README.md`) |
+| `structural-sparsity-nonlinear-ica.ipynb` | Structural sparsity |
+| **TODO (Charles):** path | Volume-preserving ICA |
+| `results/tcl/`, `results/sparsity/` | Saved outputs of the TCL and sparsity runs (CSV, JSON, figures, audio, model weights) |
+| `experiments/gcl_results/` | Saved outputs of the GCL run **(confirm path)** |
+| `Documents/` | Project handout and the three method papers |
+
+## Setup
+
+All notebooks use the official course data at one pinned commit, [`0dde330…`](https://github.com/muelliot/ECE685D-NonlinearICA-Data/tree/0dde33060f9f52c62dbed5dbdfde00184fff3a3f). They download the files they need on first run and cache them, so the first run needs internet access.
+
+The methods were run in different environments, so each has its own requirements file. Install the one for the method you want to reproduce.
+
+| Method | Requirements | Recorded environment |
+|---|---|---|
+| TCL, structural sparsity | `requirements-tcl-sparsity.txt` | Python 3.12.15, PyTorch 2.14.1 (CUDA 13.0), NVIDIA RTX 5080 |
+| GCL | `experiments/requirements-gcl.txt` | Python 3.15.2, CPU kernel |
+| Linear ICA | **TODO (Charles)** | **TODO** |
+| Volume-preserving ICA | **TODO (Charles)** | **TODO** |
+
+Open a notebook in VS Code or Jupyter, select the kernel for the matching environment, and run all cells from top to bottom. Seeds are fixed in each notebook (685 for the TCL, sparsity and GCL runs). Training the GPU-based methods takes hours, so a full rerun is slow and overwrites the saved results. Training is stochastic, so a rerun may change numbers slightly. The saved `results/` files are the numbers quoted in the report.
+
+Per-method details (data paths, environment variables, runtimes, output files) are below. GCL's are in [`experiments/README.md`](experiments/README.md).
+
+## TCL and structural sparsity
+
+Notebooks: `tcl-nonlinear-ica.ipynb` (time-contrastive learning) and `structural-sparsity-nonlinear-ica.ipynb` (structural-sparsity-constrained nonlinear ICA). Each contains the data description, assumptions, model, fit procedure, held-out metrics, figures, audio players and a discussion.
+
+- **Install and run.** From the repository root, `python -m pip install -r requirements-tcl-sparsity.txt`. The recorded run used a CUDA build of PyTorch. The requirements file explains how to install it. Open each notebook in VS Code or Jupyter and run all cells.
+- **Hardware and runtime.** A CUDA GPU is recommended. The sparsity notebook uses CUDA graphs for training when a GPU is present and falls back to ordinary eager PyTorch on a CPU, which is much slower. Recorded training times on the RTX 5080: TCL about 40 minutes in total (about 26 minutes synthetic and 14 minutes speech, summed over the seed restarts), plus ablations and evaluation, which were not timed. Sparsity about 2 hours in total (about 73 minutes synthetic, including ablations, and 53 minutes speech), plus evaluation and audio export, which were not timed.
+- **Data.** Each notebook downloads the TCL or Sparse files (about 0.7 GB each) into `~/.cache/ece685d-ica-data/<commit>`. Set `ICA_DATA_ROOT` to the directory containing `synthetic/` and `speech/` to use a local copy.
+- **Outputs.** Results go to `results/tcl` and `results/sparsity`. Set `TCL_RESULTS_DIR` or `SPARSITY_RESULTS_DIR` to write elsewhere. Per domain, `summary.csv` holds the test metrics, `per_recording_mcc.csv` the file-level scores, `metrics.json` the splits, settings and selected checkpoints, and `training_history.csv` the epoch diagnostics.
+- **Recorded run.**
+
+| Method | Domain | Fit / validation / test files | Held-out samples |
+|---|---|---|---:|
+| TCL | Synthetic | 450 / 50 / 100 | 600,000 |
+| TCL | Speech, 8 kHz | 180 / 20 / 50 | 1,410,321 |
+| Sparsity | Synthetic | 450 / 50 / 100 | 600,000 |
+| Sparsity | Speech, 8 kHz | 180 / 20 / 50 | 1,443,721 |
+
+- **Which numbers go in the common table.** For TCL, the row is ordinary TCL followed by FastICA. Its signed score is near zero by construction, because its absolute-valued features discard the sign. The magnitude columns (against $|s_i|$) and the signed-TCL variant are reported in the text. Sparsity's NLL-rule model is the primary result. The support-rule model was defined after the first MCC results and is post hoc.
+- **Papers.** Hyvärinen and Morioka (2016), "Unsupervised Feature Extraction by Time-Contrastive Learning and Nonlinear ICA" (NeurIPS 2016). Zheng, Ng and Zhang (2022), "On the Identifiability of Nonlinear ICA: Sparsity and Beyond" (NeurIPS 2022).
+
+## Where each report table and figure comes from
+
+| Report item | Produced by | Saved output |
+|---|---|---|
+| Synthetic results table, linear ICA row | `experiments/linear-ica.ipynb` | **TODO** |
+| Synthetic and speech tables, TCL row | `tcl-nonlinear-ica.ipynb` (Sections 9 and 20) | `results/tcl/summary_all.csv` |
+| Synthetic and speech tables, GCL row | `experiments/gcl-nonlinear-ica.ipynb` | `experiments/gcl_results/{synthetic,speech}/summary.csv` |
+| Synthetic and speech tables, sparsity row | `structural-sparsity-nonlinear-ica.ipynb` (Sections 10 and 21) | `results/sparsity/summary_all.csv` |
+| Synthetic and speech tables, volume-preserving row | **TODO (Charles)** | **TODO** |
+| Figures 1 and 2 (GCL) | `experiments/gcl-nonlinear-ica.ipynb` | `source_recovery.png` in the GCL results folders |
+| Figures 3 and 4 (TCL) | `tcl-nonlinear-ica.ipynb` (Section 11 and Section 20) | `results/tcl/{synthetic,speech}/source_recovery.png` |
+| Speech listening: linear, volume-preserving | **TODO (Charles)** | **TODO** |
+| Speech listening: GCL | `experiments/gcl-nonlinear-ica.ipynb` | `experiments/gcl_results/speech/audio/` |
+| Speech listening: TCL | `tcl-nonlinear-ica.ipynb` (Section 21) | `results/tcl/speech/audio/` |
+| Speech listening: structural sparsity | `structural-sparsity-nonlinear-ica.ipynb` (Section 22) | `results/sparsity/speech/audio/` |
+
+The common comparison columns are signed Pearson and signed Spearman MCC, computed with one Hungarian assignment on the pooled held-out samples. TCL and GCL also report magnitude MCC, which uses $|s_i|$ as the target, in the text. For structural sparsity, the NLL-rule model is the primary result, and the support-rule model is a post hoc comparison.
+
+## Notes for graders
+
+- Ground-truth sources `S` are used only in the held-out evaluation cells. Model selection and fitting use mixtures and permitted auxiliary labels.
+- Listening judgments were made by one listener, on test recording 0000, and are qualitative.
+- **TODO (team):** remove or complete the stub notebooks `experiments/controlled-synthetic-experiment.ipynb` and `experiments/speech-source-separation-experiment.ipynb`. They contain only a heading ("Part II" and "Part III") and no code.
