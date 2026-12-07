@@ -142,8 +142,3 @@ Notebooks: `experiments/linear-ica.ipynb` (linear ICA with a NumPy FastICA imple
 | Speech listening: structural sparsity | `structural-sparsity-nonlinear-ica.ipynb` (Section 22) | `results/sparsity/speech/audio/` |
 
 The common comparison columns are signed Pearson and signed Spearman MCC, computed with one Hungarian assignment on the pooled held-out samples. TCL and GCL also report magnitude MCC, which uses $|s_i|$ as the target, in the text. For structural sparsity, the NLL-rule model is the primary result, and the support-rule model is a post hoc comparison.
-
-## Notes for graders
-
-- Ground-truth sources `S` are used only in the held-out evaluation cells. Model selection and fitting use mixtures and permitted auxiliary labels.
-- Listening judgments were made by one listener, on test recording 0000, and are qualitative.
