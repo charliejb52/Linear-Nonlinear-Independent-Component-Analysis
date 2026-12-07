@@ -1,6 +1,6 @@
 # Comparative Study of Linear and Nonlinear ICA (ECE 685D, Project 3, Group 7)
 
-This repository contains the code behind the report. It compares five approaches to independent component analysis on the course synthetic and speech benchmarks: linear ICA, time-contrastive learning (TCL), generalized contrastive learning (GCL), structural-sparsity-constrained nonlinear ICA, and volume-preserving ICA. Every table and figure in the report comes from one of the notebooks below, and the executed notebooks and saved outputs are included.
+This repository contains the code behind the report. It compares five approaches to independent component analysis on the course synthetic and speech benchmarks: linear ICA, time-contrastive learning (TCL), generalized contrastive learning (GCL), structural-sparsity-constrained nonlinear ICA, and volume-preserving ICA. Every table and figure in the report comes from one of the notebooks below. The notebooks are included with their executed outputs. The TCL and sparsity run outputs are also committed under `results/`. The linear ICA, GCL and volume-preserving ICA notebooks write their outputs to `linear_ica_results/`, `gcl_results/` and `vp_ica_results/` when run, and those folders are not committed.
 
 ## Repository layout
 
@@ -10,9 +10,9 @@ This repository contains the code behind the report. It compares five approaches
 | `tcl-nonlinear-ica.ipynb` | TCL |
 | `experiments/gcl-nonlinear-ica.ipynb` | GCL (details in `experiments/README.md`) |
 | `structural-sparsity-nonlinear-ica.ipynb` | Structural sparsity |
-| **TODO (Charles):** path | Volume-preserving ICA |
+| `experiments/vp-nonlinear-ica.ipynb` | Volume-preserving ICA |
 | `results/tcl/`, `results/sparsity/` | Saved outputs of the TCL and sparsity runs (CSV, JSON, figures, audio, model weights) |
-| `experiments/gcl_results/` | Saved outputs of the GCL run **(confirm path)** |
+| `gcl_results/`, `linear_ica_results/`, `vp_ica_results/` | Output folders written when the GCL, linear ICA and volume-preserving notebooks run (not committed) |
 | `Documents/` | Project handout and the three method papers |
 
 ## Setup
@@ -56,15 +56,15 @@ Notebooks: `tcl-nonlinear-ica.ipynb` (time-contrastive learning) and `structural
 
 | Report item | Produced by | Saved output |
 |---|---|---|
-| Synthetic results table, linear ICA row | `experiments/linear-ica.ipynb` | **TODO** |
+| Synthetic and speech tables, linear ICA row | `experiments/linear-ica.ipynb` | `linear_ica_results/` (written on run) |
 | Synthetic and speech tables, TCL row | `tcl-nonlinear-ica.ipynb` (Sections 9 and 20) | `results/tcl/summary_all.csv` |
-| Synthetic and speech tables, GCL row | `experiments/gcl-nonlinear-ica.ipynb` | `experiments/gcl_results/{synthetic,speech}/summary.csv` |
+| Synthetic and speech tables, GCL row | `experiments/gcl-nonlinear-ica.ipynb` | `gcl_results/{synthetic,speech}/summary.csv` (written on run) |
 | Synthetic and speech tables, sparsity row | `structural-sparsity-nonlinear-ica.ipynb` (Sections 10 and 21) | `results/sparsity/summary_all.csv` |
-| Synthetic and speech tables, volume-preserving row | **TODO (Charles)** | **TODO** |
-| Figures 1 and 2 (GCL) | `experiments/gcl-nonlinear-ica.ipynb` | `source_recovery.png` in the GCL results folders |
+| Synthetic and speech tables, volume-preserving row | `experiments/vp-nonlinear-ica.ipynb` | `vp_ica_results/` (written on run) |
+| Figures 1 and 2 (GCL) | `experiments/gcl-nonlinear-ica.ipynb` | `source_recovery.png` in `gcl_results/{synthetic,speech}/` (written on run) |
 | Figures 3 and 4 (TCL) | `tcl-nonlinear-ica.ipynb` (Section 11 and Section 20) | `results/tcl/{synthetic,speech}/source_recovery.png` |
-| Speech listening: linear, volume-preserving | **TODO (Charles)** | **TODO** |
-| Speech listening: GCL | `experiments/gcl-nonlinear-ica.ipynb` | `experiments/gcl_results/speech/audio/` |
+| Speech listening: linear, volume-preserving | `experiments/linear-ica.ipynb`, `experiments/vp-nonlinear-ica.ipynb` | **TODO (Charles): audio folder names** |
+| Speech listening: GCL | `experiments/gcl-nonlinear-ica.ipynb` | `gcl_results/speech/audio/` (written on run) |
 | Speech listening: TCL | `tcl-nonlinear-ica.ipynb` (Section 21) | `results/tcl/speech/audio/` |
 | Speech listening: structural sparsity | `structural-sparsity-nonlinear-ica.ipynb` (Section 22) | `results/sparsity/speech/audio/` |
 
