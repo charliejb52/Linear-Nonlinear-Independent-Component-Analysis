@@ -33,10 +33,9 @@ The methods were run in different environments, so each has its own requirements
 |---|---|---|
 | TCL, structural sparsity | `requirements-tcl-sparsity.txt` | Python 3.12.15, PyTorch 2.14.1 (CUDA 13.0), NVIDIA RTX 5080 |
 | GCL | `experiments/requirements-gcl.txt` | Python 3.15.2, CPU kernel |
-| Linear ICA | **TODO (@Charles)** | **TODO** |
-| Volume-preserving ICA | **TODO (@Charles)** | **TODO** |
+| Linear ICA, volume-preserving ICA | `requirements-linear-vp.txt` | Python 3.14.2, PyTorch 2.13.0 (CPU), Apple M2 Pro, macOS |
 
-Open a notebook in VS Code or Jupyter, select the kernel for the matching environment, and run all cells from top to bottom. Seeds are fixed in each notebook (685 for the TCL, sparsity and GCL runs). Training the GPU-based methods takes hours, so a full rerun is slow and overwrites the saved results. Training is stochastic, so a rerun may change numbers slightly. The saved `results/` files are the numbers quoted in the report.
+Open a notebook in VS Code or Jupyter, select the kernel for the matching environment, and run all cells from top to bottom. Seeds are fixed in each notebook (685 in every notebook). Training the GPU-based methods takes hours, so a full rerun is slow and overwrites the saved results. Training is stochastic, so a rerun may change numbers slightly. The saved `results/` files are the numbers quoted in the report.
 
 Per-method details follow, including data paths, environment variables, runtimes, and output files.
 
@@ -99,20 +98,45 @@ Model selection uses mixtures and permitted auxiliary labels. FastICA fits on mi
 
 ## Linear ICA and volume-preserving ICA
 
-**TODO (@Charles): write this section** (see the checklist at the bottom of this file). Notebooks: `experiments/linear-ica.ipynb` and `experiments/vp-nonlinear-ica.ipynb`. Cover the same points as the TCL and structural-sparsity section above.
+Notebooks: `experiments/linear-ica.ipynb` (linear ICA with a NumPy FastICA implementation) and `experiments/vp-nonlinear-ica.ipynb` (volume-preserving nonlinear ICA with a GIN-style coupling flow, plus the same FastICA as a linear baseline). Each contains the data description, assumptions, model, fit procedure, held-out metrics, figures and audio players. The two notebooks are independent and can be run in either order.
+
+- **Install and run.** From the repository root, `python -m pip install -r requirements-linear-vp.txt`. Open each notebook in VS Code or Jupyter from `experiments/`, select the kernel for that environment, and run all cells. For a headless run from `experiments/`, use the same command as for GCL with the notebook name changed, for example:
+
+  ```sh
+  python -c 'import nbformat; from nbclient import NotebookClient; p = "vp-nonlinear-ica.ipynb"; n = nbformat.read(p, as_version=4); NotebookClient(n, timeout=3600, kernel_name="python3").execute(); nbformat.write(n, "vp-rerun.ipynb")'
+  ```
+
+- **Hardware and runtime.** Both notebooks ran on the CPU of an Apple M2 Pro (16 GB RAM); no GPU is needed. With the data already downloaded, the linear notebook runs in about 20 seconds (FastICA fits in 0.6 s on synthetic and 3.2 s on speech). The volume-preserving notebook takes about 12 minutes: training takes about 3.7 minutes on synthetic and 6 minutes on speech, and the linear baseline about 30 seconds in total. Rerunning on the same machine reproduced every reported score exactly.
+- **Data.** On first run, the notebooks download the `Linear_ICA` files (about 380 MB) and the `Volume` files (about 390 MB) from the pinned course commit into `.gcl_course_data/<commit>/` relative to the working directory, shared with the GCL notebook. Set `GCL_DATA_ROOT` to the directory containing `synthetic/` and `speech/` to use a local copy.
+- **Outputs.** Results go to `linear_ica_results/` and `vp_ica_results/` relative to the working directory. Set `LINEAR_ICA_RESULTS_DIR` or `VP_ICA_RESULTS_DIR` to write elsewhere. Per domain, `summary.csv` holds the test metrics, `per_recording_mcc.csv` the file-level scores, `metrics.json` the splits, settings, unmixing matrices and diagnostics, and `source_recovery.png` the figure. The volume-preserving notebook also saves the trained flow as `flow_state_dict.pt`. These folders are not committed; the executed notebooks contain the same tables, figures and audio in their saved outputs.
+- **Training budget.** In the volume-preserving notebook, `EPOCHS` (in the evaluation helpers cell) sets the number of passes over the fit data, where one epoch is `N // 500` steps. The reported run used `EPOCHS = {"synthetic": 5, "speech": 2}` (26,865 and 39,748 steps) instead of the class default of 100 epochs, which would take hours on a CPU. The synthetic training loss was still decreasing at the end, so a longer budget may improve the results.
+- **Recorded run.**
+
+| Method | Domain | Fit / validation / test files | Held-out samples |
+|---|---|---|---:|
+| Linear ICA | Synthetic | 450 / 50 / 100 | 600,000 |
+| Linear ICA | Speech, 8 kHz | 180 / 20 / 50 | 1,462,281 |
+| Volume-preserving | Synthetic | 450 / 50 / 100 | 600,000 |
+| Volume-preserving | Speech, 8 kHz | 180 / 20 / 50 | 1,429,481 |
+
+- **Which numbers go in the common table.** Use the pooled signed Pearson and signed Spearman MCC from each `summary.csv`. For linear ICA, the diagnostic column is the Amari index of the learned unmixing matrix times a least-squares estimate of the mixing matrix (`amari_index` in `summary.csv`; 0 means perfect unmixing up to order, scale and sign). For volume-preserving ICA, it is the test loss (`test_loss` in `metrics.json`), computed from mixtures and labels only. The volume-preserving notebook's linear-baseline and raw-mixture rows support the "Linear baseline on the volume-preserving benchmark" discussion and are not table rows.
+- **Papers.** Hyvärinen and Oja (2000), "Independent Component Analysis: Algorithms and Applications" (Neural Networks 13(4–5)). Yang, Wang, Sun, Zhang, Zhang, Li and Yan (2022), "Nonlinear ICA Using Volume-Preserving Transformations" (ICLR 2022).
 
 ## Where each report table and figure comes from
 
 | Report item | Produced by | Saved output |
 |---|---|---|
-| Synthetic and speech tables, linear ICA row | `experiments/linear-ica.ipynb` | `linear_ica_results/` (written on run) |
+| Synthetic and speech tables, linear ICA row | `experiments/linear-ica.ipynb` | `linear_ica_results/{synthetic,speech}/summary.csv` (written on run; also in the notebook's saved output) |
 | Synthetic and speech tables, TCL row | `tcl-nonlinear-ica.ipynb` (Sections 9 and 20) | `results/tcl/summary_all.csv` |
 | Synthetic and speech tables, GCL row | `experiments/gcl-nonlinear-ica.ipynb` | `gcl_results/{synthetic,speech}/summary.csv` (written on run) |
 | Synthetic and speech tables, sparsity row | `structural-sparsity-nonlinear-ica.ipynb` (Sections 10 and 21) | `results/sparsity/summary_all.csv` |
-| Synthetic and speech tables, volume-preserving row | `experiments/vp-nonlinear-ica.ipynb` | `vp_ica_results/` (written on run) |
+| Synthetic and speech tables, volume-preserving row | `experiments/vp-nonlinear-ica.ipynb` | `vp_ica_results/{synthetic,speech}/summary.csv` and `metrics.json` (written on run; also in the notebook's saved output) |
+| Linear baseline on the volume-preserving benchmark | `experiments/vp-nonlinear-ica.ipynb` | MCC scores: the `Linear ICA (FastICA on mixtures)` and `Raw mixtures` rows of `vp_ica_results/{synthetic,speech}/summary.csv`. The source kurtosis values and the least-squares linear ceiling quoted in that subsection were computed in a separate check and are not produced by the notebook. |
 | Figures 1 and 2 (GCL) | `experiments/gcl-nonlinear-ica.ipynb` | `source_recovery.png` in `gcl_results/{synthetic,speech}/` (written on run) |
 | Figures 3 and 4 (TCL) | `tcl-nonlinear-ica.ipynb` (Section 11 and Section 20) | `results/tcl/{synthetic,speech}/source_recovery.png` |
-| Speech listening: linear, volume-preserving | `experiments/linear-ica.ipynb`, `experiments/vp-nonlinear-ica.ipynb` | **TODO (@Charles): audio folder names** |
+| Figures 5 and 6 (linear ICA) | `experiments/linear-ica.ipynb` | `linear_ica_results/{synthetic,speech}/source_recovery.png` (written on run) |
+| Figures 7 and 8 (volume-preserving ICA) | `experiments/vp-nonlinear-ica.ipynb` | `vp_ica_results/{synthetic,speech}/source_recovery.png` (written on run) |
+| Speech listening: linear, volume-preserving | `experiments/linear-ica.ipynb`, `experiments/vp-nonlinear-ica.ipynb` | `linear_ica_results/speech/audio/` and `vp_ica_results/speech/audio/` (written on run). Each has `mixture_0000/`, `mixture_0025/` and `mixture_0049/` with `mixture_k.wav`, `reference_k.wav` and `linear_ica_k.wav` (plus `vp_ica_k.wav` for volume-preserving) for channels k = 1–4. The report's clip is `mixture_0000/*_1.wav`. |
 | Speech listening: GCL | `experiments/gcl-nonlinear-ica.ipynb` | `gcl_results/speech/audio/` (written on run) |
 | Speech listening: TCL | `tcl-nonlinear-ica.ipynb` (Section 21) | `results/tcl/speech/audio/` |
 | Speech listening: structural sparsity | `structural-sparsity-nonlinear-ica.ipynb` (Section 22) | `results/sparsity/speech/audio/` |
@@ -123,25 +147,3 @@ The common comparison columns are signed Pearson and signed Spearman MCC, comput
 
 - Ground-truth sources `S` are used only in the held-out evaluation cells. Model selection and fitting use mixtures and permitted auxiliary labels.
 - Listening judgments were made by one listener, on test recording 0000, and are qualitative.
-- **TODO (team):** remove or complete the stub notebooks `experiments/controlled-synthetic-experiment.ipynb` and `experiments/speech-source-separation-experiment.ipynb`. They contain only a heading ("Part II" and "Part III") and no code.
-
----
-
-## TODO for @Charles (delete this whole section when everything is done)
-
-Everything else in this README is finished. These are the parts only you can fill in, because they depend on how you ran your notebooks. Search the file for `TODO (@Charles)` to find each spot.
-
-1. **Environment.** In your environment, run `python --version` and `pip freeze | findstr /i "torch numpy scipy scikit matplotlib ipykernel nbclient nbformat"` (on Mac or Linux use `grep -i -E` with the same names). Put the result in a requirements file for your two notebooks, for example `requirements-linear-vp.txt` in the repository root. Then fill in the two "Linear ICA" and "Volume-preserving ICA" rows of the table in **Setup**, with the Python version, the PyTorch version if you used it, and the hardware (GPU or CPU).
-2. **Write the "Linear ICA and volume-preserving ICA" section** above, with the same points as the TCL and structural-sparsity section:
-   - how to install and run (the command and the notebook order)
-   - hardware and recorded run times
-   - how the data is downloaded and which environment variable points to a local copy (your notebooks mention `GCL_DATA_ROOT`)
-   - where the outputs are written (`linear_ica_results/`, `vp_ica_results/`) and the names of the summary and per-recording files
-   - the recorded-run table (fit, validation and test files, and held-out samples)
-   - what `EPOCHS` controls in the volume-preserving notebook and the value used for the reported run
-   - which numbers go into the common table (the Amari index and test-loss diagnostics, and Pearson and Spearman MCC)
-3. **Fix the report map.** In "Where each report table and figure comes from", replace "(written on run)" for the linear and volume-preserving rows with the actual output file names, and fill in the audio folder names for the speech listening row.
-4. **Stub notebooks.** `experiments/controlled-synthetic-experiment.ipynb` and `experiments/speech-source-separation-experiment.ipynb` contain only a heading ("Part II" and "Part III") and no code. Delete them, or fill them in. If you delete them, also remove the matching line in "Notes for graders" below.
-5. **Output folders.** `linear_ica_results/` and `vp_ica_results/` are in `.gitignore`, so they are not committed. That is fine if the executed notebooks keep their saved outputs, but check that they do. If you want the output files in the repository, remove the entry from `.gitignore` and commit them.
-6. **When you push**, The report's "Reproducibility" section links to this README at a pinned commit, and that link has to be updated to the version with your section.
-7. **Last step.** Delete this checklist and every remaining `TODO` line.

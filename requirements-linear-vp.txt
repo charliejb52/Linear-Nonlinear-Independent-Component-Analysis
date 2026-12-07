@@ -1,0 +1,11 @@
+# Versions from the recorded linear ICA and volume-preserving ICA runs
+# (Python 3.14.2, macOS 26.3, Apple M2 Pro CPU, 16 GB RAM; no GPU used).
+# The default PyPI torch wheel is enough: both notebooks run on the CPU.
+ipykernel==7.3.0
+matplotlib==3.11.1
+nbclient==0.11.0
+nbformat==5.11.1
+numpy==2.5.2
+scipy==1.18.1
+threadpoolctl==3.6.0
+torch==2.13.0
