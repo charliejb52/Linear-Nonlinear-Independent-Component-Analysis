@@ -1,0 +1,60 @@
+\subsection{Generalized contrastive learning}
+
+\paragraph{Literature and identifiability.} \citet{hyvarinen2019gcl} assume
+that the sources are mutually independent conditional on an observed variable
+$u$ and that the mixing map is smooth and invertible. A binary classifier
+distinguishes observed pairs $(\mathbf{x},u)$ from pairs with randomized $u$.
+With balanced classes, its optimal logit is
+$\log p(\mathbf{x}\mid u)-\log p(\mathbf{x})$. The inverse mixing Jacobian
+cancels from the ratio. Under the stronger variability and feature-map
+conditions of Theorem~1, learned features can recover sources up to
+permutation and componentwise invertible transformations. The low-order
+conditional exponential-family case in Theorem~3 instead gives a
+linear ambiguity plus an offset for the sufficient-statistic vector, under
+its rank and model assumptions.
+
+\paragraph{Synthetic benchmark.} Four zero-centered Laplace sources use
+rates $\{0.6,2.0\}$ and samplewise labels encoding all $2^4$ combinations.
+A fixed invertible leaky-ReLU MLP mixes the sources. Relative to the
+all-low class, changing one source rate at a time supplies four independent
+modulation directions, satisfying the rank condition of Theorem~3.
+The mixer is piecewise smooth, with kinks at activation boundaries. The
+theorem assumes a twice continuously differentiable mixing map and inverse,
+so we evaluate recovery on this benchmark empirically. The relevant
+statistic is $-|s_i|$, which preserves
+magnitude while discarding sample-level polarity. We partitioned 500 training
+files into 450 fit and 50 validation files and evaluated on the 100 official
+test files (600{,}000 samples).
+
+\paragraph{Speech benchmark.} Each mixture uses four mono 8~kHz speech
+recordings. The
+\href{https://github.com/muelliot/ECE685D-NonlinearICA-Data/blob/0dde33060f9f52c62dbed5dbdfde00184fff3a3f/speech/GCL/metadata.json}{GCL speech metadata}
+specify DC removal, RMS normalization, truncation to a common length, and
+samplewise gains of $1/0.6$ or $1/2.0$ before fixed nonlinear mixing.
+The supplied modulated speech signals are the evaluation references.
+The labels carry gain information; pauses, voicing and speech dependence
+make the conditional Laplace model doubtful. The exact conditional-independence
+and variability conditions are unverified for these data. We used 180 fit,
+20 validation and 50 official test files (1{,}449{,}640 test samples).
+
+\paragraph{Implementation and diagnostics.} The original classifier uses
+a $4\to64\to64\to5$ leaky-ReLU MLP. It produces four absolute-valued features
+$\mathbf{h}(\mathbf{x})$ and an offset $a(\mathbf{x})$, with score
+$\mathbf{h}(\mathbf{x})^\top\mathbf{v}(u)+a(\mathbf{x})+b(u)$ and learned
+label embeddings and biases. Training minimizes balanced binary
+cross-entropy with shuffled auxiliary labels for negatives. Mixture
+standardization uses only the fit files. The recorded seed is 685.
+AdamW runs for 10 epochs with learning rate 0.002, weight decay $10^{-4}$,
+and batch size 4096. Validation BCE selects checkpoints. The original
+synthetic model uses all fit samples per epoch; speech and the signed variant
+use at most 1.5 million. Ordinary GCL applies FastICA to its learned features
+using fit samples. Its selected-checkpoint training and validation BCE
+were 0.5583 and 0.5580 (synthetic, epoch~9), and 0.6281 and 0.6292 (speech,
+epoch~10). Tables~\ref{tab:synthetic} and~\ref{tab:speech} give the test diagnostics.
+
+The signed variant uses three learned invertible linear maps with two
+learned leaky activations. The contrastive head takes the magnitudes of
+the demixer outputs; waveform evaluation uses their signed values.
+The demixer uses the published architecture class as a prior and learns
+its parameters from mixtures and auxiliary labels. Figures~\ref{fig:gcl-synthetic}
+and~\ref{fig:gcl-speech} show example source traces from both GCL variants.

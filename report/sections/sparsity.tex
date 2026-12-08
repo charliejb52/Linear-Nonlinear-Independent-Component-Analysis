@@ -1,0 +1,56 @@
+\subsection{Structural sparsity}
+
+\paragraph{Literature and identifiability.} \citet{zheng2022sparsity} assume
+marginally independent sources and no auxiliary variable or temporal structure.
+The mixing map is smooth and invertible with a smooth inverse. Recovery
+needs a generic spanning condition on the rows of the mixing Jacobian, a
+structural-sparsity condition on its support, and an estimate whose Jacobian
+support is no larger than the true one. Under these conditions,
+the sources are recovered up to permutation and componentwise invertible
+transformations. This is weaker than the linear guarantee,
+so rank correlation is the natural metric. In practice the $\ell_0$ condition is
+relaxed. The method fits a volume-preserving GIN flow by maximum likelihood with a factorized
+Gaussian prior and an $\ell_1$ penalty $\lambda\|J_{\hat f^{-1}}\|_1$ on the
+Jacobian. This surrogate carries no identifiability guarantee of its own.
+\citet{zheng2023beyond} extend the identifiability analysis beyond the
+structural-sparsity condition to undercomplete mixings, partial sparsity,
+source dependence and flexible grouping structures. We implement the 2022
+formulation, which matches the square benchmarks with independent sources, and
+we do not evaluate the extension.
+
+\paragraph{Synthetic benchmark.} Four independent non-Gaussian sources
+(Laplace, uniform, centered exponential and a symmetric bimodal Gaussian
+mixture) are mixed through a sparse nonlinear map whose Jacobian has 8 nonzero
+entries per the metadata. The pattern is cyclic and satisfies the structural condition.
+The mixing is diagonal-dominant, so $\mathbf{x}\approx\mathbf{s}$ plus a
+nonlinear interaction. We treat samples as i.i.d. and used 450 fit
+(2{,}686{,}634 samples), 50 validation and 100 official test files
+(600{,}000 samples).
+
+\paragraph{Speech benchmark.} The speech mixtures use four recordings and the sparse nonlinear mixing
+$x_i=s_i+a_i\tanh(k_i(s_i+s_{i+1}))$ with cyclic indexing, so each channel depends on two
+sources and the Jacobian has 8 nonzero entries, which satisfies the structural condition.
+We used 180 fit (10{,}050{,}361
+samples), 20 validation and 50 official test files (1{,}443{,}721 samples). The
+conditions are doubtful for speech. Speech is strongly time-dependent while the
+method assumes i.i.d. samples. It has many near-zero samples where the
+nonlinearity is almost linear, which weakens the generic spanning
+condition. The effective sample size is also smaller than the raw count.
+
+\paragraph{Implementation and diagnostics.} The GIN flow has 24 coupling blocks
+of hidden width 32 (61{,}636 parameters) and no whitening. Adam uses batch size
+1000, gradient-norm clipping at 5, and halves the rate after two epochs without
+improvement. The learning rate is 0.001, because the paper's 0.01 gave noisy and occasionally
+diverging short trials. An epoch is 500 random minibatches, with at most 40
+epochs and early stopping after 6 epochs without validation improvement. We swept
+$\lambda\in\{0,0.01,0.03,0.1,0.3,1\}$. The primary selection rule picks the
+largest $\lambda$ whose validation NLL is within 0.1 nats of
+$\lambda=0$, using only observations. It selected $\lambda=0.03$ (synthetic)
+and $\lambda=0.1$ (speech). A second rule picks the $\lambda$ whose learned
+Jacobian support (entries above 0.1 in standardized units) is closest to the
+metadata count. It was added after the first MCC results, so we report it as
+post hoc. It selected $\lambda=0.3$ in both domains. Each selected setting uses four
+restarts (seeds 685--688), and the lowest validation objective is kept. The
+selected validation NLLs, computed on the first 200{,}000 validation samples, were 3.946 (synthetic) and 4.242 (speech). Tables~\ref{tab:synthetic}
+and~\ref{tab:speech} give the test diagnostics.
+On the full validation set, the synthetic NLL-rule model scored 3.949, but its test NLL was 4.034. The $\lambda=0$ and support-rule models differ between validation and test by less than 0.01. The 0.1-nat rule was applied to validation NLL, where this model was 0.019 above $\lambda=0$, but on test it is 0.102 above.

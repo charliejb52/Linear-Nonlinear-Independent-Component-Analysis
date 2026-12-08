@@ -1,0 +1,67 @@
+\subsection{Volume-preserving nonlinear ICA}
+
+\paragraph{Literature and identifiability.} \citet{yang2022volume} restrict
+the invertible mixing map to be volume-preserving, so that its Jacobian
+determinant has absolute value one everywhere. Combined with an observed
+auxiliary variable $u$ that changes the source distributions, this
+restriction can make nonlinear ICA identifiable up to permutation and
+componentwise transformations. For sources that are independent and Gaussian
+given $u$, the log-likelihood of a volume-preserving estimator
+$\mathbf{z}=g(\mathbf{x})$ contains no log-determinant term. Maximizing it
+reduces to minimizing $\sum_k\sum_i\log\sigma_i(u_k)$, where $\sigma_i(u_k)$
+is the standard deviation of $z_i$ within class $k$. The course benchmark
+relies on two conditional-Gaussian classes with equal means and distinct
+per-source standard-deviation ratios, which its metadata states is sufficient
+for identifiability.
+
+\paragraph{Synthetic benchmark.} The
+\href{https://github.com/muelliot/ECE685D-NonlinearICA-Data/blob/0dde33060f9f52c62dbed5dbdfde00184fff3a3f/synthetic/Volume/metadata.json}{volume-preserving synthetic metadata}
+specify four zero-mean conditional-Gaussian sources and a binary label $u$.
+In class~0 every source has unit standard deviation; in class~1 the four
+standard deviations are approximately 0.55, 0.80, 1.30 and 1.79. Labels
+vary from sample to sample within a file, and the classes are balanced. A fixed
+six-layer additive coupling flow with unit Jacobian determinant mixes all
+files. We used 450 fit, 50 validation and 100 official test files
+(600{,}000 samples).
+
+\paragraph{Speech benchmark.} Each mixture combines four mono 8~kHz speech
+recordings that are trimmed, RMS-normalized to 0.35 and multiplied by
+class-dependent gains. Labels are assigned in 16 shuffled blocks per mixture,
+and the same six-layer additive coupling architecture mixes the signals
+(\href{https://github.com/muelliot/ECE685D-NonlinearICA-Data/blob/0dde33060f9f52c62dbed5dbdfde00184fff3a3f/speech/Volume/metadata.json}{speech metadata}).
+The gain-modulated speech signals are the evaluation references. Speech is
+not conditionally Gaussian, so the metadata explicitly disclaim
+theorem-guaranteed identifiability. We used 180 fit, 20 validation and 50
+official test files (1{,}429{,}481 test samples).
+
+\paragraph{Implementation and diagnostics.} The estimator $g$ stacks eight
+affine coupling blocks in the style of GIN, separated by fixed random
+permutations. Each block splits the input into halves and scales and shifts
+one half using a $2\to64\to64\to4$ ReLU network applied to the other. The log-scales
+are soft-clamped and centered to sum to zero, so every block, and therefore
+$g$, has unit Jacobian determinant by construction. Final layers are
+zero-initialized, so training starts from the identity map. Mixtures are
+centered with the fit mean. Training minimizes the class-conditional
+log-standard-deviation loss with Adam (learning rate $10^{-3}$, cosine
+annealing, gradient-norm clipping at 10) on class-balanced batches of 500
+samples. The recorded seed is 685. Because of compute limits, training used
+5 epochs (26{,}865 steps) on synthetic data and 2 epochs (39{,}748 steps) on
+speech, instead of the 100-epoch default. No checkpoint selection was used.
+All four latents are scored, since the model has as many latents as sources.
+Losses on held-out files, computed from mixtures and labels only, were 0.0254
+(validation) and 0.0284 (test) on synthetic data and $-10.02$ and $-9.74$ on
+speech.
+
+Tables~\ref{tab:synthetic} and~\ref{tab:speech} give the test results. On
+synthetic data, pooled signed Pearson and Spearman MCC were both 0.997, with
+every per-source Pearson correlation at least 0.996, compared with 0.857 and
+0.836 for the raw mixtures. On
+speech, they were 0.807 and 0.777, compared with 0.532 and 0.490 for the raw
+mixtures. A linear FastICA baseline fitted to the same mixtures scored below
+the raw mixtures on both benchmarks (Section~\ref{sec:volume-linear-baseline}).
+Per-source speech Pearson correlations ranged from 0.72 to 0.89. In
+the three speech listening clips, recovered channels correlated 0.71--0.91
+with their target speakers and up to 0.52 with another speaker. The training
+loss was still decreasing at the end of the synthetic run, so a longer budget
+may improve both results. Figures~\ref{fig:volume-synthetic}
+and~\ref{fig:volume-speech} show example source traces.

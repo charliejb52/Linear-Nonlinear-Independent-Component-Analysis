@@ -1,0 +1,64 @@
+\subsection{Time-contrastive learning}
+
+\paragraph{Literature and identifiability.} \citet{hyvarinen2016tcl} assume
+that the sources are mutually independent and nonstationary: each source
+follows a modulated exponential family whose parameters change across
+segments, and the mixing map is smooth and invertible. A feature network
+followed by multinomial logistic regression predicts the segment index of each
+sample. At the optimum, the logit of segment $\tau$ is
+$\log p_\tau(\mathbf{x})-\log p_1(\mathbf{x})$ plus a class-prior term, and the
+inverse mixing Jacobian cancels from the ratio. Under their Theorem~1
+(shared sufficient statistic $q$ with $q_{i,0}=0$, a square mixing, and a
+modulation matrix of full column rank),
+the learned features equal an invertible linear map of $q(\mathbf{s})$ plus an
+offset. Linear ICA applied to the features then recovers $q(s_i)$. For
+$q(s)=-|s|$, the estimates are magnitude-like and discard sample-level
+polarity.
+
+\paragraph{Synthetic benchmark.} Four independent Laplace sources have
+segment-wise rates drawn from $[0.3,0.7]$. The rates are fixed and shared by
+every recording, and each recording has 16 equal consecutive segments. A leaky-ReLU
+MLP mixes the sources. The modulation is mild: the largest-to-smallest
+within-segment spread of each mixture channel is between 1.7 and 1.95. Segment
+labels are rebuilt from sample position, and segment $\tau$ is pooled across files into
+16 classes. We split the 500 training files into 450 fit (2{,}686{,}634
+samples) and 50 validation files (313{,}366 samples), and evaluated on the 100
+official test files (600{,}000 samples).
+
+\paragraph{Speech benchmark.} The speech data use four mono 8~kHz recordings
+per mixture with the same 16-segment structure. The planted modulation is a
+per-segment gain $1/\mathrm{rate}$ with rates in $[0.7,1.3]$, which is weaker
+than the synthetic modulation. The assumptions are doubtful here. Speech is
+super-Gaussian but not Laplace, and its own nonstationarity from syllables
+and pauses is much larger than the planted modulation and is not aligned
+with the segments. The leading silence, which is shared by all four speakers,
+makes the first segment easy to classify without separating any one source. We used
+180 fit (10{,}138{,}320 samples), 20 validation and 50 official test files
+(1{,}410{,}321 samples).
+
+\paragraph{Implementation and diagnostics.} The feature network has two maxout hidden layers of width 64 ($G=2$)
+and a linear output layer of four units with an absolute-value activation. A
+16-class multinomial logistic regression follows. Training minimizes cross-entropy
+with AdamW (learning rate $2\times10^{-3}$, weight decay $10^{-4}$),
+batch size 4096, a plateau scheduler and early stopping with patience~6, for
+at most 40 epochs. The speech run draws at most 2 million random samples per
+epoch. Validation cross-entropy selects checkpoints, and the recorded seed is 685.
+Ordinary TCL applies FastICA to the learned features using 120{,}000 fit
+samples. The 16-class test cross-entropy was 2.651 (synthetic) and 2.647
+(speech), against the uniform value $\ln 16=2.773$. Test accuracy was 12.75\%
+and 12.74\%, against 6.25\% for uniform chance and 8.92\% (synthetic) and
+10.57\% (speech) for a frozen random feature network. A multinomial
+regression on the true source magnitudes, used for evaluation only,
+reached 12.83\% and 14.65\%. TCL therefore reaches the synthetic ceiling but
+stays well below the speech ceiling. Tables~\ref{tab:synthetic}
+and~\ref{tab:speech} give the test diagnostics.
+
+The signed variant replaces the maxout body with an invertible demixer of
+three LU-parameterized linear maps and two learned leaky activations. The
+classifier sees $|\hat g(\mathbf{x})|$, and waveform evaluation uses the signed
+output $\hat g(\mathbf{x})$ directly, without FastICA. It uses the architecture
+class stated in the metadata and none of the true mixing parameters. We trained
+six seeds (685--690, learning rate $5\times10^{-3}$, patience~8) and kept the
+lowest validation cross-entropy.
+Figures~\ref{fig:tcl-synthetic} and~\ref{fig:tcl-speech} show example source
+traces from both domains.

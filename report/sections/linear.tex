@@ -1,0 +1,66 @@
+\subsection{Linear ICA}
+
+\paragraph{Literature and identifiability.} \citet{hyvarinen2000ica} model
+the observations as $\mathbf{x}=\mathbf{A}\mathbf{s}$ with a square,
+invertible mixing matrix, so that $\mathbf{s}=\mathbf{W}\mathbf{x}$ with
+$\mathbf{W}=\mathbf{A}^{-1}$. The sources must be mutually independent and
+non-Gaussian, with at most one Gaussian component; an orthogonal mixture of
+Gaussians is again Gaussian and carries no information about $\mathbf{A}$.
+Under these conditions the sources are identifiable up to permutation, scale
+and sign. By the central limit theorem, a projection
+$y=\mathbf{w}^\top\mathbf{x}$ is least Gaussian when it equals a single
+source, so estimation maximizes non-Gaussianity. Kurtosis is simple but
+sensitive to outliers; the recommended contrast approximates negentropy as
+$J(y)\propto[\mathbb{E}\{G(y)\}-\mathbb{E}\{G(\nu)\}]^2$ with
+$G(u)=a_1^{-1}\log\cosh(a_1u)$. Maximizing total negentropy of uncorrelated
+outputs is equivalent to minimizing their mutual information. After centering
+and whitening, the effective mixing matrix is orthogonal, which reduces the
+unknowns from $n^2$ to $n(n-1)/2$.
+
+\paragraph{Synthetic benchmark.} The
+\href{https://github.com/muelliot/ECE685D-NonlinearICA-Data/blob/0dde33060f9f52c62dbed5dbdfde00184fff3a3f/synthetic/Linear_ICA/metadata.json}{linear synthetic metadata}
+specify four zero-mean, unit-variance sources: Laplace, uniform, a shifted
+exponential and a symmetric two-component Gaussian mixture. These cover both
+super-Gaussian (excess kurtosis $+3.0$ and $+5.8$) and sub-Gaussian
+($-1.2$ and $-0.8$) shapes. One fixed full-rank matrix mixes every training
+and test file without noise. We used the same 450 fit, 50 validation and 100
+official test files (600{,}000 samples) as the GCL experiment.
+
+\paragraph{Speech benchmark.} Each mixture combines four unmodified mono
+8~kHz speech recordings, trimmed to the shortest recording, through one fixed
+full-rank matrix shared by all files
+(\href{https://github.com/muelliot/ECE685D-NonlinearICA-Data/blob/0dde33060f9f52c62dbed5dbdfde00184fff3a3f/speech/Linear_ICA/metadata.json}{speech metadata}).
+Speech is strongly super-Gaussian, but independence holds only approximately
+within a short recording. We used 180 fit, 20 validation and 50 official test
+files (1{,}462{,}281 test samples).
+
+\paragraph{Implementation and diagnostics.} We implemented FastICA directly in
+NumPy. The fit mixtures are centered and whitened with
+$\mathbf{V}=\mathbf{E}\mathbf{D}^{-1/2}\mathbf{E}^\top$ from the
+eigendecomposition of their covariance. Each unit starts from a random unit
+vector (seed 685) and iterates
+$\mathbf{w}^+=\mathbb{E}\{\mathbf{x}\,g(\mathbf{w}^\top\mathbf{x})\}-\mathbb{E}\{g'(\mathbf{w}^\top\mathbf{x})\}\mathbf{w}$
+with $g(u)=\tanh(u)$ ($a_1=1$), followed by Gram--Schmidt deflation against
+earlier units and renormalization. Iteration stops when
+$1-|\mathbf{w}^{+\top}\mathbf{w}|<10^{-6}$, with at most 200 iterations.
+The fitted unmixing matrix $\mathbf{W}\mathbf{V}$ and the fit mean are applied
+unchanged to the test mixtures. Fitting used only fit-file mixtures and took
+0.5~s (synthetic) and 2.3~s (speech); test sources were read only after the
+estimates were computed. In a development check on one training file,
+the same iteration without whitening failed to converge within 200 steps and
+reached an MCC of only 0.81.
+
+Tables~\ref{tab:synthetic} and~\ref{tab:speech} give the test results.
+Pooled signed Pearson MCC was 0.999999 on both datasets; signed Spearman MCC
+was 0.999997 (synthetic) and 0.999897 (speech), where near-silent segments
+make rank correlations slightly more sensitive to residual cross-talk. Every
+unit reached a fixed point, and the product of the learned unmixing matrix and
+the least-squares mixing matrix was a scaled permutation (Amari index
+$8.5\times10^{-4}$ on both datasets). For reference, the raw mixtures scored
+0.741 (synthetic) and 0.675 (speech). In the three speech listening clips, each
+recovered channel kept an absolute correlation of at least 0.99999 with its
+target speaker and at most 0.027 with any other speaker. These near-perfect
+scores reflect the noiseless, shared, linear mixing that makes these
+benchmarks exactly identifiable; they serve as a ceiling for the nonlinear
+methods rather than a test of robustness. Figures~\ref{fig:linear-synthetic}
+and~\ref{fig:linear-speech} show example source traces.
