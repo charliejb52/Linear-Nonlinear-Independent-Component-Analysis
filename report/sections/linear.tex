@@ -45,10 +45,11 @@ earlier units and renormalization. Iteration stops when
 $1-|\mathbf{w}^{+\top}\mathbf{w}|<10^{-6}$, with at most 200 iterations.
 The fitted unmixing matrix $\mathbf{W}\mathbf{V}$ and the fit mean are applied
 unchanged to the test mixtures. Fitting used only fit-file mixtures and took
-0.5~s (synthetic) and 2.3~s (speech); test sources were read only after the
-estimates were computed. In a development check on one training file,
-the same iteration without whitening failed to converge within 200 steps and
-reached an MCC of only 0.81.
+0.6~s (synthetic) and 3.3~s (speech); test sources were read only after the
+estimates were computed. In an ablation on the same synthetic fit files, the
+identical iteration without centering or whitening still brought all four units
+to a fixed point, but to the wrong directions: test Pearson and Spearman MCC
+were 0.825 and 0.791.
 
 Tables~\ref{tab:synthetic} and~\ref{tab:speech} give the test results.
 Pooled signed Pearson MCC was 0.999999 on both datasets; signed Spearman MCC

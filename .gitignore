@@ -3,5 +3,6 @@ linear_ica_results/
 vp_ica_results/
 
 
-report/
+
 *.png
+.DS_Store
