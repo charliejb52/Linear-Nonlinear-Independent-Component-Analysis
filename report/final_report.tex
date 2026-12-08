@@ -1,0 +1,340 @@
+\documentclass{article}
+\usepackage{iclr2024_conference,times}
+\usepackage{amsmath,amsfonts,booktabs,graphicx,hyperref,xcolor}
+\iclrfinalcopy
+
+\title{Comparative Study of Linear and Nonlinear\\Independent Component Analysis}
+\author{Group 7\\Aradhana \qquad Jacob \qquad Charles\\ECE 685D, Fall 2026}
+\newcommand{\pending}[1]{\textcolor{blue!65!black}{\textbf{[#1]}}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We compare FastICA, time-contrastive learning (TCL), generalized contrastive
+learning (GCL), structural-sparsity-constrained ICA, and volume-preserving ICA
+on method-specific synthetic and speech benchmarks. We evaluate held-out
+sources using component-matched Pearson and Spearman mean correlations and
+listen to examples of speech recovery. FastICA nearly perfectly recovered
+sources from the noiseless linear mixtures in both domains. Volume-preserving
+ICA scored 0.997 on both metrics on its synthetic benchmark and 0.807
+Pearson and 0.777 Spearman on its speech benchmark. Ordinary TCL and GCL
+recovered synthetic source magnitudes well but had weak signed waveform
+scores, as expected for the even-valued statistics they estimate. The primary
+structural sparsity model fell below the raw-mixture reference on both
+benchmarks. These results show how recovery depends on the mixing assumptions,
+the distribution of the sources, and whether a method estimates waveforms
+or source statistics.
+\end{abstract}
+
+\section{Introduction}
+Independent component analysis (ICA) estimates latent source signals
+$\mathbf{s}$ from observed mixtures $\mathbf{x}$. In the linear model,
+$\mathbf{x}=A\mathbf{s}$. Nonlinear ICA instead allows
+$\mathbf{x}=f(\mathbf{s})$, which generally requires additional assumptions
+for identifiability. We study five approaches that constrain the source
+distributions, use auxiliary labels, or constrain the mixing function.
+The benchmarks include controlled synthetic mixtures and mixtures derived
+from speech recordings.
+
+\section{Evaluation protocol}
+The project uses method-specific splits from the
+\href{https://github.com/muelliot/ECE685D-NonlinearICA-Data/tree/0dde33060f9f52c62dbed5dbdfde00184fff3a3f}{course dataset}.
+Ground-truth sources are reserved for evaluation. Each method subsection
+describes the data split, training objective and diagnostics, and the assumptions
+relevant to speech.
+
+All five implementations compute the mean correlation coefficient (MCC)
+using one-to-one Hungarian matching over pooled test samples. For each
+metric, we compute the correlation matrix between estimated components and
+the signed reference waveforms, maximize the sum of absolute correlations
+under a one-to-one assignment, and average those matched absolute
+correlations. Pearson and Spearman use separate assignments. The absolute
+correlation makes the metric invariant to a global polarity flip of a
+component. The supplementary magnitude scores for TCL and GCL use
+$\lvert s_i\rvert$ as the reference target. The methods use separate course
+benchmarks with different mixing models. We compare each method with
+baselines on the same mixtures and examine synthetic-to-speech changes
+within each method.
+
+\section{Methods and dataset assumptions}
+\input{sections/linear}
+\input{sections/tcl}
+\input{sections/gcl}
+\input{sections/sparsity}
+\input{sections/volume}
+
+\section{Held-out results}
+\begin{table}[htbp]
+\centering
+\small
+\caption{Synthetic results by method. The GCL row uses ordinary GCL followed by
+FastICA. BCE and accuracy in its diagnostic column are measured on the test set.}
+\label{tab:synthetic}
+\begin{tabular}{@{}lp{0.29\linewidth}rr@{}}
+\toprule
+Method & Diagnostic & Pearson MCC & Spearman MCC \\
+\midrule
+Linear ICA & Amari index $8.5\times10^{-4}$ & 1.000 & 1.000 \\
+TCL + FastICA & CE 2.6506, 12.75\% & 0.009 & 0.014 \\
+GCL + FastICA & BCE 0.5586, 70.37\% & 0.023 & 0.054 \\
+Structural sparsity & NLL 4.034 ($\lambda=0.03$) & 0.478 & 0.532 \\
+Volume-preserving ICA & Test loss 0.0284 & 0.997 & 0.997 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Speech results by method. The GCL row uses ordinary GCL followed by
+FastICA. BCE and accuracy in its diagnostic column are measured on the test set.}
+\label{tab:speech}
+\begin{tabular}{@{}lp{0.29\linewidth}rr@{}}
+\toprule
+Method & Diagnostic & Pearson MCC & Spearman MCC \\
+\midrule
+Linear ICA & Amari index $8.5\times10^{-4}$ & 1.000 & 1.000 \\
+TCL + FastICA & CE 2.6469, 12.74\% & 0.034 & 0.053 \\
+GCL + FastICA & BCE 0.6264, 62.84\% & 0.039 & 0.075 \\
+Structural sparsity & NLL 4.217 ($\lambda=0.1$) & 0.677 & 0.653 \\
+Volume-preserving ICA & Test loss $-9.744$ & 0.807 & 0.777 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{GCL recovery beyond the signed waveform table}
+Ordinary GCL achieved magnitude Pearson and Spearman MCC of 0.978 and 0.938
+on synthetic data and 0.970 and 0.768 on speech. Its low signed scores in
+Tables~\ref{tab:synthetic} and~\ref{tab:speech} are consistent with an
+even-valued statistic that discards sample-level polarity. Its contrastive
+accuracy fell from 70.37\% to 62.84\% on speech. Differences in both the domain
+and training sample budgets preclude attributing the gap to either factor alone.
+
+The exploratory signed GCL variant scored 0.570 Pearson and 0.584 Spearman on
+synthetic data and 0.859 Pearson and 0.721 Spearman on speech. Direct FastICA
+on the GCL benchmark mixtures scored 0.740 and 0.772 on synthetic data and 0.829
+and 0.756 on speech. These baselines are specific to the GCL data. The signed
+variant exceeded direct FastICA in speech Pearson MCC by 0.030 at the reported
+precision, while FastICA led in speech Spearman and both synthetic scores.
+The recorded run used a single seed.
+
+\subsection{TCL and sparsity recovery beyond the signed waveform table}
+Ordinary TCL followed by FastICA achieved magnitude Pearson and Spearman MCC
+of 0.993 and 0.976 on synthetic data and 0.659 and 0.513 on speech. Its signed
+scores in Tables~\ref{tab:synthetic} and~\ref{tab:speech} are near zero by
+construction, since the absolute-valued features discard sample-level polarity.
+The signed TCL variant scored 1.000 Pearson and 1.000 Spearman on synthetic
+data and 0.733 and 0.683 on speech. Across its six synthetic restarts, signed
+Pearson MCC ranged from 0.703 to 1.000, and the reported run was selected by validation
+cross-entropy. Direct FastICA on the TCL benchmark mixtures scored 0.744 and
+0.759 on synthetic data and 0.851 and 0.797 on speech, so linear ICA exceeded
+signed TCL on speech. The planted modulation is weak against speech's own
+nonstationarity, and the classifier mostly detects the shared leading silence.
+
+Structural sparsity did not beat the trivial references on synthetic data.
+The primary NLL-rule model scored 0.478 and 0.532, close to the unregularized
+GIN (0.499 and 0.491), because the selected $\lambda$ left the learned support at
+16 entries. FastICA on the mixtures scored 0.784 and 0.763, and using the
+mixtures unchanged scored 0.848 and 0.842. The post hoc support-rule model scored 0.760 and 0.745 on
+synthetic data and 0.823 and 0.786 on speech. Its speech Pearson MCC was 0.010
+above FastICA (0.813) and 0.009 below the unmixed baseline (0.832) at the reported precision. All
+sparsity results use a single data split and four restarts per setting. TCL
+uses seed 685 for the ordinary model.
+
+\subsection{Linear baseline on the volume-preserving benchmark}
+\label{sec:volume-linear-baseline}
+The FastICA implementation from the linear ICA experiment, fitted to the same
+volume-preserving fit mixtures, scored 0.732 Pearson and 0.727 Spearman MCC on
+synthetic data and 0.485 and 0.456 on speech. These scores fall below the raw
+mixtures (0.857 and 0.836 synthetic; 0.532 and 0.490 speech), because the
+additive coupling flow leaves each mixture close to its source. The synthetic
+sources are only weakly non-Gaussian (excess kurtosis 0.15 to 0.87), and FastICA
+converged to directions that the nonlinear mixing made more non-Gaussian than
+any source (kurtosis up to 1.26). The speech sources are strongly
+super-Gaussian, yet two of the four speech outputs were nearly Gaussian
+(kurtosis 0.0 and 0.3). As a diagnostic only, the least-squares linear map
+from test mixtures to test sources, which uses the ground truth, reached
+average correlations of 0.950 (synthetic) and 0.728 (speech). The
+volume-preserving flow exceeded this ceiling on both benchmarks, so its gains
+come from nonlinear unmixing that no linear method could achieve. The
+recorded run used a single seed.
+
+\subsection{Speech listening}
+On the linear benchmark, linear ICA perfectly isolated the target speaker in
+held-out speech recording 0000 (source~1): none of the other speakers in the
+mixture were audible in the output. This matches the clip correlations, 1.000
+with the target speaker and 0.013 at most with any other speaker.
+
+In held-out speech recording 0000 (source~1), the mixture channel contained
+additional voices that were absent from the reference, along with audible
+buzzing, and its intelligibility and interference were both rated 2 of 5.
+Ordinary TCL followed by FastICA performed worse than direct FastICA. Its output
+had low intelligibility and substantial interference and distortion (1, 1 and 2),
+as expected for a rectified magnitude estimate. Signed TCL made the target voice
+more intelligible than the mixture (3 of 5), with some residual interference and
+distortion. Direct FastICA on the mixtures had the best overall quality (4, 4 and 4),
+with very good intelligibility, little interference and only some added distortion.
+These ratings are from a single listener and one recording, so they are
+qualitative and consistent with the MCC ordering in Tables~\ref{tab:synthetic}
+and~\ref{tab:speech} rather than independent evidence.
+
+In held-out speech recording 0000 (source~1), ordinary GCL followed by
+FastICA made the target voice easier to hear than in the mixture. The voice
+appeared to match the reference speaker, but the output was heavily distorted
+and the words were unintelligible. Signed GCL made the words easier to
+recognize, with some added noise audible in the output. Direct FastICA on
+the mixtures had slightly less audible noise than signed GCL, with similar
+word intelligibility.
+
+In held-out speech recording 0000 (source~1), the structural-sparsity outputs
+were difficult to distinguish by ear. Most clips, including the mixture, had
+substantial audible interference from other speakers and little distortion,
+and the ratings differ by at most one point on a five-point scale. Structural
+sparsity with the support-rule $\lambda$ was the most intelligible (4 of 5) and had
+somewhat less interference than the mixture (3 versus 2), at the cost of some
+added distortion (3 versus 4). The NLL-rule model did not improve on the
+mixture and also added some distortion. Direct FastICA on the mixtures was
+rated about the same as the mixture. These are single-listener judgments on one
+recording, and the support-rule $\lambda$ was chosen after seeing MCC results.
+
+On the volume-preserving benchmark, in held-out speech recording 0000
+(source~1), volume-preserving nonlinear ICA separated the target speaker
+reasonably well, although with heavy distortion. Some other voices were still
+clearly audible. Volume-preserving ICA performed much better on these data than
+the linear FastICA baseline, whose output sounded comparable to the mixture.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/gcl-synthetic.png}
+\caption{GCL synthetic benchmark. Standardized held-out components are aligned
+to signed references (left) and magnitude references (right). The panels show a
+short window from test recording 0000.}
+\label{fig:gcl-synthetic}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/gcl-speech.png}
+\caption{GCL speech benchmark. Standardized signed waveforms for four sources in
+the most energetic 80~ms window of test recording 0000. The window was selected
+for visualization after evaluation.}
+\label{fig:gcl-speech}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/tcl-synthetic.png}
+\caption{TCL synthetic benchmark. Standardized held-out components from TCL
+followed by FastICA, signed TCL and direct FastICA on the mixtures, aligned to
+signed references (left) and magnitude references (right). The panels show 150
+samples from test recording 0000.}
+\label{fig:tcl-synthetic}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/tcl-speech.png}
+\caption{TCL speech benchmark. Standardized waveforms for four sources in the
+most energetic 80~ms window of test recording 0000, aligned to signed references
+(left) and magnitude references (right). The window was selected for
+visualization after evaluation.}
+\label{fig:tcl-speech}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/linear-synthetic.png}
+\caption{Linear ICA synthetic benchmark. Standardized held-out components,
+aligned to signed references with the pooled Pearson assignment, for the first
+140 samples of test recording 0000. Estimates and references overlap almost
+exactly.}
+\label{fig:linear-synthetic}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/linear-speech.png}
+\caption{Linear ICA speech benchmark. Standardized signed waveforms for four
+sources in the most energetic 80~ms window of test recording 0000. The window
+was selected for visualization after evaluation.}
+\label{fig:linear-speech}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/volume-synthetic.png}
+\caption{Volume-preserving ICA synthetic benchmark. Standardized held-out
+latents, aligned to signed references with the pooled Pearson assignment, for
+the first 140 samples of test recording 0000.}
+\label{fig:volume-synthetic}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/volume-speech.png}
+\caption{Volume-preserving ICA speech benchmark. Standardized signed waveforms
+for four sources in the most energetic 80~ms window of test recording 0000. The
+window was selected for visualization after evaluation.}
+\label{fig:volume-speech}
+\end{figure}
+
+\section{Comparative discussion and conclusion}
+The linear and volume-preserving experiments show how model assumptions
+affect recovery. FastICA approached unit correlation on both linear
+benchmarks, where the noiseless full-rank mixing model was shared across
+recordings and the sources had non-Gaussian structure. Volume-preserving ICA
+also approached unit correlation on its synthetic benchmark, where the
+conditional-Gaussian construction supports the method's assumptions.
+Its scores fell on speech, where conditional Gaussianity is doubtful, but it
+outperformed both the raw mixtures and direct FastICA on the same data. The
+listening example also showed a more distinguishable target voice, with
+distortion and other speakers still audible.
+
+For ordinary TCL and GCL, weak signed MCC coexisted with strong synthetic
+magnitude recovery. The contrastive objectives exploit modulation of the
+even statistic $-|s_i|$, which omits sample-level polarity. TCL magnitude
+Pearson MCC fell from 0.993 on synthetic data to 0.659 on speech, where
+pauses and other changes in the recordings can dominate the planted segment
+modulation. GCL magnitude Pearson MCC remained high on speech (0.970),
+although its Spearman score was lower (0.768) and the ordinary GCL waveform
+was unintelligible in the listening example. Signed GCL made the words more
+recognizable, with audible noise. On the GCL speech benchmark, its signed
+Pearson MCC exceeded direct FastICA's while its Spearman MCC was lower.
+On the TCL speech benchmark, direct FastICA exceeded signed TCL on both
+metrics. The signed contrastive variants rely on additional architectural
+assumptions, so their waveform results are empirical.
+
+The primary structural sparsity model fell below the raw-mixture reference
+in both domains. The diagonal-dominant mixing made that reference strong.
+On synthetic data, the validation-NLL rule selected a model with dense
+estimated Jacobian support. The exploratory support rule improved recovery
+over the primary model, but it was developed after examining initial MCC
+results. Taken together, the benchmarks favor checking recovery against
+same-data baselines and reporting the quantity each method is designed to
+recover. The short speech listening examples add qualitative evidence about
+intelligibility and distortion.
+
+\section*{Reproducibility}
+The
+\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/c46227caa4298247e04727560153ec6a8d8e30bb/experiments/gcl-nonlinear-ica.ipynb}{GCL notebook}
+contains the implementation, saved outputs and audio players. The
+\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/c46227caa4298247e04727560153ec6a8d8e30bb/experiments/README.md}{GCL instructions}
+document dependencies, dataset paths and output files. The
+\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/a88815a6531600f6c15e4102d669fc119cd66182/experiments/linear-ica.ipynb}{linear ICA notebook}
+downloads its data on first run, fits FastICA and writes the reported metrics,
+figures and audio when run top to bottom. The
+\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/8718d12be9e4d92fd5a642cdc646024612149a5d/experiments/vp-nonlinear-ica.ipynb}{volume-preserving ICA notebook}
+does the same for the volume-preserving flow, with saved outputs from the
+reported run; its \texttt{EPOCHS} setting controls the training budget.
+The
+\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/b656d538880107e4532c256054a9aee031cb9b94/tcl-nonlinear-ica.ipynb}{TCL notebook} and the
+\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/b656d538880107e4532c256054a9aee031cb9b94/structural-sparsity-nonlinear-ica.ipynb}{structural-sparsity notebook}
+download their data on first run and contain the saved outputs and audio players. Their run
+instructions, dependencies (\texttt{requirements-tcl-sparsity.txt}) and output files are in the
+\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/f50da085514a2acc111b219fbe3a1ad0a0bfa18a/README.md}{repository README}, which also maps each table and figure to its notebook.
+
+\nocite{hyvarinen2000ica,hyvarinen2016tcl,hyvarinen2019gcl,zheng2022sparsity,zheng2023beyond,yang2022volume}
+\bibliography{references}
+\bibliographystyle{unsrtnat}  % unsorted: references appear in citation order (the project order). Use iclr2024_conference for alphabetical.
+\end{document}
