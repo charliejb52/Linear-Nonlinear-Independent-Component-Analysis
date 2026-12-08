@@ -54,4 +54,4 @@ restarts (seeds 685--688), and the lowest validation objective is kept. The
 selected validation NLLs, computed on the first 200{,}000 validation samples, were 3.946 (synthetic) and 4.242 (speech). Tables~\ref{tab:synthetic}
 and~\ref{tab:speech} give the test diagnostics.
 On the full validation set, the synthetic NLL-rule model scored 3.949, but its test NLL was 4.034. The $\lambda=0$ and support-rule models differ between validation and test by less than 0.01. The 0.1-nat rule was applied to validation NLL, where this model was 0.019 above $\lambda=0$, but on test it is 0.102 above.
-Figure~\ref{fig:sparsity-synthetic} shows the estimated Jacobians on the synthetic benchmark and Figure~\ref{fig:sparsity-speech} shows recovered speech waveforms.
+Figure~\ref{fig:sparsity-synthetic-recovery} shows the matched estimates against the true sources on the synthetic benchmark, Figure~\ref{fig:sparsity-synthetic} shows the estimated Jacobians and Figure~\ref{fig:sparsity-speech} shows recovered speech waveforms.
