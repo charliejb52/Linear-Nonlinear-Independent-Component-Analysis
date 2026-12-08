@@ -151,9 +151,10 @@ mixtures (0.857 and 0.836 synthetic; 0.532 and 0.490 speech), because the
 additive coupling flow leaves each mixture close to its source. The synthetic
 sources are only weakly non-Gaussian (excess kurtosis 0.15 to 0.87), and FastICA
 converged to directions that the nonlinear mixing made more non-Gaussian than
-any source (kurtosis up to 1.26). The speech sources are strongly
-super-Gaussian, yet two of the four speech outputs were nearly Gaussian
-(kurtosis 0.0 and 0.3). As a diagnostic only, the least-squares linear map
+any source (output kurtosis up to 1.27). The speech sources are strongly
+super-Gaussian (excess kurtosis 8.3 to 11.0), yet two of the four speech
+outputs were nearly Gaussian (excess kurtosis $-0.58$ and 0.09). All kurtosis
+values are measured on the test set. As a diagnostic only, the least-squares linear map
 from test mixtures to test sources, which uses the ground truth, reached
 average correlations of 0.950 (synthetic) and 0.728 (speech). The
 volume-preserving flow exceeded this ceiling on both benchmarks, so its gains
@@ -342,10 +343,10 @@ The
 contains the implementation, saved outputs and audio players. The
 \href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/c46227caa4298247e04727560153ec6a8d8e30bb/experiments/README.md}{GCL instructions}
 document dependencies, dataset paths and output files. The
-\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/f50da085514a2acc111b219fbe3a1ad0a0bfa18a/experiments/linear-ica.ipynb}{linear ICA notebook}
+\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/b39129b9c87ad17cdda4636b7a7285a08b1b5e89/experiments/linear-ica.ipynb}{linear ICA notebook}
 downloads its data on first run, fits FastICA and writes the reported metrics,
 figures and audio when run top to bottom. The
-\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/f50da085514a2acc111b219fbe3a1ad0a0bfa18a/experiments/vp-nonlinear-ica.ipynb}{volume-preserving ICA notebook}
+\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/b39129b9c87ad17cdda4636b7a7285a08b1b5e89/experiments/vp-nonlinear-ica.ipynb}{volume-preserving ICA notebook}
 does the same for the volume-preserving flow, with saved outputs from the
 reported run; its \texttt{EPOCHS} setting controls the training budget.
 The
@@ -353,7 +354,7 @@ The
 \href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/b656d538880107e4532c256054a9aee031cb9b94/structural-sparsity-nonlinear-ica.ipynb}{structural-sparsity notebook}
 download their data on first run and contain the saved outputs and audio players. Their run
 instructions, dependencies (\texttt{requirements-tcl-sparsity.txt}) and output files are in the
-\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/f50da085514a2acc111b219fbe3a1ad0a0bfa18a/README.md}{repository README}, which also maps each table and figure to its notebook.
+\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/b39129b9c87ad17cdda4636b7a7285a08b1b5e89/README.md}{repository README}, which also maps each table and figure to its notebook.
 
 \nocite{hyvarinen2000ica,hyvarinen2016tcl,hyvarinen2019gcl,zheng2022sparsity,zheng2023beyond,yang2022volume}
 \bibliography{references}
