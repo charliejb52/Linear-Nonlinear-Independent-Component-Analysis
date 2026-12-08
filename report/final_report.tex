@@ -263,6 +263,27 @@ was selected for visualization after evaluation.}
 
 \begin{figure}[p]
 \centering
+\includegraphics[width=0.98\linewidth]{figures/sparsity-synthetic.png}
+\caption{Structural sparsity synthetic benchmark. Mean absolute Jacobians of the
+estimated mixing map (top) and unmixing map (bottom) on the test mixtures, for
+$\lambda=0$, the validation-NLL-rule model ($\lambda=0.03$) and the support-rule
+model ($\lambda=0.3$). The mixing Jacobian has 16, 16 and 8 entries above 0.1,
+respectively; the true mixing Jacobian has 8 nonzero entries.}
+\label{fig:sparsity-synthetic}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/sparsity-speech.png}
+\caption{Structural sparsity speech benchmark. Standardized waveforms for four
+sources in an 80~ms window of test recording 0000: true source, sparse GIN with
+the validation-NLL rule, sparse GIN with the support rule, and FastICA on the
+mixtures. The window was selected for visualization after evaluation.}
+\label{fig:sparsity-speech}
+\end{figure}
+
+\begin{figure}[p]
+\centering
 \includegraphics[width=0.98\linewidth]{figures/volume-synthetic.png}
 \caption{Volume-preserving ICA synthetic benchmark. Standardized held-out
 latents, aligned to signed references with the pooled Pearson assignment, for
@@ -321,10 +342,10 @@ The
 contains the implementation, saved outputs and audio players. The
 \href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/c46227caa4298247e04727560153ec6a8d8e30bb/experiments/README.md}{GCL instructions}
 document dependencies, dataset paths and output files. The
-\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/a88815a6531600f6c15e4102d669fc119cd66182/experiments/linear-ica.ipynb}{linear ICA notebook}
+\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/f50da085514a2acc111b219fbe3a1ad0a0bfa18a/experiments/linear-ica.ipynb}{linear ICA notebook}
 downloads its data on first run, fits FastICA and writes the reported metrics,
 figures and audio when run top to bottom. The
-\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/8718d12be9e4d92fd5a642cdc646024612149a5d/experiments/vp-nonlinear-ica.ipynb}{volume-preserving ICA notebook}
+\href{https://github.com/charliejb52/Linear-Nonlinear-Independent-Component-Analysis/blob/f50da085514a2acc111b219fbe3a1ad0a0bfa18a/experiments/vp-nonlinear-ica.ipynb}{volume-preserving ICA notebook}
 does the same for the volume-preserving flow, with saved outputs from the
 reported run; its \texttt{EPOCHS} setting controls the training budget.
 The
